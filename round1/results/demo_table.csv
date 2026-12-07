@@ -1,0 +1,9 @@
+player_name,team_name,opponent_name,role,learned_role,pred_nb_learned_role,pi80_low_nb_learned_role,pi80_high_nb_learned_role,simulated_line,p_over_nb_learned_role,actual,simulated
+A. Surman,AFC Bournemouth,Burnley,Midfielder,Short-pass circulator,51.7,30.0,75.0,52.5,0.44,55.0,True
+L. Milivojević,Crystal Palace,West Bromwich Albion,Midfielder,Short-pass circulator,53.1,31.0,77.0,43.5,0.675,61.0,True
+G. Xhaka,Arsenal,Huddersfield Town,Midfielder,Short-pass circulator,78.94,47.0,114.0,80.5,0.435,50.0,True
+J. Henderson,Liverpool,Brighton & Hove Albion,Midfielder,Short-pass circulator,88.72,54.0,128.0,75.5,0.643,124.0,True
+D. Blind,Manchester United,Watford,Defender,Left-flank wide,60.6,36.0,88.0,57.5,0.519,48.0,True
+Azpilicueta,Chelsea,Newcastle United,Defender,Short-pass circulator,71.55,43.0,103.0,73.5,0.426,84.0,True
+A. Laporte,Manchester City,Southampton,Defender,Short-pass circulator,82.99,50.0,120.0,87.5,0.395,77.0,True
+T. Carroll,Swansea City,Stoke City,Midfielder,Short-pass circulator,48.65,29.0,71.0,43.5,0.583,94.0,True

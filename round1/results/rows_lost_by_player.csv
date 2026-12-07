@@ -1,0 +1,442 @@
+player_id,player_name,team_name,rows_lost
+486252,A. Wan-Bissaka,Crystal Palace,3
+36,T. Alderweireld,Tottenham Hotspur,3
+38,D. Blind,Manchester United,3
+48,J. Vertonghen,Tottenham Hotspur,3
+54,C. Eriksen,Tottenham Hotspur,3
+56,D. Klaassen,Everton,3
+74,R. Klavan,Liverpool,3
+93,J. Guðmunds­son,Burnley,3
+107,E. Pieters,Stoke City,3
+116,G. Wijnaldum,Liverpool,3
+120,J. Locadia,Brighton & Hove Albion,3
+132,T. Kongolo,Huddersfield Town,3
+134,B. Martins Indi,Stoke City,3
+160,D. Janmaat,Watford,3
+173,R. van La Parra,Huddersfield Town,3
+179,L. Narsingh,Swansea City,3
+447812,T. Edwards,Stoke City,3
+262,L. Fer,Swansea City,3
+284,M. van der Hoorn,Swansea City,3
+340,Cuco Martina,Everton,3
+370,V. van Dijk,Southampton,3
+383,D. Tadić,Southampton,3
+454,P. van Aanholt,Crystal Palace,3
+466,D. Pröpper,Brighton & Hove Albion,3
+285508,K. Iheanacho,Leicester City,3
+286825,J. Kenny,Everton,3
+286831,D. Solanke,Liverpool,3
+293686,J. Murphy,Newcastle United,3
+293687,D. Calvert-Lewin,Everton,3
+302518,L. Cook,AFC Bournemouth,3
+277002,F. Diabaté,Leicester City,3
+279717,A. Maitland-Niles,Arsenal,3
+282550,F. Hadergjonaj,Huddersfield Town,3
+283142,D. Gray,Leicester City,3
+284476,N. Vlašić,Everton,3
+257899,J. Gomez,Liverpool,3
+258162,Renato Sanches,Swansea City,3
+265318,E. Fernandes,West Ham United,3
+265366,W. Ndidi,Leicester City,3
+265673,Bernardo Silva,Manchester City,3
+268776,W. Hoedt,Southampton,3
+245813,L. Mousset,AFC Bournemouth,3
+246866,A. Mawson,Swansea City,3
+247248,S. March,Brighton & Hove Albion,3
+252365,D. Yedlin,Newcastle United,3
+254898,Kenedy,Newcastle United,3
+255935,I. Brown,Brighton & Hove Albion,3
+256998,E. Bailly,Manchester United,3
+257762,D. Sánchez,Tottenham Hotspur,3
+7944,W. Rooney,Everton,3
+7945,D. Welbeck,Arsenal,3
+7957,G. Johnson,Stoke City,3
+7958,M. Kelly,Crystal Palace,3
+7961,C. Adam,Stoke City,3
+7964,J. Henderson,Liverpool,3
+7967,J. Shelvey,Newcastle United,3
+7970,A. Carroll,West Ham United,3
+7929,T. Cleverley,Watford,3
+7932,D. Fletcher,Stoke City,3
+7934,J. Lingard,Manchester United,3
+7936,P. Pogba,Manchester United,3
+7938,A. Valencia,Manchester United,3
+7939,A. Young,Manchester United,3
+7941,J. Hernández,West Ham United,3
+7905,R. Lukaku,Manchester United,3
+7906,Juan Mata,Manchester United,3
+7907,D. Sturridge,Liverpool,3
+7914,J. Evans,West Bromwich Albion,3
+7915,P. Evra,West Ham United,3
+7918,P. Jones,Manchester United,3
+7919,M. Keane,Everton,3
+7922,C. Smalling,Manchester United,3
+7870,A. Ramsey,Arsenal,3
+7873,J. Wilshere,Arsenal,3
+7879,T. Walcott,Everton,3
+7885,R. Bertrand,Southampton,3
+7887,G. Cahill,Chelsea,3
+7888,N. Chalobah,Watford,3
+7892,David Luiz,Chelsea,3
+7899,Oriol Romeu,Southampton,3
+8242,S. Duffy,Brighton & Hove Albion,3
+8245,P. Jagielka,Everton,3
+8249,M. Fellaini,Manchester United,3
+8277,K. Walker,Manchester City,3
+8284,A. Lennon,Everton,3
+8285,J. Livermore,West Bromwich Albion,3
+8142,J. Puncheon,Crystal Palace,3
+8143,M. Schneiderlin,Everton,3
+8144,J. Ward-Prowse,Southampton,3
+8186,S. Dann,Crystal Palace,3
+8192,M. Olsson,Swansea City,3
+8221,J. Ward,Crystal Palace,3
+8239,L. Baines,Everton,3
+8240,S. Coleman,Everton,3
+8086,D. Stephens,Brighton & Hove Albion,3
+8116,N. Redmond,Southampton,3
+8125,J. Cork,Burnley,3
+8126,José Fonte,West Ham United,3
+8135,L. Shaw,Manchester United,3
+8136,J. Stephens,Southampton,3
+7978,P. Dummett,Newcastle United,3
+7988,Y. Cabaye,Crystal Palace,3
+7989,D. Gosling,AFC Bournemouth,3
+8004,C. Clark,Newcastle United,3
+8005,J. Collins,West Ham United,3
+8013,M. Albrighton,Leicester City,3
+8032,Marcos Alonso,Chelsea,3
+8488,W. Morgan,Leicester City,3
+8495,D. Drinkwater,Chelsea,3
+8498,A. King,Leicester City,3
+8501,J. Schlupp,Crystal Palace,3
+8516,P. Bardsley,Burnley,3
+8530,J. McClean,West Bromwich Albion,3
+8553,W. Reid,West Ham United,3
+8554,J. Tomkins,Crystal Palace,3
+8384,S. Long,Southampton,3
+8416,G. Murray,Brighton & Hove Albion,3
+8422,W. Zaha,Crystal Palace,3
+8433,S. Ward,Burnley,3
+8460,A. Smith,AFC Bournemouth,3
+8464,F. Delph,Manchester City,3
+8471,A. Townsend,Crystal Palace,3
+8325,S. Agüero,Manchester City,3
+8336,K. Naughton,Swansea City,3
+8351,A. Surman,AFC Bournemouth,3
+8360,C. Dawson,West Bromwich Albion,3
+8362,G. McAuley,West Bromwich Albion,3
+8370,C. Brunt,West Bromwich Albion,3
+8290,A. Pritchard,Huddersfield Town,3
+8292,D. Rose,Tottenham Hotspur,3
+8296,J. Defoe,AFC Bournemouth,3
+8307,V. Kompany,Manchester City,3
+8313,P. Zabaleta,West Ham United,3
+8314,G. Barry,West Bromwich Albion,3
+8317,David Silva,Manchester City,3
+8319,J. Milner,Liverpool,3
+8955,D. Ings,Liverpool,3
+8958,J. Rodriguez,West Bromwich Albion,3
+8959,J. Stanislas,AFC Bournemouth,3
+8976,T. Carroll,Swansea City,3
+8980,J. Hendrick,Burnley,3
+8981,W. Hughes,Watford,3
+9097,L. Dunk,Brighton & Hove Albion,3
+9123,A. Barnes,Burnley,3
+8833,J. Lascelles,Newcastle United,3
+8889,A. Mariappa,Watford,3
+8897,J. Hogg,Huddersfield Town,3
+8903,T. Deeney,Watford,3
+8925,A. Westwood,Burnley,3
+8944,B. Mee,Burnley,3
+8945,K. Trippier,Tottenham Hotspur,3
+8953,C. Austin,Southampton,3
+8643,M. Lowton,Burnley,3
+8653,H. Maguire,Leicester City,3
+8677,M. Antonio,West Ham United,3
+8686,H. Robson-Kanu,West Bromwich Albion,3
+8717,H. Kane,Tottenham Hotspur,3
+8731,R. Shawcross,Stoke City,3
+8747,P. Crouch,Stoke City,3
+8561,M. Noble,West Ham United,3
+8582,A. Cresswell,West Ham United,3
+8620,M. Diamé,Newcastle United,3
+8623,J. McArthur,Crystal Palace,3
+8624,J. McCarthy,Everton,3
+8625,V. Moses,Chelsea,3
+8627,B. Watson,Watford,3
+11066,R. Sterling,Manchester City,3
+11078,T. Smith,Huddersfield Town,3
+11152,M. Dembélé,Tottenham Hotspur,3
+11294,S. Arfield,Burnley,3
+11669,C. Wilson,AFC Bournemouth,3
+12536,D. Gayle,Newcastle United,3
+12829,J. Vardy,Leicester City,3
+9532,S. Berahino,Stoke City,3
+9623,R. Brady,Burnley,3
+9637,J. King,AFC Bournemouth,3
+9739,J. Ibe,AFC Bournemouth,3
+10108,K. Long,Burnley,3
+10252,S. Clucas,Swansea City,3
+10663,A. Gray,Watford,3
+9283,H. Arter,AFC Bournemouth,3
+9285,C. Daniels,AFC Bournemouth,3
+9293,M. Pugh,AFC Bournemouth,3
+9380,J. Stones,Manchester City,3
+9403,C. Cathcart,Watford,3
+9414,M. Phillips,West Bromwich Albion,3
+9419,T. Ince,Huddersfield Town,3
+9433,J. Tarkowski,Burnley,3
+9127,S. Vokes,Burnley,3
+9164,C. Taylor,Burnley,3
+9194,Y. Bolasie,Everton,3
+9206,C. Wood,Burnley,3
+9227,M. Ritchie,Newcastle United,3
+9277,S. Cook,AFC Bournemouth,3
+9279,S. Francis,AFC Bournemouth,3
+9280,S. Malone,Huddersfield Town,3
+20593,R. Pereyra,Watford,3
+20612,S. Mustafi,Arsenal,3
+20620,Pedro Obiang,West Ham United,3
+20855,E. Schelotto,Brighton & Hove Albion,3
+20857,M. Gabbiadini,Southampton,3
+21095,M. Darmian,Manchester United,3
+21100,A. Ogbonna,West Ham United,3
+21160,M. Britos,Watford,3
+15823,D. Williams,Huddersfield Town,3
+16122,E. Kachunga,Huddersfield Town,3
+16436,C. Quaner,Huddersfield Town,3
+18550,E. Can,Liverpool,3
+20441,E. Lamela,Tottenham Hotspur,3
+20505,S. Okaka,Watford,3
+14869,S. Kolašinac,Arsenal,3
+14870,J. Matip,Liverpool,3
+14911,Son Heung-Min,Tottenham Hotspur,3
+15054,M. Diouf,Stoke City,3
+15198,E. Choupo-Moting,Stoke City,3
+15215,C. Schindler,Huddersfield Town,3
+15526,P. Groß,Brighton & Hove Albion,3
+15808,Roberto Firmino,Liverpool,3
+13484,D. Alli,Tottenham Hotspur,3
+14688,S. Prödl,Watford,3
+14703,M. Arnautović,West Ham United,3
+14748,A. Rüdiger,Chelsea,3
+14763,S. Okazaki,Leicester City,3
+14796,C. Löwe,Huddersfield Town,3
+14808,İ. Gündoğan,Manchester City,3
+14853,C. Fuchs,Leicester City,3
+26136,B. Mendy,Manchester City,3
+26150,R. Mahrez,Leicester City,3
+26495,G. Bong,Brighton & Hove Albion,3
+26499,A. Masuaku,West Ham United,3
+28291,T. Bakayoko,Chelsea,3
+28292,A. Doucouré,Watford,3
+29640,M. Lemina,Southampton,3
+25798,E. Capoue,Watford,3
+25804,M. Sissoko,Tottenham Hotspur,3
+25854,K. Zouma,Stoke City,3
+25865,B. Sako,Crystal Palace,3
+25867,P. Aubameyang,Arsenal,3
+25885,M. Wagué,Watford,3
+25950,A. Knockaert,Brighton & Hove Albion,3
+25553,Azpilicueta,Chelsea,3
+25571,J. Ayew,Swansea City,3
+25572,A. Ayew,West Ham United,3
+25706,I. Gueye,Everton,3
+25707,E. Hazard,Chelsea,3
+25747,S. Mané,Liverpool,3
+25785,S. Aurier,Tottenham Hotspur,3
+21164,F. Fernández,Swansea City,3
+22889,D. Zappacosta,Chelsea,3
+25393,D. Lovren,Liverpool,3
+25413,A. Lacazette,Arsenal,3
+25430,M. Sakho,Crystal Palace,3
+25537,G. Krychowiak,West Bromwich Albion,3
+62224,R. Fraser,AFC Bournemouth,3
+62389,A. Mooy,Huddersfield Town,3
+64966,M. Suttner,Brighton & Hove Albion,3
+65254,K. Wimmer,Stoke City,3
+68085,C. Kabasele,Watford,3
+70083,Danilo,Manchester City,3
+70085,E. Mangala,Manchester City,3
+55224,A. Sørloth,Crystal Palace,3
+55979,M. Jørgensen,Huddersfield Town,3
+58978,G. Cameron,Stoke City,3
+61961,B. Kayal,Brighton & Hove Albion,3
+61962,Sung-Yeung Ki,Swansea City,3
+61967,V. Wanyama,Tottenham Hotspur,3
+61988,S. Davis,Southampton,3
+38377,L. Depoitre,Huddersfield Town,3
+40787,Emerson,Chelsea,3
+41174,M. Lanzini,West Ham United,3
+49859,A. Dragović,Leicester City,3
+49872,X. Shaqiri,Stoke City,3
+49876,G. Xhaka,Arsenal,3
+49971,M. Bauer,Stoke City,3
+31528,N. Kanté,Chelsea,3
+32636,C. Tosun,Everton,3
+32968,N. Amrabat,Watford,3
+37725,C. Kouyaté,West Ham United,3
+37726,C. Mbemba,Newcastle United,3
+38021,K. De Bruyne,Manchester City,3
+38031,C. Benteke,Crystal Palace,3
+38093,M. Batshuayi,Chelsea,3
+105333,Willian,Chelsea,3
+105338,H. Mkhitaryan,Manchester United,3
+105339,Fernandinho,Manchester City,3
+119951,Ahmed Hegazy,West Bromwich Albion,3
+120339,Mohamed Elneny,Arsenal,3
+120353,Mohamed Salah,Liverpool,3
+86239,G. Carrillo,Southampton,3
+86308,C. Yacob,West Bromwich Albion,3
+91381,J. Izquierdo,Brighton & Hove Albion,3
+92899,J. Holebas,Watford,3
+92947,K. Stafylidis,Stoke City,3
+101652,M. Rojo,Manchester United,3
+71703,V. Lindelöf,Manchester United,3
+77546,A. Williams,Everton,3
+77548,J. Allen,Stoke City,3
+77550,L. Britton,Swansea City,3
+77552,N. Dyer,Swansea City,3
+77557,W. Routledge,Swansea City,3
+77558,G. Sigurðsson,Everton,3
+70086,N. Otamendi,Manchester City,3
+70092,S. Defour,Burnley,3
+70122,N. Matić,Manchester United,3
+70156,A. Carrillo,Watford,3
+70215,C. Atsu,Newcastle United,3
+70389,Cédric Soares,Southampton,3
+70403,Adrien Silva,Leicester City,3
+70965,João Mário,West Ham United,3
+230883,Ayoze Pérez,Newcastle United,3
+235555,R. Loftus-Cheek,Crystal Palace,3
+239411,T. Mings,AFC Bournemouth,3
+240032,J. Bednarek,Southampton,3
+240070,H. Winks,Tottenham Hotspur,3
+240559,J. Riedewald,Crystal Palace,3
+241564,O. Zinchenko,Manchester City,3
+245364,L. Sané,Manchester City,3
+210044,E. Dier,Tottenham Hotspur,3
+214654,S. Mounié,Huddersfield Town,3
+215983,S. Boufal,Southampton,3
+217078,D. Amartey,Leicester City,3
+222220,A. Robertson,Liverpool,3
+230020,A. Iwobi,Arsenal,3
+136441,B. Davies,Tottenham Hotspur,3
+145692,O. Niasse,Everton,3
+149019,D. Simpson,Leicester City,3
+167145,Bellerín,Arsenal,3
+171283,C. Chambers,Arsenal,3
+189821,M. Zeegelaar,Watford,3
+192748,M. James,Leicester City,3
+207164,B. N'Diaye,Stoke City,3
+127537,L. Milivojević,Crystal Palace,3
+134102,N. Aké,AFC Bournemouth,3
+134294,I. Hayden,Newcastle United,3
+134351,B. Afobe,AFC Bournemouth,3
+134502,A. Laporte,Manchester City,3
+134513,A. Martial,Manchester United,3
+135103,A. Christensen,Chelsea,3
+135114,P. Højbjerg,Southampton,3
+413002,K. Mavropanos,Arsenal,3
+419784,H. Choudhury,Leicester City,3
+434159,S. Field,West Bromwich Albion,3
+471,W. Bony,Swansea City,3
+386197,C. Roberts,Swansea City,3
+397168,T. Fosu-Mensah,Crystal Palace,3
+397174,S. McTominay,Manchester United,3
+397178,M. Rashford,Manchester United,3
+346101,T. Alexander-Arnold,Liverpool,3
+350976,B. Chilwell,Leicester City,3
+353236,T. Davies,Everton,3
+355937,M. Holgate,Everton,3
+370224,R. Holding,Arsenal,3
+377071,Richarlison,Watford,3
+379209,D. Rice,West Ham United,3
+303357,P. Billing,Huddersfield Town,3
+332605,Ramadan Sobhi,Stoke City,3
+339789,Mikel Merino,Newcastle United,3
+340386,Gabriel Jesus,Manchester City,3
+343951,T. Abraham,Swansea City,3
+4908,Alberto Moreno,Liverpool,3
+5281,A. Nyom,West Bromwich Albion,3
+5911,Sandro,Everton,3
+7853,K. Gibbs,West Bromwich Albion,3
+7855,L. Koscielny,Arsenal,3
+7856,P. Mertesacker,Arsenal,3
+7868,A. Oxlade-Chamberlain,Arsenal,3
+3560,Nacho Monreal,Arsenal,3
+3577,S. Rondón,West Bromwich Albion,3
+3657,T. Hemed,Brighton & Hove Albion,3
+3802,Philippe Coutinho,Liverpool,3
+3928,Vicente Iborra,Leicester City,3
+4365,Roque Mesa,Swansea City,3
+3350,Fàbregas,Chelsea,3
+3351,Kiko Femenía,Watford,3
+3360,Pedro,Chelsea,3
+3361,A. Sánchez,Arsenal,3
+3413,Ander Herrera,Manchester United,3
+3436,Javi Manquillo,Newcastle United,3
+3523,F. Lejeune,Newcastle United,3
+703,M. Yoshida,Southampton,3
+3278,Bruno Saltor,Brighton & Hove Albion,3
+3319,M. Özil,Arsenal,3
+3324,Álvaro Morata,Chelsea,3
+3326,Jesé Rodríguez,Stoke City,3
+3327,Joselu,Newcastle United,3
+3348,Deulofeu,Watford,3
+4255,L. Ulloa,Brighton & Hove Albion,2
+92922,K. Mirallas,Everton,2
+77541,Àngel Rangel,Swansea City,2
+402884,K. Walker-Peters,Tottenham Hotspur,2
+415748,J. Tymon,Stoke City,2
+397098,R. Nelson,Arsenal,2
+346071,O. Burke,West Bromwich Albion,2
+119630,I. Slimani,Leicester City,2
+442211,A. Sabiri,Huddersfield Town,2
+224206,S. Byram,West Ham United,2
+8246,R. Barkley,Chelsea,2
+281135,M. Targett,Southampton,2
+288865,O. McBurnie,Swansea City,2
+274488,J. Lolley,Huddersfield Town,2
+270828,G. N'Koudou,Burnley,2
+261,N. Chadli,West Bromwich Albion,2
+8392,N. Clyne,Liverpool,2
+8761,M. Cranie,Huddersfield Town,2
+13451,C. Goldson,Brighton & Hove Albion,2
+26010,O. Giroud,Chelsea,2
+25415,J. Pied,Southampton,2
+61979,K. Bartley,Swansea City,2
+40765,Lucas Moura,Tottenham Hotspur,2
+8374,J. Morrison,West Bromwich Albion,2
+8272,Y. Kaboul,Watford,2
+86325,Ramiro Funes Mori,Everton,1
+415747,J. Simpson,AFC Bournemouth,1
+399564,L. Sørensen,Stoke City,1
+227756,J. Boga,Chelsea,1
+447379,B. Baningime,Everton,1
+337225,R. Aarons,Newcastle United,1
+3557,Jesús Gámez,Newcastle United,1
+7864,F. Coquelin,Arsenal,1
+3424,Fernando Llorente,Tottenham Hotspur,1
+3343,I. Afellay,Stoke City,1
+302520,J. Sims,Southampton,1
+346159,J. Willock,Arsenal,1
+406682,A. Lookman,Everton,1
+62091,J. Murphy,Brighton & Hove Albion,1
+8324,Y. Touré,Manchester City,1
+8583,D. Delaney,Crystal Palace,1
+20450,Bojan,Stoke City,1
+9622,L. Rosenior,Brighton & Hove Albion,1
+20420,Z. Ibrahimović,Manchester United,1
+21333,Y. Benalouane,Leicester City,1
+25604,H. Saivet,Newcastle United,1
+26010,O. Giroud,Arsenal,1
+119630,I. Slimani,Newcastle United,1
+8140,A. Lallana,Liverpool,1
+8017,S. Ireland,Stoke City,1
+8049,Lee Chung-Yong,Crystal Palace,1
+7928,M. Carrick,Manchester United,1
+259531,E. Hyndman,AFC Bournemouth,1
+279709,K. Palmer,Huddersfield Town,1
+297733,S. McQueen,Southampton,1
