@@ -1,0 +1,798 @@
+{
+ "config.seed": 42,
+ "config.train_end": "2018-01-31 23:59:59",
+ "config.val_end": "2018-03-31 23:59:59",
+ "data.raw_event_rows": 643150,
+ "data.pass_events_eventId8": 328657,
+ "data.restart_events_eventId3_excluded": 36423,
+ "data.matches": 380,
+ "data.rows": 7600,
+ "data.columns_core": 10,
+ "data.players": 439,
+ "data.teams": 20,
+ "data.first_kickoff": "2017-08-11 18:45:00",
+ "data.last_kickoff": "2018-05-13 14:00:00",
+ "data.target_mean": 39.01578947368421,
+ "data.target_var": 449.974484177281,
+ "data.target_var_over_mean": 11.53313799995729,
+ "data.target_zeros": 0,
+ "data.null_substitution_team_matches": 5,
+ "data.goalkeeper_starters_excluded": 760,
+ "data.role_counts": {
+  "Defender": 3169,
+  "Midfielder": 3024,
+  "Forward": 1407
+ },
+ "check.prior_mean_recomputed_rows": 200,
+ "rows.eligible_total": 6362,
+ "rows.lost_3start_total": 1238,
+ "rows.all.train": 5000,
+ "rows.eligible.train": 3871,
+ "rows.lost_3start.train": 1129,
+ "rows.all.val": 1240,
+ "rows.eligible.val": 1180,
+ "rows.lost_3start.val": 60,
+ "rows.all.test": 1360,
+ "rows.eligible.test": 1311,
+ "rows.lost_3start.test": 49,
+ "rows.lost_3start_players": 439,
+ "rows.lost_3start_players_never_eligible": 66,
+ "roles.players_profiled_train": 348,
+ "roles.pca_components": 5,
+ "roles.pca_explained_variance": [
+  0.41984033482197564,
+  0.23449887044606116,
+  0.09875699703570347,
+  0.07682419060292538,
+  0.06975484465257639
+ ],
+ "roles.pca_explained_variance_cum": 0.8996752375592421,
+ "roles.k": 6,
+ "roles.silhouette_by_k": {
+  "3": 0.2763888962547468,
+  "4": 0.28688859206819733,
+  "5": 0.28056149268843616,
+  "6": 0.3080032945688908,
+  "7": 0.2966532206774601,
+  "8": 0.2506434665961908
+ },
+ "roles.cluster_labels": {
+  "0": "Left-flank wide",
+  "1": "Short-pass circulator",
+  "2": "Deep long-ball distributor",
+  "3": "Right-flank wide",
+  "4": "Advanced creator",
+  "5": "Target / aerial forward"
+ },
+ "features.filled_missing": {
+  "team_roll5": 0,
+  "opp_allowed_role": 0,
+  "rest_days": 0
+ },
+ "features.sets": {
+  "no_role": [
+   "log_p_mean_season",
+   "log_p_mean_last3",
+   "log_p_mean_last5",
+   "log_p_ewm",
+   "log_n_prior",
+   "log_team_roll5",
+   "log_opp_allowed_role",
+   "was_home",
+   "rest_days_c"
+  ],
+  "broad_role": [
+   "log_p_mean_season",
+   "log_p_mean_last3",
+   "log_p_mean_last5",
+   "log_p_ewm",
+   "log_n_prior",
+   "log_team_roll5",
+   "log_opp_allowed_role",
+   "was_home",
+   "rest_days_c",
+   "role_Forward",
+   "role_Midfielder"
+  ],
+  "learned_role": [
+   "log_p_mean_season",
+   "log_p_mean_last3",
+   "log_p_mean_last5",
+   "log_p_ewm",
+   "log_n_prior",
+   "log_team_roll5",
+   "log_opp_allowed_role",
+   "was_home",
+   "rest_days_c",
+   "pc1",
+   "pc2",
+   "pc3",
+   "pc4",
+   "pc5",
+   "cl_1",
+   "cl_2",
+   "cl_3",
+   "cl_4",
+   "cl_5"
+  ]
+ },
+ "check.overdispersion_train_var_over_mean": 11.215822700533012,
+ "tuning.knn.k": 80,
+ "tuning.nb_no_role.penalty": "lasso",
+ "tuning.nb_no_role.lambda": 0.03162277660168379,
+ "tuning.nb_no_role.val_nll": 3.994702801105834,
+ "model.nb_no_role.alpha_dispersion": 0.09967273243006126,
+ "tuning.nb_broad_role.penalty": "lasso",
+ "tuning.nb_broad_role.lambda": 0.03162277660168379,
+ "tuning.nb_broad_role.val_nll": 3.991422849337163,
+ "model.nb_broad_role.alpha_dispersion": 0.09690098412252304,
+ "tuning.nb_learned_role.penalty": "ridge",
+ "tuning.nb_learned_role.lambda": 0.01,
+ "tuning.nb_learned_role.val_nll": 3.9922512312621574,
+ "model.nb_learned_role.alpha_dispersion": 0.0986753540728923,
+ "test.train_mean.mae": 16.26964383577366,
+ "test.train_mean.rmse": 21.450536893225756,
+ "test.train_mean.bias": -0.07836286506165141,
+ "test.season_mean.mae": 10.625168445186874,
+ "test.season_mean.rmse": 14.364651508085531,
+ "test.season_mean.bias": -0.42161950877005866,
+ "test.last5_mean.mae": 10.79308415967455,
+ "test.last5_mean.rmse": 14.551693788044934,
+ "test.last5_mean.bias": 0.05720823798627005,
+ "test.knn.mae": 10.326773455377575,
+ "test.knn.rmse": 13.83080112584259,
+ "test.knn.bias": 0.20978260869565202,
+ "test.nb_no_role.mae": 10.135076692430648,
+ "test.nb_no_role.rmse": 13.59526457414548,
+ "test.nb_no_role.bias": 0.20194676974238848,
+ "test.nb_no_role.nll": 3.9117065398333275,
+ "test.nb_no_role.coverage_50": 0.5690312738367659,
+ "test.nb_no_role.width_50": 18.60793287566743,
+ "test.nb_no_role.coverage_80": 0.8451563691838292,
+ "test.nb_no_role.width_80": 35.49122807017544,
+ "test.nb_no_role.coverage_90": 0.9244851258581236,
+ "test.nb_no_role.width_90": 45.68039664378337,
+ "test.nb_no_role.pit_ks_stat": 0.03496651842093812,
+ "test.nb_broad_role.mae": 10.005961527678677,
+ "test.nb_broad_role.rmse": 13.452425123327513,
+ "test.nb_broad_role.bias": 0.2299132929232402,
+ "test.nb_broad_role.nll": 3.9013052810939546,
+ "test.nb_broad_role.coverage_50": 0.5797101449275363,
+ "test.nb_broad_role.width_50": 18.435545385202136,
+ "test.nb_broad_role.coverage_80": 0.8459191456903128,
+ "test.nb_broad_role.width_80": 35.154843630816174,
+ "test.nb_broad_role.coverage_90": 0.9229595728451564,
+ "test.nb_broad_role.width_90": 45.22273073989321,
+ "test.nb_broad_role.pit_ks_stat": 0.03735514241533644,
+ "test.nb_learned_role.mae": 10.046767325668107,
+ "test.nb_learned_role.rmse": 13.44887598252479,
+ "test.nb_learned_role.bias": 0.20829013679305913,
+ "test.nb_learned_role.nll": 3.9059539289282283,
+ "test.nb_learned_role.coverage_50": 0.5697940503432495,
+ "test.nb_learned_role.width_50": 18.516399694889397,
+ "test.nb_learned_role.coverage_80": 0.8497330282227308,
+ "test.nb_learned_role.width_80": 35.37147215865751,
+ "test.nb_learned_role.coverage_90": 0.9252479023646072,
+ "test.nb_learned_role.width_90": 45.52021357742181,
+ "test.nb_learned_role.pit_ks_stat": 0.033624554726619404,
+ "val.train_mean.mae": 16.46096074279636,
+ "val.season_mean.mae": 11.281001011225412,
+ "val.last5_mean.mae": 11.716963276836157,
+ "val.knn.mae": 10.91833686440678,
+ "val.nb_no_role.mae": 10.79527766626651,
+ "val.nb_broad_role.mae": 10.707765555410933,
+ "val.nb_learned_role.mae": 10.66479263153,
+ "test.train_mean.mae_ci95": [
+  14.901440848129926,
+  17.722007635220653
+ ],
+ "test.season_mean.mae_ci95": [
+  9.676106425194977,
+  11.562190073824913
+ ],
+ "test.last5_mean.mae_ci95": [
+  9.79400501607174,
+  11.784195855781343
+ ],
+ "test.knn.mae_ci95": [
+  9.525052777193185,
+  11.098810106754694
+ ],
+ "test.nb_no_role.mae_ci95": [
+  9.339169521367342,
+  10.971216862478519
+ ],
+ "test.nb_broad_role.mae_ci95": [
+  9.203390293018902,
+  10.83966315965043
+ ],
+ "test.nb_learned_role.mae_ci95": [
+  9.245113252159483,
+  10.876556699294545
+ ],
+ "compare.nb_broad_role_minus_nb_no_role.mae.point": -0.12911516475197082,
+ "compare.nb_broad_role_minus_nb_no_role.mae.ci95": [
+  -0.25125634545198433,
+  -0.004595811665484157
+ ],
+ "compare.nb_broad_role_minus_nb_no_role.mae.share_boot_below_0": 0.979,
+ "compare.nb_learned_role_minus_nb_no_role.mae.point": -0.08830936676254098,
+ "compare.nb_learned_role_minus_nb_no_role.mae.ci95": [
+  -0.16472199919196578,
+  -0.006406405089065848
+ ],
+ "compare.nb_learned_role_minus_nb_no_role.mae.share_boot_below_0": 0.984,
+ "compare.nb_learned_role_minus_nb_broad_role.mae.point": 0.04080579798942985,
+ "compare.nb_learned_role_minus_nb_broad_role.mae.ci95": [
+  -0.08211917843833741,
+  0.16235815734404183
+ ],
+ "compare.nb_learned_role_minus_nb_broad_role.mae.share_boot_below_0": 0.237,
+ "compare.nb_no_role_minus_season_mean.mae.point": -0.49009175275622674,
+ "compare.nb_no_role_minus_season_mean.mae.ci95": [
+  -0.9214573734743556,
+  -0.07165535614588897
+ ],
+ "compare.nb_no_role_minus_season_mean.mae.share_boot_below_0": 0.987,
+ "test.rows": 1311,
+ "test.matches": 68,
+ "bootstrap.n_resamples": 1000,
+ "bootstrap.unit": "test match",
+ "sim.test_share_actual_over": 0.4698703279938978,
+ "sim.nb_no_role.brier": 0.23325876621032118,
+ "sim.nb_no_role.logloss": 0.6582819589544965,
+ "sim.nb_broad_role.brier": 0.23025953075675895,
+ "sim.nb_broad_role.logloss": 0.6512434195394575,
+ "sim.nb_learned_role.brier": 0.23185557686737704,
+ "sim.nb_learned_role.logloss": 0.6549084884546935,
+ "sim.constant_0.5.brier": 0.25,
+ "sim.base_rate.train_val_over_rate": 0.5012868738863592,
+ "sim.base_rate.brier": 0.25007920222061786,
+ "sim.base_rate_test_oracle.brier": 0.24909220286480468,
+ "demo.rule": "2018-05-13 fixtures, first 8 by match_id, top learned-role forecast per match",
+ "runtime_seconds_notebook": 415.4,
+ "env.python": "3.13.18",
+ "test.poisson_no_role.mae": 10.173407876470726,
+ "test.poisson_no_role.rmse": 13.586313751643571,
+ "test.poisson_no_role.bias": 0.3805068318883298,
+ "test.poisson_no_role.nll": 4.813607703667234,
+ "test.poisson_no_role.coverage_50": 0.2967200610221205,
+ "test.poisson_no_role.width_50": 8.371472158657513,
+ "test.poisson_no_role.coverage_80": 0.5064836003051106,
+ "test.poisson_no_role.width_80": 15.875667429443173,
+ "test.poisson_no_role.coverage_90": 0.623951182303585,
+ "test.poisson_no_role.width_90": 20.37070938215103,
+ "test.poisson_no_role.pit_ks_stat": 0.19196208017339397,
+ "tuning.poisson_no_role.penalty": "lasso",
+ "tuning.poisson_no_role.lambda": 0.1,
+ "test.poisson_broad_role.mae": 10.06056949609832,
+ "test.poisson_broad_role.rmse": 13.468187526536015,
+ "test.poisson_broad_role.bias": 0.3901082900030885,
+ "test.poisson_broad_role.nll": 4.775862786808402,
+ "test.poisson_broad_role.coverage_50": 0.3005339435545385,
+ "test.poisson_broad_role.width_50": 8.365369946605645,
+ "test.poisson_broad_role.coverage_80": 0.5194508009153318,
+ "test.poisson_broad_role.width_80": 15.875667429443173,
+ "test.poisson_broad_role.coverage_90": 0.6247139588100686,
+ "test.poisson_broad_role.width_90": 20.37528604118993,
+ "test.poisson_broad_role.pit_ks_stat": 0.1922530156305355,
+ "tuning.poisson_broad_role.penalty": "lasso",
+ "tuning.poisson_broad_role.lambda": 0.1,
+ "test.poisson_learned_role.mae": 10.066582559630625,
+ "test.poisson_learned_role.rmse": 13.41635645895278,
+ "test.poisson_learned_role.bias": 0.38523254471940377,
+ "test.poisson_learned_role.nll": 4.771481553814385,
+ "test.poisson_learned_role.coverage_50": 0.3005339435545385,
+ "test.poisson_learned_role.width_50": 8.350877192982455,
+ "test.poisson_learned_role.coverage_80": 0.5072463768115942,
+ "test.poisson_learned_role.width_80": 15.875667429443173,
+ "test.poisson_learned_role.coverage_90": 0.6254767353165522,
+ "test.poisson_learned_role.width_90": 20.360793287566743,
+ "test.poisson_learned_role.pit_ks_stat": 0.1947723545408372,
+ "tuning.poisson_learned_role.penalty": "lasso",
+ "tuning.poisson_learned_role.lambda": 0.01,
+ "g4.role.Defender.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 549,
+  "point": -0.16978816044053247,
+  "ci95": [
+   -0.3097091573071504,
+   -0.019344049908700926
+  ]
+ },
+ "g4.role.Defender.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 549,
+  "point": -0.21423062085237987,
+  "ci95": [
+   -0.3512952608874247,
+   -0.0723381323245517
+  ]
+ },
+ "g4.role.Forward.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 229,
+  "point": -0.027364709356474393,
+  "ci95": [
+   -0.265669020618308,
+   0.20296303422397124
+  ]
+ },
+ "g4.role.Forward.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 229,
+  "point": 0.040956748863535175,
+  "ci95": [
+   -0.05447150296146139,
+   0.13622281100527664
+  ]
+ },
+ "g4.role.Midfielder.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 533,
+  "point": -0.1309376406479288,
+  "ci95": [
+   -0.29870372815451096,
+   0.042433997031033496
+  ]
+ },
+ "g4.role.Midfielder.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 533,
+  "point": -0.01414646241553541,
+  "ci95": [
+   -0.12589225567525789,
+   0.09377820021923909
+  ]
+ },
+ "g4.learned_role.Advanced creator.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 331,
+  "point": -0.16571492692661138,
+  "ci95": [
+   -0.36949898949116805,
+   0.025849791591288834
+  ]
+ },
+ "g4.learned_role.Advanced creator.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 331,
+  "point": -0.01341565276238299,
+  "ci95": [
+   -0.12299410417569812,
+   0.08661375912741365
+  ]
+ },
+ "g4.learned_role.Deep long-ball distributor.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 222,
+  "point": -0.14312431864877695,
+  "ci95": [
+   -0.31465508032235995,
+   0.041584792469090096
+  ]
+ },
+ "g4.learned_role.Deep long-ball distributor.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 222,
+  "point": -0.19967987494658068,
+  "ci95": [
+   -0.41899219067502447,
+   0.02485640189944313
+  ]
+ },
+ "g4.learned_role.Left-flank wide.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 142,
+  "point": -0.08327650402952536,
+  "ci95": [
+   -0.26736732966458676,
+   0.11712376061374792
+  ]
+ },
+ "g4.learned_role.Left-flank wide.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 142,
+  "point": -0.2354643517302506,
+  "ci95": [
+   -0.41647030413149244,
+   -0.05125932702322441
+  ]
+ },
+ "g4.learned_role.Right-flank wide.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 142,
+  "point": -0.09505037876513356,
+  "ci95": [
+   -0.28634444216879057,
+   0.08451293312486496
+  ]
+ },
+ "g4.learned_role.Right-flank wide.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 142,
+  "point": -0.054996752698535545,
+  "ci95": [
+   -0.1787150807864132,
+   0.06976882499529048
+  ]
+ },
+ "g4.learned_role.Short-pass circulator.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 385,
+  "point": -0.14156408257029618,
+  "ci95": [
+   -0.36271671656844073,
+   0.09588815121161003
+  ]
+ },
+ "g4.learned_role.Short-pass circulator.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 385,
+  "point": -0.10693421963228644,
+  "ci95": [
+   -0.2881130193793451,
+   0.08042636679025113
+  ]
+ },
+ "g4.learned_role.Target / aerial forward.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 89,
+  "point": -0.03168710438975442,
+  "ci95": [
+   -0.2717100272351394,
+   0.21323142961617828
+  ]
+ },
+ "g4.learned_role.Target / aerial forward.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 89,
+  "point": 0.17315825690020858,
+  "ci95": [
+   0.030740995234193026,
+   0.3127229313317995
+  ]
+ },
+ "ablation.drop_player_history.delta_mae": {
+  "point": 2.000187346391222,
+  "ci95": [
+   1.621897408819249,
+   2.4093014583956203
+  ]
+ },
+ "ablation.drop_player_history.delta_nll": 0.16809705996999602,
+ "ablation.drop_team_form.delta_mae": {
+  "point": -0.06603044484334752,
+  "ci95": [
+   -0.19373804220571622,
+   0.06664266900054344
+  ]
+ },
+ "ablation.drop_team_form.delta_nll": -0.001292637204015179,
+ "ablation.drop_opponent.delta_mae": {
+  "point": 0.5603442113683474,
+  "ci95": [
+   0.07439719392913205,
+   1.021726722855219
+  ]
+ },
+ "ablation.drop_opponent.delta_nll": 0.05479680683323718,
+ "ablation.drop_home_and_rest.delta_mae": {
+  "point": 0.054654789003716786,
+  "ci95": [
+   -0.1197427181686268,
+   0.23006044095206407
+  ]
+ },
+ "ablation.drop_home_and_rest.delta_nll": 0.00852856859007911,
+ "ablation.drop_broad_role.delta_mae": {
+  "point": 0.12911516475197082,
+  "ci95": [
+   0.004595811665484151,
+   0.2512563454519843
+  ]
+ },
+ "ablation.drop_broad_role.delta_nll": 0.01040125873937292,
+ "walkforward.2018-02": {
+  "k": 6,
+  "pca_components": 5,
+  "fit_rows": 3871,
+  "scored_rows": 541,
+  "mae_no_role": 9.780969084156242,
+  "mae_broad_role": 9.652803758508238,
+  "mae_learned_role": 9.743680289755755
+ },
+ "walkforward.2018-03": {
+  "k": 6,
+  "pca_components": 5,
+  "fit_rows": 4412,
+  "scored_rows": 639,
+  "mae_no_role": 11.719894073721388,
+  "mae_broad_role": 11.691977525836288,
+  "mae_learned_role": 11.584530655563078
+ },
+ "walkforward.2018-04": {
+  "k": 6,
+  "pca_components": 5,
+  "fit_rows": 5051,
+  "scored_rows": 811,
+  "mae_no_role": 9.725011166346125,
+  "mae_broad_role": 9.557172390312038,
+  "mae_learned_role": 9.59970391719256
+ },
+ "walkforward.2018-05": {
+  "k": 6,
+  "pca_components": 5,
+  "fit_rows": 5862,
+  "scored_rows": 500,
+  "mae_no_role": 10.78022547578724,
+  "mae_broad_role": 10.711394367241427,
+  "mae_learned_role": 10.745424009356515
+ },
+ "walkforward.apr_may_clean.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 1311,
+  "point": -0.13007841467318926,
+  "ci95": [
+   -0.25248934214338853,
+   -0.0033708073172373466
+  ]
+ },
+ "walkforward.apr_may_clean.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 1311,
+  "point": -0.09078940677261826,
+  "ci95": [
+   -0.16729897313373296,
+   -0.004107044159871221
+  ]
+ },
+ "walkforward.apr_may_clean.nb_learned_role_minus_nb_broad_role.mae": {
+  "n": 1311,
+  "point": 0.039289007900570994,
+  "ci95": [
+   -0.09059693073742432,
+   0.1635261924295932
+  ]
+ },
+ "walkforward.apr_may_clean.nb_no_role.mae": 10.127457508619624,
+ "walkforward.apr_may_clean.nb_broad_role.mae": 9.997379093946435,
+ "walkforward.apr_may_clean.nb_learned_role.mae": 10.036668101847006,
+ "walkforward.feb_may_all.nb_broad_role_minus_nb_no_role.mae": {
+  "n": 2491,
+  "point": -0.10345600839449709,
+  "ci95": [
+   -0.19076195683468553,
+   -0.016482284681585725
+  ]
+ },
+ "walkforward.feb_may_all.nb_learned_role_minus_nb_no_role.mae": {
+  "n": 2491,
+  "point": -0.09060432527206963,
+  "ci95": [
+   -0.1438136873905699,
+   -0.035137257217880975
+  ]
+ },
+ "walkforward.feb_may_all.nb_learned_role_minus_nb_broad_role.mae": {
+  "n": 2491,
+  "point": 0.01285168312242746,
+  "ci95": [
+   -0.07637193711441737,
+   0.10254392727648874
+  ]
+ },
+ "walkforward.feb_may_all.nb_no_role.mae": 10.460703886566366,
+ "walkforward.feb_may_all.nb_broad_role.mae": 10.357247878171869,
+ "walkforward.feb_may_all.nb_learned_role.mae": 10.370099561294296,
+ "replication.England.raw_event_rows": 643150,
+ "replication.England.pass_events_eventId8": 328657,
+ "replication.England.matches": 380,
+ "replication.England.rows": 7600,
+ "replication.England.players": 439,
+ "replication.England.teams": 20,
+ "replication.England.first_kickoff": "2017-08-11 18:45:00",
+ "replication.England.last_kickoff": "2018-05-13 14:00:00",
+ "replication.England.target_mean": 39.01578947368421,
+ "replication.England.target_var_over_mean": 11.53313799995729,
+ "replication.England.target_zeros": 0,
+ "replication.England.rows.eligible.train": 3871,
+ "replication.England.rows.eligible.val": 1180,
+ "replication.England.rows.eligible.test": 1311,
+ "replication.England.test.matches": 68,
+ "replication.England.roles.k": 6,
+ "replication.England.roles.pca_components": 5,
+ "replication.England.rows.missing_role_eligible": 0,
+ "replication.England.tuning.nb_no_role.penalty": "lasso",
+ "replication.England.tuning.nb_no_role.lambda": 0.03162277660168379,
+ "replication.England.test.nb_no_role.mae": 10.135076692430648,
+ "replication.England.test.nb_no_role.nll": 3.9117065398333275,
+ "replication.England.tuning.nb_broad_role.penalty": "lasso",
+ "replication.England.tuning.nb_broad_role.lambda": 0.03162277660168379,
+ "replication.England.test.nb_broad_role.mae": 10.005961527678677,
+ "replication.England.test.nb_broad_role.nll": 3.9013052810939546,
+ "replication.England.tuning.nb_learned_role.penalty": "ridge",
+ "replication.England.tuning.nb_learned_role.lambda": 0.01,
+ "replication.England.test.nb_learned_role.mae": 10.046767325668107,
+ "replication.England.test.nb_learned_role.nll": 3.9059539289282283,
+ "replication.England.test.season_mean.mae": 10.625168445186874,
+ "replication.England.compare.nb_broad_role_minus_nb_no_role.mae.point": -0.12911516475197082,
+ "replication.England.compare.nb_broad_role_minus_nb_no_role.mae.ci95": [
+  -0.25125634545198433,
+  -0.004595811665484157
+ ],
+ "replication.England.compare.nb_learned_role_minus_nb_no_role.mae.point": -0.08830936676254098,
+ "replication.England.compare.nb_learned_role_minus_nb_no_role.mae.ci95": [
+  -0.16472199919196578,
+  -0.006406405089065848
+ ],
+ "replication.England.compare.nb_learned_role_minus_nb_broad_role.mae.point": 0.04080579798942985,
+ "replication.England.compare.nb_learned_role_minus_nb_broad_role.mae.ci95": [
+  -0.08211917843833741,
+  0.16235815734404183
+ ],
+ "replication.Spain.raw_event_rows": 628659,
+ "replication.Spain.pass_events_eventId8": 318722,
+ "replication.Spain.matches": 380,
+ "replication.Spain.rows": 7600,
+ "replication.Spain.players": 467,
+ "replication.Spain.teams": 20,
+ "replication.Spain.first_kickoff": "2017-08-18 18:15:00",
+ "replication.Spain.last_kickoff": "2018-05-20 18:45:00",
+ "replication.Spain.target_mean": 37.433157894736844,
+ "replication.Spain.target_var_over_mean": 9.086104937261121,
+ "replication.Spain.target_zeros": 2,
+ "replication.Spain.rows.eligible.train": 3020,
+ "replication.Spain.rows.eligible.val": 1601,
+ "replication.Spain.rows.eligible.test": 1666,
+ "replication.Spain.test.matches": 86,
+ "replication.Spain.roles.k": 5,
+ "replication.Spain.roles.pca_components": 5,
+ "replication.Spain.rows.missing_role_eligible": 0,
+ "replication.Spain.tuning.nb_no_role.penalty": "ridge",
+ "replication.Spain.tuning.nb_no_role.lambda": 0.1,
+ "replication.Spain.test.nb_no_role.mae": 9.424538489460312,
+ "replication.Spain.test.nb_no_role.nll": 3.859617811037972,
+ "replication.Spain.tuning.nb_broad_role.penalty": "ridge",
+ "replication.Spain.tuning.nb_broad_role.lambda": 0.03162277660168379,
+ "replication.Spain.test.nb_broad_role.mae": 9.257106596586375,
+ "replication.Spain.test.nb_broad_role.nll": 3.846324705805359,
+ "replication.Spain.tuning.nb_learned_role.penalty": "lasso",
+ "replication.Spain.tuning.nb_learned_role.lambda": 0.0031622776601683794,
+ "replication.Spain.test.nb_learned_role.mae": 9.380473868342776,
+ "replication.Spain.test.nb_learned_role.nll": 3.858983595600175,
+ "replication.Spain.test.season_mean.mae": 9.683767189421637,
+ "replication.Spain.compare.nb_broad_role_minus_nb_no_role.mae.point": -0.16743189287393712,
+ "replication.Spain.compare.nb_broad_role_minus_nb_no_role.mae.ci95": [
+  -0.2664613680405075,
+  -0.07172584138954825
+ ],
+ "replication.Spain.compare.nb_learned_role_minus_nb_no_role.mae.point": -0.04406462111753662,
+ "replication.Spain.compare.nb_learned_role_minus_nb_no_role.mae.ci95": [
+  -0.08979248522074727,
+  0.004204489927042851
+ ],
+ "replication.Spain.compare.nb_learned_role_minus_nb_broad_role.mae.point": 0.1233672717564005,
+ "replication.Spain.compare.nb_learned_role_minus_nb_broad_role.mae.ci95": [
+  0.030154571923527128,
+  0.2125653144938562
+ ],
+ "replication.Italy.raw_event_rows": 647372,
+ "replication.Italy.pass_events_eventId8": 337317,
+ "replication.Italy.matches": 380,
+ "replication.Italy.rows": 7600,
+ "replication.Italy.players": 455,
+ "replication.Italy.teams": 20,
+ "replication.Italy.first_kickoff": "2017-08-19 16:00:00",
+ "replication.Italy.last_kickoff": "2018-05-20 18:45:00",
+ "replication.Italy.target_mean": 39.516052631578944,
+ "replication.Italy.target_var_over_mean": 10.294666545121466,
+ "replication.Italy.target_zeros": 2,
+ "replication.Italy.rows.eligible.train": 3273,
+ "replication.Italy.rows.eligible.val": 1369,
+ "replication.Italy.rows.eligible.test": 1661,
+ "replication.Italy.test.matches": 87,
+ "replication.Italy.roles.k": 3,
+ "replication.Italy.roles.pca_components": 5,
+ "replication.Italy.rows.missing_role_eligible": 0,
+ "replication.Italy.tuning.nb_no_role.penalty": "lasso",
+ "replication.Italy.tuning.nb_no_role.lambda": 0.1,
+ "replication.Italy.test.nb_no_role.mae": 11.013368585008438,
+ "replication.Italy.test.nb_no_role.nll": 4.023570426647437,
+ "replication.Italy.tuning.nb_broad_role.penalty": "lasso",
+ "replication.Italy.tuning.nb_broad_role.lambda": 0.03162277660168379,
+ "replication.Italy.test.nb_broad_role.mae": 10.913741182564598,
+ "replication.Italy.test.nb_broad_role.nll": 4.017043985984073,
+ "replication.Italy.tuning.nb_learned_role.penalty": "ridge",
+ "replication.Italy.tuning.nb_learned_role.lambda": 0.001,
+ "replication.Italy.test.nb_learned_role.mae": 10.91590280090989,
+ "replication.Italy.test.nb_learned_role.nll": 4.017677514708903,
+ "replication.Italy.test.season_mean.mae": 10.899361948918894,
+ "replication.Italy.compare.nb_broad_role_minus_nb_no_role.mae.point": -0.09962740244383994,
+ "replication.Italy.compare.nb_broad_role_minus_nb_no_role.mae.ci95": [
+  -0.1899857326064595,
+  -0.01036533556276789
+ ],
+ "replication.Italy.compare.nb_learned_role_minus_nb_no_role.mae.point": -0.09746578409854756,
+ "replication.Italy.compare.nb_learned_role_minus_nb_no_role.mae.ci95": [
+  -0.24029560742549885,
+  0.03675520244113752
+ ],
+ "replication.Italy.compare.nb_learned_role_minus_nb_broad_role.mae.point": 0.002161618345292382,
+ "replication.Italy.compare.nb_learned_role_minus_nb_broad_role.mae.ci95": [
+  -0.1293895355339191,
+  0.13121419322504674
+ ],
+ "replication.Germany.raw_event_rows": 519407,
+ "replication.Germany.pass_events_eventId8": 261462,
+ "replication.Germany.matches": 306,
+ "replication.Germany.rows": 6121,
+ "replication.Germany.players": 397,
+ "replication.Germany.teams": 18,
+ "replication.Germany.first_kickoff": "2017-08-18 18:30:00",
+ "replication.Germany.last_kickoff": "2018-05-12 13:30:00",
+ "replication.Germany.target_mean": 37.438653814736156,
+ "replication.Germany.target_var_over_mean": 9.932829554090597,
+ "replication.Germany.target_zeros": 1,
+ "replication.Germany.rows.eligible.train": 2604,
+ "replication.Germany.rows.eligible.val": 1318,
+ "replication.Germany.rows.eligible.test": 1081,
+ "replication.Germany.test.matches": 56,
+ "replication.Germany.roles.k": 3,
+ "replication.Germany.roles.pca_components": 5,
+ "replication.Germany.rows.missing_role_eligible": 0,
+ "replication.Germany.tuning.nb_no_role.penalty": "ridge",
+ "replication.Germany.tuning.nb_no_role.lambda": 0.31622776601683794,
+ "replication.Germany.test.nb_no_role.mae": 10.561633929198585,
+ "replication.Germany.test.nb_no_role.nll": 3.9279286628287093,
+ "replication.Germany.tuning.nb_broad_role.penalty": "ridge",
+ "replication.Germany.tuning.nb_broad_role.lambda": 0.1,
+ "replication.Germany.test.nb_broad_role.mae": 10.55289206527153,
+ "replication.Germany.test.nb_broad_role.nll": 3.9280593424724914,
+ "replication.Germany.tuning.nb_learned_role.penalty": "ridge",
+ "replication.Germany.tuning.nb_learned_role.lambda": 0.31622776601683794,
+ "replication.Germany.test.nb_learned_role.mae": 10.637793920480805,
+ "replication.Germany.test.nb_learned_role.nll": 3.9315811938637366,
+ "replication.Germany.test.season_mean.mae": 10.356105561552514,
+ "replication.Germany.compare.nb_broad_role_minus_nb_no_role.mae.point": -0.008741863927054894,
+ "replication.Germany.compare.nb_broad_role_minus_nb_no_role.mae.ci95": [
+  -0.06468883981007871,
+  0.04740158580532671
+ ],
+ "replication.Germany.compare.nb_learned_role_minus_nb_no_role.mae.point": 0.07615999128221951,
+ "replication.Germany.compare.nb_learned_role_minus_nb_no_role.mae.ci95": [
+  0.008506682601565355,
+  0.15129605174293043
+ ],
+ "replication.Germany.compare.nb_learned_role_minus_nb_broad_role.mae.point": 0.0849018552092744,
+ "replication.Germany.compare.nb_learned_role_minus_nb_broad_role.mae.ci95": [
+  -0.018305615416140817,
+  0.18975137100330006
+ ],
+ "replication.France.raw_event_rows": 632807,
+ "replication.France.pass_events_eventId8": 319198,
+ "replication.France.matches": 380,
+ "replication.France.rows": 7600,
+ "replication.France.players": 451,
+ "replication.France.teams": 20,
+ "replication.France.first_kickoff": "2017-08-04 18:45:00",
+ "replication.France.last_kickoff": "2018-05-19 19:00:00",
+ "replication.France.target_mean": 37.62789473684211,
+ "replication.France.target_var_over_mean": 9.16643097861247,
+ "replication.France.target_zeros": 3,
+ "replication.France.rows.eligible.train": 3429,
+ "replication.France.rows.eligible.val": 1378,
+ "replication.France.rows.eligible.test": 1522,
+ "replication.France.test.matches": 78,
+ "replication.France.roles.k": 6,
+ "replication.France.roles.pca_components": 5,
+ "replication.France.rows.missing_role_eligible": 0,
+ "replication.France.tuning.nb_no_role.penalty": "lasso",
+ "replication.France.tuning.nb_no_role.lambda": 0.00031622776601683794,
+ "replication.France.test.nb_no_role.mae": 9.964903832933485,
+ "replication.France.test.nb_no_role.nll": 3.9265969576746467,
+ "replication.France.tuning.nb_broad_role.penalty": "lasso",
+ "replication.France.tuning.nb_broad_role.lambda": 0.0001,
+ "replication.France.test.nb_broad_role.mae": 9.847891934326707,
+ "replication.France.test.nb_broad_role.nll": 3.916381045964788,
+ "replication.France.tuning.nb_learned_role.penalty": "lasso",
+ "replication.France.tuning.nb_learned_role.lambda": 0.01,
+ "replication.France.test.nb_learned_role.mae": 9.9463266877629,
+ "replication.France.test.nb_learned_role.nll": 3.924254907131862,
+ "replication.France.test.season_mean.mae": 9.96197888666848,
+ "replication.France.compare.nb_broad_role_minus_nb_no_role.mae.point": -0.11701189860677808,
+ "replication.France.compare.nb_broad_role_minus_nb_no_role.mae.ci95": [
+  -0.21485244388133654,
+  -0.027586565061400052
+ ],
+ "replication.France.compare.nb_learned_role_minus_nb_no_role.mae.point": -0.018577145170585396,
+ "replication.France.compare.nb_learned_role_minus_nb_no_role.mae.ci95": [
+  -0.0612653804012965,
+  0.02364269991895822
+ ],
+ "replication.France.compare.nb_learned_role_minus_nb_broad_role.mae.point": 0.09843475343619268,
+ "replication.France.compare.nb_learned_role_minus_nb_broad_role.mae.ci95": [
+  0.002039962426737585,
+  0.2016987854725411
+ ]
+}

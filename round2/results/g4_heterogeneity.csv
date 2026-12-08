@@ -1,0 +1,19 @@
+grouping,group,n,comparison,delta_mae,ci_low,ci_high,small_n_flag
+role,Defender,549,nb_broad_role - nb_no_role,-0.16978816044053247,-0.3097091573071504,-0.019344049908700926,False
+role,Defender,549,nb_learned_role - nb_no_role,-0.21423062085237987,-0.3512952608874247,-0.0723381323245517,False
+role,Forward,229,nb_broad_role - nb_no_role,-0.027364709356474393,-0.265669020618308,0.20296303422397124,False
+role,Forward,229,nb_learned_role - nb_no_role,0.040956748863535175,-0.05447150296146139,0.13622281100527664,False
+role,Midfielder,533,nb_broad_role - nb_no_role,-0.1309376406479288,-0.29870372815451096,0.042433997031033496,False
+role,Midfielder,533,nb_learned_role - nb_no_role,-0.01414646241553541,-0.12589225567525789,0.09377820021923909,False
+learned_role,Advanced creator,331,nb_broad_role - nb_no_role,-0.16571492692661138,-0.36949898949116805,0.025849791591288834,False
+learned_role,Advanced creator,331,nb_learned_role - nb_no_role,-0.01341565276238299,-0.12299410417569812,0.08661375912741365,False
+learned_role,Deep long-ball distributor,222,nb_broad_role - nb_no_role,-0.14312431864877695,-0.31465508032235995,0.041584792469090096,False
+learned_role,Deep long-ball distributor,222,nb_learned_role - nb_no_role,-0.19967987494658068,-0.41899219067502447,0.02485640189944313,False
+learned_role,Left-flank wide,142,nb_broad_role - nb_no_role,-0.08327650402952536,-0.26736732966458676,0.11712376061374792,False
+learned_role,Left-flank wide,142,nb_learned_role - nb_no_role,-0.2354643517302506,-0.41647030413149244,-0.05125932702322441,False
+learned_role,Right-flank wide,142,nb_broad_role - nb_no_role,-0.09505037876513356,-0.28634444216879057,0.08451293312486496,False
+learned_role,Right-flank wide,142,nb_learned_role - nb_no_role,-0.054996752698535545,-0.1787150807864132,0.06976882499529048,False
+learned_role,Short-pass circulator,385,nb_broad_role - nb_no_role,-0.14156408257029618,-0.36271671656844073,0.09588815121161003,False
+learned_role,Short-pass circulator,385,nb_learned_role - nb_no_role,-0.10693421963228644,-0.2881130193793451,0.08042636679025113,False
+learned_role,Target / aerial forward,89,nb_broad_role - nb_no_role,-0.03168710438975442,-0.2717100272351394,0.21323142961617828,False
+learned_role,Target / aerial forward,89,nb_learned_role - nb_no_role,0.17315825690020858,0.030740995234193026,0.3127229313317995,False
