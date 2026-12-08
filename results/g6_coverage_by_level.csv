@@ -1,0 +1,13 @@
+model,nominal_pct,coverage_pct,mean_width_passes
+NegBin,10,15.64,3.42
+Poisson,10,8.7,1.57
+NegBin,25,30.89,8.69
+Poisson,25,16.09,3.94
+NegBin,50,57.97,18.44
+Poisson,50,30.05,8.37
+NegBin,80,84.59,35.15
+Poisson,80,51.95,15.88
+NegBin,90,92.3,45.22
+Poisson,90,62.47,20.38
+NegBin,95,96.57,54.04
+Poisson,95,70.71,24.27

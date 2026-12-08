@@ -1,0 +1,1312 @@
+match_id,kickoff_utc,player_id,player_name,team_name,opponent_name,role,actual,forecast,range80_low,range80_high
+2500029,2018-04-01 12:30:00,3319,M. Özil,Arsenal,Stoke City,Midfielder,71.0,72.42,44.0,104.0
+2500029,2018-04-01 12:30:00,3560,Nacho Monreal,Arsenal,Stoke City,Defender,49.0,69.01,41.0,100.0
+2500029,2018-04-01 12:30:00,7870,A. Ramsey,Arsenal,Stoke City,Midfielder,72.0,59.23,35.0,86.0
+2500029,2018-04-01 12:30:00,7873,J. Wilshere,Arsenal,Stoke City,Midfielder,48.0,60.96,36.0,88.0
+2500029,2018-04-01 12:30:00,7945,D. Welbeck,Arsenal,Stoke City,Forward,9.0,23.91,13.0,36.0
+2500029,2018-04-01 12:30:00,20612,S. Mustafi,Arsenal,Stoke City,Defender,83.0,69.6,42.0,100.0
+2500029,2018-04-01 12:30:00,25867,P. Aubameyang,Arsenal,Stoke City,Forward,23.0,17.99,10.0,27.0
+2500029,2018-04-01 12:30:00,120339,Mohamed Elneny,Arsenal,Stoke City,Midfielder,75.0,71.52,43.0,103.0
+2500029,2018-04-01 12:30:00,167145,Bellerín,Arsenal,Stoke City,Defender,52.0,63.78,38.0,92.0
+2500029,2018-04-01 12:30:00,171283,C. Chambers,Arsenal,Stoke City,Defender,86.0,61.67,37.0,89.0
+2500029,2018-04-01 12:30:00,107,E. Pieters,Stoke City,Arsenal,Defender,18.0,32.71,19.0,48.0
+2500029,2018-04-01 12:30:00,134,B. Martins Indi,Stoke City,Arsenal,Defender,20.0,25.06,14.0,37.0
+2500029,2018-04-01 12:30:00,7957,G. Johnson,Stoke City,Arsenal,Defender,32.0,30.04,17.0,44.0
+2500029,2018-04-01 12:30:00,8731,R. Shawcross,Stoke City,Arsenal,Defender,18.0,23.05,13.0,35.0
+2500029,2018-04-01 12:30:00,15054,M. Diouf,Stoke City,Arsenal,Forward,13.0,15.15,8.0,23.0
+2500029,2018-04-01 12:30:00,49872,X. Shaqiri,Stoke City,Arsenal,Midfielder,29.0,27.2,15.0,40.0
+2500029,2018-04-01 12:30:00,49971,M. Bauer,Stoke City,Arsenal,Defender,26.0,23.9,13.0,36.0
+2500029,2018-04-01 12:30:00,77548,J. Allen,Stoke City,Arsenal,Midfielder,32.0,33.6,19.0,50.0
+2500029,2018-04-01 12:30:00,207164,B. N'Diaye,Stoke City,Arsenal,Midfielder,15.0,24.04,13.0,36.0
+2500029,2018-04-01 12:30:00,332605,Ramadan Sobhi,Stoke City,Arsenal,Midfielder,14.0,28.81,16.0,43.0
+2500031,2018-04-01 15:00:00,3324,Álvaro Morata,Chelsea,Tottenham Hotspur,Forward,20.0,18.44,10.0,28.0
+2500031,2018-04-01 15:00:00,3350,Fàbregas,Chelsea,Tottenham Hotspur,Midfielder,56.0,55.38,33.0,80.0
+2500031,2018-04-01 15:00:00,8032,Marcos Alonso,Chelsea,Tottenham Hotspur,Defender,42.0,38.77,23.0,57.0
+2500031,2018-04-01 15:00:00,8625,V. Moses,Chelsea,Tottenham Hotspur,Midfielder,33.0,31.76,18.0,47.0
+2500031,2018-04-01 15:00:00,14748,A. Rüdiger,Chelsea,Tottenham Hotspur,Defender,48.0,52.82,31.0,77.0
+2500031,2018-04-01 15:00:00,25553,Azpilicueta,Chelsea,Tottenham Hotspur,Defender,52.0,59.72,36.0,86.0
+2500031,2018-04-01 15:00:00,25707,E. Hazard,Chelsea,Tottenham Hotspur,Forward,35.0,33.34,19.0,49.0
+2500031,2018-04-01 15:00:00,31528,N. Kanté,Chelsea,Tottenham Hotspur,Midfielder,58.0,50.59,30.0,74.0
+2500031,2018-04-01 15:00:00,105333,Willian,Chelsea,Tottenham Hotspur,Midfielder,32.0,33.8,19.0,50.0
+2500031,2018-04-01 15:00:00,135103,A. Christensen,Chelsea,Tottenham Hotspur,Defender,49.0,44.06,26.0,64.0
+2500031,2018-04-01 15:00:00,48,J. Vertonghen,Tottenham Hotspur,Chelsea,Defender,47.0,67.04,40.0,97.0
+2500031,2018-04-01 15:00:00,54,C. Eriksen,Tottenham Hotspur,Chelsea,Midfielder,47.0,65.55,39.0,95.0
+2500031,2018-04-01 15:00:00,8945,K. Trippier,Tottenham Hotspur,Chelsea,Defender,65.0,62.17,37.0,90.0
+2500031,2018-04-01 15:00:00,11152,M. Dembélé,Tottenham Hotspur,Chelsea,Midfielder,63.0,66.39,40.0,96.0
+2500031,2018-04-01 15:00:00,13484,D. Alli,Tottenham Hotspur,Chelsea,Midfielder,26.0,44.22,26.0,65.0
+2500031,2018-04-01 15:00:00,14911,Son Heung-Min,Tottenham Hotspur,Chelsea,Forward,27.0,29.65,17.0,44.0
+2500031,2018-04-01 15:00:00,20441,E. Lamela,Tottenham Hotspur,Chelsea,Midfielder,34.0,50.46,30.0,73.0
+2500031,2018-04-01 15:00:00,136441,B. Davies,Tottenham Hotspur,Chelsea,Defender,43.0,57.69,34.0,84.0
+2500031,2018-04-01 15:00:00,210044,E. Dier,Tottenham Hotspur,Chelsea,Midfielder,68.0,72.99,44.0,105.0
+2500031,2018-04-01 15:00:00,257762,D. Sánchez,Tottenham Hotspur,Chelsea,Defender,59.0,64.06,38.0,93.0
+2500043,2018-04-07 11:30:00,74,R. Klavan,Liverpool,Everton,Defender,44.0,66.28,40.0,96.0
+2500043,2018-04-07 11:30:00,116,G. Wijnaldum,Liverpool,Everton,Midfielder,75.0,45.96,27.0,67.0
+2500043,2018-04-07 11:30:00,370,V. van Dijk,Liverpool,Everton,Defender,63.0,59.26,35.0,86.0
+2500043,2018-04-07 11:30:00,7964,J. Henderson,Liverpool,Everton,Midfielder,66.0,75.06,45.0,108.0
+2500043,2018-04-07 11:30:00,8319,J. Milner,Liverpool,Everton,Midfielder,60.0,74.25,45.0,107.0
+2500043,2018-04-07 11:30:00,25393,D. Lovren,Liverpool,Everton,Defender,78.0,62.44,37.0,90.0
+2500043,2018-04-07 11:30:00,25747,S. Mané,Liverpool,Everton,Forward,17.0,33.94,20.0,50.0
+2500043,2018-04-07 11:30:00,286831,D. Solanke,Liverpool,Everton,Forward,20.0,23.41,13.0,35.0
+2500043,2018-04-07 11:30:00,7879,T. Walcott,Everton,Liverpool,Forward,16.0,22.43,12.0,34.0
+2500043,2018-04-07 11:30:00,7919,M. Keane,Everton,Liverpool,Defender,40.0,30.77,18.0,45.0
+2500043,2018-04-07 11:30:00,7944,W. Rooney,Everton,Liverpool,Forward,17.0,30.68,17.0,45.0
+2500043,2018-04-07 11:30:00,8143,M. Schneiderlin,Everton,Liverpool,Midfielder,34.0,37.21,22.0,55.0
+2500043,2018-04-07 11:30:00,8239,L. Baines,Everton,Liverpool,Defender,40.0,29.37,17.0,43.0
+2500043,2018-04-07 11:30:00,8240,S. Coleman,Everton,Liverpool,Defender,27.0,26.61,15.0,40.0
+2500043,2018-04-07 11:30:00,8245,P. Jagielka,Everton,Liverpool,Defender,37.0,33.74,19.0,50.0
+2500043,2018-04-07 11:30:00,9194,Y. Bolasie,Everton,Liverpool,Midfielder,16.0,20.27,11.0,31.0
+2500043,2018-04-07 11:30:00,32636,C. Tosun,Everton,Liverpool,Forward,18.0,18.05,10.0,27.0
+2500043,2018-04-07 11:30:00,353236,T. Davies,Everton,Liverpool,Midfielder,19.0,24.07,13.0,36.0
+2500039,2018-04-07 14:00:00,454,P. van Aanholt,Crystal Palace,AFC Bournemouth,Defender,39.0,31.11,18.0,46.0
+2500039,2018-04-07 14:00:00,7988,Y. Cabaye,Crystal Palace,AFC Bournemouth,Midfielder,52.0,33.66,19.0,50.0
+2500039,2018-04-07 14:00:00,8422,W. Zaha,Crystal Palace,AFC Bournemouth,Midfielder,27.0,22.79,13.0,34.0
+2500039,2018-04-07 14:00:00,8471,A. Townsend,Crystal Palace,AFC Bournemouth,Midfielder,45.0,26.82,15.0,40.0
+2500039,2018-04-07 14:00:00,8554,J. Tomkins,Crystal Palace,AFC Bournemouth,Defender,43.0,27.66,16.0,41.0
+2500039,2018-04-07 14:00:00,8623,J. McArthur,Crystal Palace,AFC Bournemouth,Midfielder,44.0,32.29,18.0,48.0
+2500039,2018-04-07 14:00:00,25430,M. Sakho,Crystal Palace,AFC Bournemouth,Defender,44.0,31.52,18.0,47.0
+2500039,2018-04-07 14:00:00,127537,L. Milivojević,Crystal Palace,AFC Bournemouth,Midfielder,63.0,35.97,21.0,53.0
+2500039,2018-04-07 14:00:00,235555,R. Loftus-Cheek,Crystal Palace,AFC Bournemouth,Midfielder,35.0,28.79,16.0,43.0
+2500039,2018-04-07 14:00:00,486252,A. Wan-Bissaka,Crystal Palace,AFC Bournemouth,Defender,35.0,25.47,14.0,38.0
+2500039,2018-04-07 14:00:00,7989,D. Gosling,AFC Bournemouth,Crystal Palace,Midfielder,55.0,54.07,32.0,78.0
+2500039,2018-04-07 14:00:00,8296,J. Defoe,AFC Bournemouth,Crystal Palace,Forward,12.0,13.15,7.0,20.0
+2500039,2018-04-07 14:00:00,9277,S. Cook,AFC Bournemouth,Crystal Palace,Defender,59.0,49.69,29.0,72.0
+2500039,2018-04-07 14:00:00,9279,S. Francis,AFC Bournemouth,Crystal Palace,Defender,64.0,57.4,34.0,83.0
+2500039,2018-04-07 14:00:00,9285,C. Daniels,AFC Bournemouth,Crystal Palace,Defender,52.0,53.46,32.0,78.0
+2500039,2018-04-07 14:00:00,9293,M. Pugh,AFC Bournemouth,Crystal Palace,Midfielder,31.0,46.6,27.0,68.0
+2500039,2018-04-07 14:00:00,11669,C. Wilson,AFC Bournemouth,Crystal Palace,Forward,6.0,19.99,11.0,30.0
+2500039,2018-04-07 14:00:00,62224,R. Fraser,AFC Bournemouth,Crystal Palace,Midfielder,41.0,45.25,27.0,66.0
+2500039,2018-04-07 14:00:00,134102,N. Aké,AFC Bournemouth,Crystal Palace,Defender,56.0,52.12,31.0,76.0
+2500039,2018-04-07 14:00:00,302518,L. Cook,AFC Bournemouth,Crystal Palace,Midfielder,53.0,55.3,33.0,80.0
+2500041,2018-04-07 14:00:00,466,D. Pröpper,Brighton & Hove Albion,Huddersfield Town,Midfielder,44.0,39.2,23.0,57.0
+2500041,2018-04-07 14:00:00,8086,D. Stephens,Brighton & Hove Albion,Huddersfield Town,Midfielder,34.0,45.99,27.0,67.0
+2500041,2018-04-07 14:00:00,8242,S. Duffy,Brighton & Hove Albion,Huddersfield Town,Defender,20.0,38.93,23.0,57.0
+2500041,2018-04-07 14:00:00,8416,G. Murray,Brighton & Hove Albion,Huddersfield Town,Forward,26.0,20.96,11.0,32.0
+2500041,2018-04-07 14:00:00,9097,L. Dunk,Brighton & Hove Albion,Huddersfield Town,Defender,33.0,41.49,24.0,61.0
+2500041,2018-04-07 14:00:00,15526,P. Groß,Brighton & Hove Albion,Huddersfield Town,Midfielder,31.0,35.58,21.0,52.0
+2500041,2018-04-07 14:00:00,20855,E. Schelotto,Brighton & Hove Albion,Huddersfield Town,Defender,26.0,33.59,19.0,49.0
+2500041,2018-04-07 14:00:00,26495,G. Bong,Brighton & Hove Albion,Huddersfield Town,Defender,22.0,38.71,22.0,57.0
+2500041,2018-04-07 14:00:00,91381,J. Izquierdo,Brighton & Hove Albion,Huddersfield Town,Forward,33.0,22.73,13.0,34.0
+2500041,2018-04-07 14:00:00,247248,S. March,Brighton & Hove Albion,Huddersfield Town,Midfielder,22.0,33.16,19.0,49.0
+2500041,2018-04-07 14:00:00,132,T. Kongolo,Huddersfield Town,Brighton & Hove Albion,Defender,44.0,26.0,15.0,39.0
+2500041,2018-04-07 14:00:00,173,R. van La Parra,Huddersfield Town,Brighton & Hove Albion,Midfielder,29.0,28.22,16.0,42.0
+2500041,2018-04-07 14:00:00,8290,A. Pritchard,Huddersfield Town,Brighton & Hove Albion,Midfielder,38.0,25.45,14.0,38.0
+2500041,2018-04-07 14:00:00,8897,J. Hogg,Huddersfield Town,Brighton & Hove Albion,Midfielder,74.0,45.53,27.0,66.0
+2500041,2018-04-07 14:00:00,9419,T. Ince,Huddersfield Town,Brighton & Hove Albion,Midfielder,27.0,25.46,14.0,38.0
+2500041,2018-04-07 14:00:00,15215,C. Schindler,Huddersfield Town,Brighton & Hove Albion,Defender,60.0,37.15,22.0,55.0
+2500041,2018-04-07 14:00:00,55979,M. Jørgensen,Huddersfield Town,Brighton & Hove Albion,Defender,63.0,40.45,24.0,59.0
+2500041,2018-04-07 14:00:00,62389,A. Mooy,Huddersfield Town,Brighton & Hove Albion,Midfielder,59.0,49.59,29.0,72.0
+2500041,2018-04-07 14:00:00,214654,S. Mounié,Huddersfield Town,Brighton & Hove Albion,Forward,18.0,16.93,9.0,26.0
+2500041,2018-04-07 14:00:00,282550,F. Hadergjonaj,Huddersfield Town,Brighton & Hove Albion,Defender,40.0,37.72,22.0,55.0
+2500044,2018-04-07 14:00:00,3523,F. Lejeune,Newcastle United,Leicester City,Defender,18.0,38.74,23.0,57.0
+2500044,2018-04-07 14:00:00,7967,J. Shelvey,Newcastle United,Leicester City,Midfielder,29.0,39.89,23.0,58.0
+2500044,2018-04-07 14:00:00,7978,P. Dummett,Newcastle United,Leicester City,Defender,31.0,29.76,17.0,44.0
+2500044,2018-04-07 14:00:00,8620,M. Diamé,Newcastle United,Leicester City,Midfielder,22.0,28.54,16.0,42.0
+2500044,2018-04-07 14:00:00,8833,J. Lascelles,Newcastle United,Leicester City,Defender,15.0,33.76,19.0,50.0
+2500044,2018-04-07 14:00:00,9227,M. Ritchie,Newcastle United,Leicester City,Midfielder,28.0,29.49,17.0,44.0
+2500044,2018-04-07 14:00:00,12536,D. Gayle,Newcastle United,Leicester City,Forward,10.0,16.26,9.0,25.0
+2500044,2018-04-07 14:00:00,230883,Ayoze Pérez,Newcastle United,Leicester City,Forward,28.0,21.33,12.0,32.0
+2500044,2018-04-07 14:00:00,252365,D. Yedlin,Newcastle United,Leicester City,Defender,14.0,32.65,19.0,48.0
+2500044,2018-04-07 14:00:00,254898,Kenedy,Newcastle United,Leicester City,Midfielder,16.0,24.87,14.0,37.0
+2500044,2018-04-07 14:00:00,3928,Vicente Iborra,Leicester City,Newcastle United,Midfielder,23.0,52.22,31.0,76.0
+2500044,2018-04-07 14:00:00,8013,M. Albrighton,Leicester City,Newcastle United,Midfielder,51.0,39.67,23.0,58.0
+2500044,2018-04-07 14:00:00,8488,W. Morgan,Leicester City,Newcastle United,Defender,47.0,37.0,21.0,54.0
+2500044,2018-04-07 14:00:00,8653,H. Maguire,Leicester City,Newcastle United,Defender,67.0,53.23,32.0,77.0
+2500044,2018-04-07 14:00:00,12829,J. Vardy,Leicester City,Newcastle United,Forward,14.0,16.23,9.0,25.0
+2500044,2018-04-07 14:00:00,26150,R. Mahrez,Leicester City,Newcastle United,Midfielder,44.0,39.81,23.0,58.0
+2500044,2018-04-07 14:00:00,70403,Adrien Silva,Leicester City,Newcastle United,Midfielder,60.0,35.23,20.0,52.0
+2500044,2018-04-07 14:00:00,149019,D. Simpson,Leicester City,Newcastle United,Defender,40.0,44.0,26.0,64.0
+2500044,2018-04-07 14:00:00,350976,B. Chilwell,Leicester City,Newcastle United,Defender,68.0,51.02,30.0,74.0
+2500046,2018-04-07 14:00:00,48,J. Vertonghen,Tottenham Hotspur,Stoke City,Defender,48.0,73.42,44.0,106.0
+2500046,2018-04-07 14:00:00,54,C. Eriksen,Tottenham Hotspur,Stoke City,Midfielder,67.0,62.03,37.0,90.0
+2500046,2018-04-07 14:00:00,8292,D. Rose,Tottenham Hotspur,Stoke City,Defender,28.0,56.15,33.0,81.0
+2500046,2018-04-07 14:00:00,8717,H. Kane,Tottenham Hotspur,Stoke City,Forward,20.0,18.31,10.0,28.0
+2500046,2018-04-07 14:00:00,11152,M. Dembélé,Tottenham Hotspur,Stoke City,Midfielder,59.0,63.67,38.0,92.0
+2500046,2018-04-07 14:00:00,13484,D. Alli,Tottenham Hotspur,Stoke City,Midfielder,35.0,41.76,24.0,61.0
+2500046,2018-04-07 14:00:00,14911,Son Heung-Min,Tottenham Hotspur,Stoke City,Forward,22.0,30.46,17.0,45.0
+2500046,2018-04-07 14:00:00,25785,S. Aurier,Tottenham Hotspur,Stoke City,Defender,53.0,59.66,36.0,86.0
+2500046,2018-04-07 14:00:00,61967,V. Wanyama,Tottenham Hotspur,Stoke City,Midfielder,64.0,67.29,40.0,97.0
+2500046,2018-04-07 14:00:00,257762,D. Sánchez,Tottenham Hotspur,Stoke City,Defender,77.0,70.85,43.0,102.0
+2500046,2018-04-07 14:00:00,107,E. Pieters,Stoke City,Tottenham Hotspur,Defender,32.0,30.57,17.0,45.0
+2500046,2018-04-07 14:00:00,134,B. Martins Indi,Stoke City,Tottenham Hotspur,Defender,25.0,23.74,13.0,36.0
+2500046,2018-04-07 14:00:00,7957,G. Johnson,Stoke City,Tottenham Hotspur,Defender,17.0,28.93,16.0,43.0
+2500046,2018-04-07 14:00:00,8731,R. Shawcross,Stoke City,Tottenham Hotspur,Defender,12.0,21.89,12.0,33.0
+2500046,2018-04-07 14:00:00,15054,M. Diouf,Stoke City,Tottenham Hotspur,Forward,10.0,13.65,7.0,21.0
+2500046,2018-04-07 14:00:00,49872,X. Shaqiri,Stoke City,Tottenham Hotspur,Midfielder,25.0,25.75,14.0,38.0
+2500046,2018-04-07 14:00:00,49971,M. Bauer,Stoke City,Tottenham Hotspur,Defender,19.0,23.26,13.0,35.0
+2500046,2018-04-07 14:00:00,77548,J. Allen,Stoke City,Tottenham Hotspur,Midfielder,44.0,31.43,18.0,46.0
+2500046,2018-04-07 14:00:00,207164,B. N'Diaye,Stoke City,Tottenham Hotspur,Midfielder,30.0,21.56,12.0,32.0
+2500046,2018-04-07 14:00:00,332605,Ramadan Sobhi,Stoke City,Tottenham Hotspur,Midfielder,21.0,25.73,14.0,38.0
+2500047,2018-04-07 14:00:00,160,D. Janmaat,Watford,Burnley,Defender,41.0,36.1,21.0,53.0
+2500047,2018-04-07 14:00:00,3351,Kiko Femenía,Watford,Burnley,Defender,57.0,39.82,23.0,58.0
+2500047,2018-04-07 14:00:00,8889,A. Mariappa,Watford,Burnley,Defender,29.0,35.16,20.0,52.0
+2500047,2018-04-07 14:00:00,8903,T. Deeney,Watford,Burnley,Forward,17.0,22.09,12.0,33.0
+2500047,2018-04-07 14:00:00,8981,W. Hughes,Watford,Burnley,Midfielder,43.0,33.53,19.0,49.0
+2500047,2018-04-07 14:00:00,14688,S. Prödl,Watford,Burnley,Defender,30.0,31.26,18.0,46.0
+2500047,2018-04-07 14:00:00,20593,R. Pereyra,Watford,Burnley,Midfielder,36.0,26.24,15.0,39.0
+2500047,2018-04-07 14:00:00,25798,E. Capoue,Watford,Burnley,Midfielder,47.0,39.64,23.0,58.0
+2500047,2018-04-07 14:00:00,28292,A. Doucouré,Watford,Burnley,Midfielder,49.0,52.72,31.0,77.0
+2500047,2018-04-07 14:00:00,92899,J. Holebas,Watford,Burnley,Defender,45.0,35.21,20.0,52.0
+2500047,2018-04-07 14:00:00,8125,J. Cork,Burnley,Watford,Midfielder,32.0,37.04,21.0,54.0
+2500047,2018-04-07 14:00:00,8284,A. Lennon,Burnley,Watford,Midfielder,11.0,22.63,12.0,34.0
+2500047,2018-04-07 14:00:00,8433,S. Ward,Burnley,Watford,Defender,35.0,36.17,21.0,53.0
+2500047,2018-04-07 14:00:00,8643,M. Lowton,Burnley,Watford,Defender,33.0,35.32,20.0,52.0
+2500047,2018-04-07 14:00:00,8925,A. Westwood,Burnley,Watford,Midfielder,34.0,45.36,27.0,66.0
+2500047,2018-04-07 14:00:00,9123,A. Barnes,Burnley,Watford,Forward,16.0,17.3,9.0,26.0
+2500047,2018-04-07 14:00:00,9206,C. Wood,Burnley,Watford,Forward,16.0,15.69,8.0,24.0
+2500047,2018-04-07 14:00:00,9433,J. Tarkowski,Burnley,Watford,Defender,33.0,33.78,19.0,50.0
+2500047,2018-04-07 14:00:00,10108,K. Long,Burnley,Watford,Defender,22.0,30.71,17.0,45.0
+2500048,2018-04-07 14:00:00,3577,S. Rondón,West Bromwich Albion,Swansea City,Forward,23.0,23.82,13.0,36.0
+2500048,2018-04-07 14:00:00,5281,A. Nyom,West Bromwich Albion,Swansea City,Defender,56.0,37.62,22.0,55.0
+2500048,2018-04-07 14:00:00,7853,K. Gibbs,West Bromwich Albion,Swansea City,Defender,52.0,38.84,23.0,57.0
+2500048,2018-04-07 14:00:00,8285,J. Livermore,West Bromwich Albion,Swansea City,Midfielder,41.0,40.75,24.0,60.0
+2500048,2018-04-07 14:00:00,8360,C. Dawson,West Bromwich Albion,Swansea City,Defender,67.0,38.36,22.0,56.0
+2500048,2018-04-07 14:00:00,8370,C. Brunt,West Bromwich Albion,Swansea City,Midfielder,86.0,41.38,24.0,61.0
+2500048,2018-04-07 14:00:00,8530,J. McClean,West Bromwich Albion,Swansea City,Midfielder,25.0,28.78,16.0,43.0
+2500048,2018-04-07 14:00:00,8958,J. Rodriguez,West Bromwich Albion,Swansea City,Forward,26.0,21.63,12.0,33.0
+2500048,2018-04-07 14:00:00,9414,M. Phillips,West Bromwich Albion,Swansea City,Midfielder,23.0,31.18,18.0,46.0
+2500048,2018-04-07 14:00:00,119951,Ahmed Hegazy,West Bromwich Albion,Swansea City,Defender,54.0,36.64,21.0,54.0
+2500048,2018-04-07 14:00:00,284,M. van der Hoorn,Swansea City,West Bromwich Albion,Defender,31.0,32.34,19.0,48.0
+2500048,2018-04-07 14:00:00,8192,M. Olsson,Swansea City,West Bromwich Albion,Defender,29.0,32.79,19.0,48.0
+2500048,2018-04-07 14:00:00,8336,K. Naughton,Swansea City,West Bromwich Albion,Defender,34.0,41.89,24.0,61.0
+2500048,2018-04-07 14:00:00,8498,A. King,Swansea City,West Bromwich Albion,Midfielder,32.0,32.07,18.0,47.0
+2500048,2018-04-07 14:00:00,8976,T. Carroll,Swansea City,West Bromwich Albion,Midfielder,51.0,41.94,25.0,61.0
+2500048,2018-04-07 14:00:00,10252,S. Clucas,Swansea City,West Bromwich Albion,Midfielder,45.0,30.67,17.0,45.0
+2500048,2018-04-07 14:00:00,21164,F. Fernández,Swansea City,West Bromwich Albion,Defender,34.0,35.56,21.0,52.0
+2500048,2018-04-07 14:00:00,25572,A. Ayew,Swansea City,West Bromwich Albion,Forward,23.0,21.73,12.0,33.0
+2500048,2018-04-07 14:00:00,246866,A. Mawson,Swansea City,West Bromwich Albion,Defender,57.0,37.49,22.0,55.0
+2500048,2018-04-07 14:00:00,343951,T. Abraham,Swansea City,West Bromwich Albion,Forward,14.0,11.9,6.0,19.0
+2500045,2018-04-07 16:30:00,3361,A. Sánchez,Manchester United,Manchester City,Forward,16.0,36.27,21.0,53.0
+2500045,2018-04-07 16:30:00,3413,Ander Herrera,Manchester United,Manchester City,Midfielder,43.0,48.81,29.0,71.0
+2500045,2018-04-07 16:30:00,7905,R. Lukaku,Manchester United,Manchester City,Forward,13.0,17.62,9.0,27.0
+2500045,2018-04-07 16:30:00,7922,C. Smalling,Manchester United,Manchester City,Defender,19.0,35.22,20.0,52.0
+2500045,2018-04-07 16:30:00,7934,J. Lingard,Manchester United,Manchester City,Midfielder,23.0,33.83,19.0,50.0
+2500045,2018-04-07 16:30:00,7936,P. Pogba,Manchester United,Manchester City,Midfielder,30.0,50.05,30.0,73.0
+2500045,2018-04-07 16:30:00,7938,A. Valencia,Manchester United,Manchester City,Defender,35.0,43.85,26.0,64.0
+2500045,2018-04-07 16:30:00,7939,A. Young,Manchester United,Manchester City,Defender,24.0,43.2,25.0,63.0
+2500045,2018-04-07 16:30:00,70122,N. Matić,Manchester United,Manchester City,Midfielder,47.0,50.25,30.0,73.0
+2500045,2018-04-07 16:30:00,256998,E. Bailly,Manchester United,Manchester City,Defender,21.0,35.75,21.0,53.0
+2500045,2018-04-07 16:30:00,8307,V. Kompany,Manchester City,Manchester United,Defender,62.0,73.97,45.0,107.0
+2500045,2018-04-07 16:30:00,8317,David Silva,Manchester City,Manchester United,Midfielder,59.0,85.08,52.0,122.0
+2500045,2018-04-07 16:30:00,8464,F. Delph,Manchester City,Manchester United,Midfielder,74.0,74.54,45.0,107.0
+2500045,2018-04-07 16:30:00,11066,R. Sterling,Manchester City,Manchester United,Forward,23.0,51.68,31.0,75.0
+2500045,2018-04-07 16:30:00,14808,İ. Gündoğan,Manchester City,Manchester United,Midfielder,35.0,74.21,45.0,107.0
+2500045,2018-04-07 16:30:00,70083,Danilo,Manchester City,Manchester United,Defender,45.0,66.92,40.0,97.0
+2500045,2018-04-07 16:30:00,70086,N. Otamendi,Manchester City,Manchester United,Defender,87.0,83.31,50.0,120.0
+2500045,2018-04-07 16:30:00,105339,Fernandinho,Manchester City,Manchester United,Midfielder,77.0,86.18,52.0,124.0
+2500045,2018-04-07 16:30:00,245364,L. Sané,Manchester City,Manchester United,Midfielder,35.0,46.54,27.0,68.0
+2500045,2018-04-07 16:30:00,265673,Bernardo Silva,Manchester City,Manchester United,Midfielder,22.0,55.21,33.0,80.0
+2500040,2018-04-08 13:15:00,7945,D. Welbeck,Arsenal,Southampton,Forward,29.0,20.37,11.0,31.0
+2500040,2018-04-08 13:15:00,14869,S. Kolašinac,Arsenal,Southampton,Defender,55.0,45.03,26.0,66.0
+2500040,2018-04-08 13:15:00,20612,S. Mustafi,Arsenal,Southampton,Defender,73.0,55.41,33.0,80.0
+2500040,2018-04-08 13:15:00,25867,P. Aubameyang,Arsenal,Southampton,Forward,27.0,17.69,9.0,27.0
+2500040,2018-04-08 13:15:00,49876,G. Xhaka,Arsenal,Southampton,Midfielder,120.0,66.18,40.0,96.0
+2500040,2018-04-08 13:15:00,120339,Mohamed Elneny,Arsenal,Southampton,Midfielder,114.0,61.98,37.0,90.0
+2500040,2018-04-08 13:15:00,167145,Bellerín,Arsenal,Southampton,Defender,69.0,49.65,29.0,72.0
+2500040,2018-04-08 13:15:00,171283,C. Chambers,Arsenal,Southampton,Defender,60.0,52.36,31.0,76.0
+2500040,2018-04-08 13:15:00,230020,A. Iwobi,Arsenal,Southampton,Midfielder,49.0,42.9,25.0,63.0
+2500040,2018-04-08 13:15:00,383,D. Tadić,Southampton,Arsenal,Midfielder,38.0,32.28,18.0,48.0
+2500040,2018-04-08 13:15:00,703,M. Yoshida,Southampton,Arsenal,Defender,21.0,44.24,26.0,65.0
+2500040,2018-04-08 13:15:00,7885,R. Bertrand,Southampton,Arsenal,Defender,37.0,42.47,25.0,62.0
+2500040,2018-04-08 13:15:00,7899,Oriol Romeu,Southampton,Arsenal,Midfielder,36.0,46.4,27.0,68.0
+2500040,2018-04-08 13:15:00,8136,J. Stephens,Southampton,Arsenal,Defender,29.0,39.61,23.0,58.0
+2500040,2018-04-08 13:15:00,8144,J. Ward-Prowse,Southampton,Arsenal,Midfielder,29.0,33.68,19.0,50.0
+2500040,2018-04-08 13:15:00,8384,S. Long,Southampton,Arsenal,Forward,10.0,18.75,10.0,28.0
+2500040,2018-04-08 13:15:00,70389,Cédric Soares,Southampton,Arsenal,Defender,38.0,42.68,25.0,62.0
+2500040,2018-04-08 13:15:00,135114,P. Højbjerg,Southampton,Arsenal,Midfielder,48.0,48.51,29.0,71.0
+2500040,2018-04-08 13:15:00,268776,W. Hoedt,Southampton,Arsenal,Defender,39.0,43.01,25.0,63.0
+2500042,2018-04-08 15:30:00,3324,Álvaro Morata,Chelsea,West Ham United,Forward,30.0,24.12,13.0,36.0
+2500042,2018-04-08 15:30:00,3350,Fàbregas,Chelsea,West Ham United,Midfielder,88.0,72.26,43.0,104.0
+2500042,2018-04-08 15:30:00,7887,G. Cahill,Chelsea,West Ham United,Defender,56.0,53.46,32.0,78.0
+2500042,2018-04-08 15:30:00,8032,Marcos Alonso,Chelsea,West Ham United,Defender,34.0,47.02,28.0,69.0
+2500042,2018-04-08 15:30:00,8625,V. Moses,Chelsea,West Ham United,Midfielder,30.0,41.89,24.0,61.0
+2500042,2018-04-08 15:30:00,14748,A. Rüdiger,Chelsea,West Ham United,Defender,50.0,63.1,38.0,91.0
+2500042,2018-04-08 15:30:00,25553,Azpilicueta,Chelsea,West Ham United,Defender,72.0,71.21,43.0,103.0
+2500042,2018-04-08 15:30:00,25707,E. Hazard,Chelsea,West Ham United,Forward,62.0,43.13,25.0,63.0
+2500042,2018-04-08 15:30:00,31528,N. Kanté,Chelsea,West Ham United,Midfielder,70.0,66.58,40.0,96.0
+2500042,2018-04-08 15:30:00,105333,Willian,Chelsea,West Ham United,Midfielder,48.0,44.24,26.0,65.0
+2500042,2018-04-08 15:30:00,8313,P. Zabaleta,West Ham United,Chelsea,Defender,33.0,36.44,21.0,54.0
+2500042,2018-04-08 15:30:00,8561,M. Noble,West Ham United,Chelsea,Midfielder,61.0,44.71,26.0,65.0
+2500042,2018-04-08 15:30:00,8582,A. Cresswell,West Ham United,Chelsea,Defender,34.0,40.57,24.0,59.0
+2500042,2018-04-08 15:30:00,14703,M. Arnautović,West Ham United,Chelsea,Forward,30.0,20.39,11.0,31.0
+2500042,2018-04-08 15:30:00,21100,A. Ogbonna,West Ham United,Chelsea,Defender,30.0,34.44,20.0,51.0
+2500042,2018-04-08 15:30:00,26499,A. Masuaku,West Ham United,Chelsea,Defender,36.0,36.65,21.0,54.0
+2500042,2018-04-08 15:30:00,37725,C. Kouyaté,West Ham United,Chelsea,Midfielder,35.0,31.88,18.0,47.0
+2500042,2018-04-08 15:30:00,70965,João Mário,West Ham United,Chelsea,Midfielder,27.0,36.54,21.0,54.0
+2500042,2018-04-08 15:30:00,265318,E. Fernandes,West Ham United,Chelsea,Midfielder,18.0,29.12,17.0,43.0
+2500042,2018-04-08 15:30:00,379209,D. Rice,West Ham United,Chelsea,Defender,41.0,34.99,20.0,51.0
+2500055,2018-04-14 11:30:00,3324,Álvaro Morata,Chelsea,Southampton,Forward,11.0,19.62,11.0,30.0
+2500055,2018-04-14 11:30:00,3350,Fàbregas,Chelsea,Southampton,Midfielder,80.0,61.41,37.0,89.0
+2500055,2018-04-14 11:30:00,7887,G. Cahill,Chelsea,Southampton,Defender,52.0,43.57,26.0,64.0
+2500055,2018-04-14 11:30:00,8032,Marcos Alonso,Chelsea,Southampton,Defender,40.0,37.76,22.0,55.0
+2500055,2018-04-14 11:30:00,22889,D. Zappacosta,Chelsea,Southampton,Defender,19.0,35.68,21.0,52.0
+2500055,2018-04-14 11:30:00,25553,Azpilicueta,Chelsea,Southampton,Defender,65.0,57.72,34.0,84.0
+2500055,2018-04-14 11:30:00,25707,E. Hazard,Chelsea,Southampton,Forward,46.0,34.98,20.0,51.0
+2500055,2018-04-14 11:30:00,31528,N. Kanté,Chelsea,Southampton,Midfielder,62.0,56.03,33.0,81.0
+2500055,2018-04-14 11:30:00,105333,Willian,Chelsea,Southampton,Midfielder,44.0,37.73,22.0,55.0
+2500055,2018-04-14 11:30:00,135103,A. Christensen,Chelsea,Southampton,Defender,40.0,43.17,25.0,63.0
+2500055,2018-04-14 11:30:00,383,D. Tadić,Southampton,Chelsea,Midfielder,34.0,42.24,25.0,62.0
+2500055,2018-04-14 11:30:00,703,M. Yoshida,Southampton,Chelsea,Defender,34.0,51.97,31.0,76.0
+2500055,2018-04-14 11:30:00,7885,R. Bertrand,Southampton,Chelsea,Defender,41.0,51.27,30.0,75.0
+2500055,2018-04-14 11:30:00,7899,Oriol Romeu,Southampton,Chelsea,Midfielder,35.0,59.19,35.0,86.0
+2500055,2018-04-14 11:30:00,8144,J. Ward-Prowse,Southampton,Chelsea,Midfielder,19.0,43.07,25.0,63.0
+2500055,2018-04-14 11:30:00,8384,S. Long,Southampton,Chelsea,Forward,19.0,20.14,11.0,30.0
+2500055,2018-04-14 11:30:00,70389,Cédric Soares,Southampton,Chelsea,Defender,31.0,51.47,30.0,75.0
+2500055,2018-04-14 11:30:00,135114,P. Højbjerg,Southampton,Chelsea,Midfielder,47.0,62.06,37.0,90.0
+2500055,2018-04-14 11:30:00,268776,W. Hoedt,Southampton,Chelsea,Defender,39.0,51.85,31.0,75.0
+2500049,2018-04-14 14:00:00,8488,W. Morgan,Leicester City,Burnley,Defender,45.0,27.77,16.0,41.0
+2500049,2018-04-14 14:00:00,8653,H. Maguire,Leicester City,Burnley,Defender,59.0,39.44,23.0,58.0
+2500049,2018-04-14 14:00:00,12829,J. Vardy,Leicester City,Burnley,Forward,9.0,14.82,8.0,23.0
+2500049,2018-04-14 14:00:00,14763,S. Okazaki,Leicester City,Burnley,Forward,6.0,20.18,11.0,30.0
+2500049,2018-04-14 14:00:00,26150,R. Mahrez,Leicester City,Burnley,Midfielder,45.0,34.9,20.0,51.0
+2500049,2018-04-14 14:00:00,70403,Adrien Silva,Leicester City,Burnley,Midfielder,60.0,36.44,21.0,54.0
+2500049,2018-04-14 14:00:00,149019,D. Simpson,Leicester City,Burnley,Defender,35.0,32.25,18.0,48.0
+2500049,2018-04-14 14:00:00,283142,D. Gray,Leicester City,Burnley,Midfielder,28.0,27.97,16.0,42.0
+2500049,2018-04-14 14:00:00,350976,B. Chilwell,Leicester City,Burnley,Defender,46.0,38.5,22.0,56.0
+2500049,2018-04-14 14:00:00,93,J. Guðmunds­son,Burnley,Leicester City,Midfielder,16.0,25.1,14.0,37.0
+2500049,2018-04-14 14:00:00,8125,J. Cork,Burnley,Leicester City,Midfielder,27.0,35.01,20.0,51.0
+2500049,2018-04-14 14:00:00,8284,A. Lennon,Burnley,Leicester City,Midfielder,19.0,20.86,11.0,31.0
+2500049,2018-04-14 14:00:00,8433,S. Ward,Burnley,Leicester City,Defender,27.0,31.51,18.0,47.0
+2500049,2018-04-14 14:00:00,8643,M. Lowton,Burnley,Leicester City,Defender,29.0,30.68,17.0,45.0
+2500049,2018-04-14 14:00:00,8925,A. Westwood,Burnley,Leicester City,Midfielder,29.0,41.12,24.0,60.0
+2500049,2018-04-14 14:00:00,9123,A. Barnes,Burnley,Leicester City,Forward,17.0,17.31,9.0,26.0
+2500049,2018-04-14 14:00:00,9206,C. Wood,Burnley,Leicester City,Forward,18.0,15.9,8.0,24.0
+2500049,2018-04-14 14:00:00,9433,J. Tarkowski,Burnley,Leicester City,Defender,33.0,29.46,17.0,44.0
+2500049,2018-04-14 14:00:00,10108,K. Long,Burnley,Leicester City,Defender,23.0,26.23,15.0,39.0
+2500050,2018-04-14 14:00:00,454,P. van Aanholt,Crystal Palace,Brighton & Hove Albion,Defender,31.0,37.65,22.0,55.0
+2500050,2018-04-14 14:00:00,7988,Y. Cabaye,Crystal Palace,Brighton & Hove Albion,Midfielder,52.0,40.81,24.0,60.0
+2500050,2018-04-14 14:00:00,8221,J. Ward,Crystal Palace,Brighton & Hove Albion,Defender,25.0,42.08,25.0,62.0
+2500050,2018-04-14 14:00:00,8422,W. Zaha,Crystal Palace,Brighton & Hove Albion,Midfielder,28.0,27.15,15.0,40.0
+2500050,2018-04-14 14:00:00,8471,A. Townsend,Crystal Palace,Brighton & Hove Albion,Midfielder,25.0,32.77,19.0,48.0
+2500050,2018-04-14 14:00:00,8554,J. Tomkins,Crystal Palace,Brighton & Hove Albion,Defender,25.0,34.27,20.0,50.0
+2500050,2018-04-14 14:00:00,8623,J. McArthur,Crystal Palace,Brighton & Hove Albion,Midfielder,31.0,38.72,23.0,57.0
+2500050,2018-04-14 14:00:00,25430,M. Sakho,Crystal Palace,Brighton & Hove Albion,Defender,31.0,38.74,23.0,57.0
+2500050,2018-04-14 14:00:00,127537,L. Milivojević,Crystal Palace,Brighton & Hove Albion,Midfielder,53.0,43.7,26.0,64.0
+2500050,2018-04-14 14:00:00,235555,R. Loftus-Cheek,Crystal Palace,Brighton & Hove Albion,Midfielder,26.0,34.36,20.0,51.0
+2500050,2018-04-14 14:00:00,8086,D. Stephens,Brighton & Hove Albion,Crystal Palace,Midfielder,40.0,48.29,28.0,70.0
+2500050,2018-04-14 14:00:00,8242,S. Duffy,Brighton & Hove Albion,Crystal Palace,Defender,33.0,39.12,23.0,57.0
+2500050,2018-04-14 14:00:00,8416,G. Murray,Brighton & Hove Albion,Crystal Palace,Forward,15.0,22.47,12.0,34.0
+2500050,2018-04-14 14:00:00,9097,L. Dunk,Brighton & Hove Albion,Crystal Palace,Defender,54.0,42.26,25.0,62.0
+2500050,2018-04-14 14:00:00,15526,P. Groß,Brighton & Hove Albion,Crystal Palace,Midfielder,25.0,37.64,22.0,55.0
+2500050,2018-04-14 14:00:00,20855,E. Schelotto,Brighton & Hove Albion,Crystal Palace,Defender,35.0,34.14,20.0,50.0
+2500050,2018-04-14 14:00:00,26495,G. Bong,Brighton & Hove Albion,Crystal Palace,Defender,26.0,38.75,23.0,57.0
+2500050,2018-04-14 14:00:00,61961,B. Kayal,Brighton & Hove Albion,Crystal Palace,Midfielder,35.0,24.38,14.0,36.0
+2500050,2018-04-14 14:00:00,91381,J. Izquierdo,Brighton & Hove Albion,Crystal Palace,Forward,13.0,24.7,14.0,37.0
+2500051,2018-04-14 14:00:00,160,D. Janmaat,Watford,Huddersfield Town,Defender,51.0,37.94,22.0,56.0
+2500051,2018-04-14 14:00:00,3351,Kiko Femenía,Watford,Huddersfield Town,Defender,17.0,42.66,25.0,62.0
+2500051,2018-04-14 14:00:00,8889,A. Mariappa,Watford,Huddersfield Town,Defender,40.0,36.33,21.0,53.0
+2500051,2018-04-14 14:00:00,8903,T. Deeney,Watford,Huddersfield Town,Forward,17.0,18.42,10.0,28.0
+2500051,2018-04-14 14:00:00,8981,W. Hughes,Watford,Huddersfield Town,Midfielder,30.0,34.6,20.0,51.0
+2500051,2018-04-14 14:00:00,14688,S. Prödl,Watford,Huddersfield Town,Defender,34.0,32.62,19.0,48.0
+2500051,2018-04-14 14:00:00,20593,R. Pereyra,Watford,Huddersfield Town,Midfielder,37.0,26.86,15.0,40.0
+2500051,2018-04-14 14:00:00,25798,E. Capoue,Watford,Huddersfield Town,Midfielder,60.0,39.58,23.0,58.0
+2500051,2018-04-14 14:00:00,28292,A. Doucouré,Watford,Huddersfield Town,Midfielder,42.0,51.73,31.0,75.0
+2500051,2018-04-14 14:00:00,132,T. Kongolo,Huddersfield Town,Watford,Defender,27.0,32.26,18.0,48.0
+2500051,2018-04-14 14:00:00,173,R. van La Parra,Huddersfield Town,Watford,Midfielder,25.0,28.9,16.0,43.0
+2500051,2018-04-14 14:00:00,8290,A. Pritchard,Huddersfield Town,Watford,Midfielder,26.0,27.94,16.0,41.0
+2500051,2018-04-14 14:00:00,8897,J. Hogg,Huddersfield Town,Watford,Midfielder,48.0,47.65,28.0,69.0
+2500051,2018-04-14 14:00:00,15215,C. Schindler,Huddersfield Town,Watford,Defender,28.0,42.13,25.0,62.0
+2500051,2018-04-14 14:00:00,16436,C. Quaner,Huddersfield Town,Watford,Forward,21.0,22.36,12.0,34.0
+2500051,2018-04-14 14:00:00,55979,M. Jørgensen,Huddersfield Town,Watford,Defender,34.0,45.63,27.0,67.0
+2500051,2018-04-14 14:00:00,62389,A. Mooy,Huddersfield Town,Watford,Midfielder,53.0,50.78,30.0,74.0
+2500051,2018-04-14 14:00:00,214654,S. Mounié,Huddersfield Town,Watford,Forward,11.0,16.09,8.0,25.0
+2500051,2018-04-14 14:00:00,282550,F. Hadergjonaj,Huddersfield Town,Watford,Defender,44.0,41.63,24.0,61.0
+2500056,2018-04-14 14:00:00,7879,T. Walcott,Everton,Swansea City,Forward,15.0,25.01,14.0,37.0
+2500056,2018-04-14 14:00:00,7919,M. Keane,Everton,Swansea City,Defender,46.0,39.28,23.0,58.0
+2500056,2018-04-14 14:00:00,7944,W. Rooney,Everton,Swansea City,Forward,42.0,34.31,20.0,51.0
+2500056,2018-04-14 14:00:00,8143,M. Schneiderlin,Everton,Swansea City,Midfielder,57.0,44.79,26.0,65.0
+2500056,2018-04-14 14:00:00,8239,L. Baines,Everton,Swansea City,Defender,38.0,37.62,22.0,55.0
+2500056,2018-04-14 14:00:00,8240,S. Coleman,Everton,Swansea City,Defender,37.0,33.33,19.0,49.0
+2500056,2018-04-14 14:00:00,8245,P. Jagielka,Everton,Swansea City,Defender,44.0,42.48,25.0,62.0
+2500056,2018-04-14 14:00:00,9194,Y. Bolasie,Everton,Swansea City,Midfielder,23.0,24.27,13.0,36.0
+2500056,2018-04-14 14:00:00,25706,I. Gueye,Everton,Swansea City,Midfielder,39.0,49.23,29.0,72.0
+2500056,2018-04-14 14:00:00,32636,C. Tosun,Everton,Swansea City,Forward,20.0,20.72,11.0,31.0
+2500056,2018-04-14 14:00:00,179,L. Narsingh,Swansea City,Everton,Midfielder,19.0,30.38,17.0,45.0
+2500056,2018-04-14 14:00:00,8192,M. Olsson,Swansea City,Everton,Defender,33.0,37.86,22.0,56.0
+2500056,2018-04-14 14:00:00,8336,K. Naughton,Swansea City,Everton,Defender,61.0,47.96,28.0,70.0
+2500056,2018-04-14 14:00:00,8498,A. King,Swansea City,Everton,Midfielder,61.0,37.06,21.0,54.0
+2500056,2018-04-14 14:00:00,8976,T. Carroll,Swansea City,Everton,Midfielder,41.0,48.75,29.0,71.0
+2500056,2018-04-14 14:00:00,21164,F. Fernández,Swansea City,Everton,Defender,42.0,41.24,24.0,60.0
+2500056,2018-04-14 14:00:00,25571,J. Ayew,Swansea City,Everton,Forward,34.0,23.43,13.0,35.0
+2500056,2018-04-14 14:00:00,25572,A. Ayew,Swansea City,Everton,Forward,25.0,24.84,14.0,37.0
+2500056,2018-04-14 14:00:00,61962,Sung-Yeung Ki,Swansea City,Everton,Midfielder,31.0,40.57,24.0,59.0
+2500056,2018-04-14 14:00:00,246866,A. Mawson,Swansea City,Everton,Defender,39.0,44.52,26.0,65.0
+2500052,2018-04-14 16:30:00,116,G. Wijnaldum,Liverpool,AFC Bournemouth,Midfielder,42.0,47.72,28.0,69.0
+2500052,2018-04-14 16:30:00,370,V. van Dijk,Liverpool,AFC Bournemouth,Defender,90.0,62.44,37.0,90.0
+2500052,2018-04-14 16:30:00,7868,A. Oxlade-Chamberlain,Liverpool,AFC Bournemouth,Midfielder,50.0,45.67,27.0,67.0
+2500052,2018-04-14 16:30:00,7964,J. Henderson,Liverpool,AFC Bournemouth,Midfielder,84.0,73.54,44.0,106.0
+2500052,2018-04-14 16:30:00,15808,Roberto Firmino,Liverpool,AFC Bournemouth,Forward,36.0,37.02,21.0,54.0
+2500052,2018-04-14 16:30:00,25393,D. Lovren,Liverpool,AFC Bournemouth,Defender,96.0,66.53,40.0,96.0
+2500052,2018-04-14 16:30:00,25747,S. Mané,Liverpool,AFC Bournemouth,Forward,34.0,37.33,22.0,55.0
+2500052,2018-04-14 16:30:00,120353,Mohamed Salah,Liverpool,AFC Bournemouth,Forward,28.0,32.07,18.0,47.0
+2500052,2018-04-14 16:30:00,222220,A. Robertson,Liverpool,AFC Bournemouth,Defender,58.0,67.1,40.0,97.0
+2500052,2018-04-14 16:30:00,346101,T. Alexander-Arnold,Liverpool,AFC Bournemouth,Defender,76.0,59.82,36.0,87.0
+2500052,2018-04-14 16:30:00,7989,D. Gosling,AFC Bournemouth,Liverpool,Midfielder,40.0,37.0,21.0,54.0
+2500052,2018-04-14 16:30:00,8296,J. Defoe,AFC Bournemouth,Liverpool,Forward,3.0,9.06,4.0,15.0
+2500052,2018-04-14 16:30:00,9277,S. Cook,AFC Bournemouth,Liverpool,Defender,31.0,33.66,19.0,50.0
+2500052,2018-04-14 16:30:00,9279,S. Francis,AFC Bournemouth,Liverpool,Defender,39.0,38.81,23.0,57.0
+2500052,2018-04-14 16:30:00,9285,C. Daniels,AFC Bournemouth,Liverpool,Defender,47.0,35.92,21.0,53.0
+2500052,2018-04-14 16:30:00,9637,J. King,AFC Bournemouth,Liverpool,Forward,28.0,17.73,9.0,27.0
+2500052,2018-04-14 16:30:00,9739,J. Ibe,AFC Bournemouth,Liverpool,Midfielder,12.0,25.13,14.0,37.0
+2500052,2018-04-14 16:30:00,62224,R. Fraser,AFC Bournemouth,Liverpool,Midfielder,39.0,30.88,18.0,46.0
+2500052,2018-04-14 16:30:00,134102,N. Aké,AFC Bournemouth,Liverpool,Defender,33.0,34.99,20.0,51.0
+2500052,2018-04-14 16:30:00,302518,L. Cook,AFC Bournemouth,Liverpool,Midfielder,34.0,37.7,22.0,55.0
+2500057,2018-04-14 18:45:00,48,J. Vertonghen,Tottenham Hotspur,Manchester City,Defender,56.0,58.25,35.0,84.0
+2500057,2018-04-14 18:45:00,54,C. Eriksen,Tottenham Hotspur,Manchester City,Midfielder,49.0,52.52,31.0,76.0
+2500057,2018-04-14 18:45:00,8717,H. Kane,Tottenham Hotspur,Manchester City,Forward,8.0,17.75,9.0,27.0
+2500057,2018-04-14 18:45:00,8945,K. Trippier,Tottenham Hotspur,Manchester City,Defender,59.0,55.88,33.0,81.0
+2500057,2018-04-14 18:45:00,11152,M. Dembélé,Tottenham Hotspur,Manchester City,Midfielder,28.0,53.45,32.0,78.0
+2500057,2018-04-14 18:45:00,13484,D. Alli,Tottenham Hotspur,Manchester City,Midfielder,29.0,35.16,20.0,52.0
+2500057,2018-04-14 18:45:00,20441,E. Lamela,Tottenham Hotspur,Manchester City,Midfielder,17.0,39.08,23.0,57.0
+2500057,2018-04-14 18:45:00,136441,B. Davies,Tottenham Hotspur,Manchester City,Defender,43.0,50.84,30.0,74.0
+2500057,2018-04-14 18:45:00,210044,E. Dier,Tottenham Hotspur,Manchester City,Midfielder,54.0,58.71,35.0,85.0
+2500057,2018-04-14 18:45:00,257762,D. Sánchez,Tottenham Hotspur,Manchester City,Defender,41.0,57.52,34.0,83.0
+2500057,2018-04-14 18:45:00,8277,K. Walker,Manchester City,Tottenham Hotspur,Defender,47.0,58.31,35.0,84.0
+2500057,2018-04-14 18:45:00,8307,V. Kompany,Manchester City,Tottenham Hotspur,Defender,65.0,60.05,36.0,87.0
+2500057,2018-04-14 18:45:00,8317,David Silva,Manchester City,Tottenham Hotspur,Midfielder,45.0,65.96,40.0,95.0
+2500057,2018-04-14 18:45:00,8464,F. Delph,Manchester City,Tottenham Hotspur,Midfielder,49.0,59.08,35.0,86.0
+2500057,2018-04-14 18:45:00,11066,R. Sterling,Manchester City,Tottenham Hotspur,Forward,19.0,31.85,18.0,47.0
+2500057,2018-04-14 18:45:00,14808,İ. Gündoğan,Manchester City,Tottenham Hotspur,Midfielder,69.0,55.62,33.0,81.0
+2500057,2018-04-14 18:45:00,38021,K. De Bruyne,Manchester City,Tottenham Hotspur,Midfielder,43.0,61.58,37.0,89.0
+2500057,2018-04-14 18:45:00,134502,A. Laporte,Manchester City,Tottenham Hotspur,Defender,80.0,59.9,36.0,87.0
+2500057,2018-04-14 18:45:00,245364,L. Sané,Manchester City,Tottenham Hotspur,Midfielder,19.0,36.47,21.0,54.0
+2500057,2018-04-14 18:45:00,340386,Gabriel Jesus,Manchester City,Tottenham Hotspur,Forward,7.0,22.47,12.0,34.0
+2500054,2018-04-15 12:30:00,3560,Nacho Monreal,Arsenal,Newcastle United,Defender,83.0,67.99,41.0,98.0
+2500054,2018-04-15 12:30:00,20612,S. Mustafi,Arsenal,Newcastle United,Defender,78.0,70.92,43.0,102.0
+2500054,2018-04-15 12:30:00,25413,A. Lacazette,Arsenal,Newcastle United,Forward,35.0,24.35,14.0,36.0
+2500054,2018-04-15 12:30:00,25867,P. Aubameyang,Arsenal,Newcastle United,Forward,49.0,20.04,11.0,30.0
+2500054,2018-04-15 12:30:00,49876,G. Xhaka,Arsenal,Newcastle United,Midfielder,84.0,74.17,45.0,107.0
+2500054,2018-04-15 12:30:00,120339,Mohamed Elneny,Arsenal,Newcastle United,Midfielder,87.0,71.65,43.0,103.0
+2500054,2018-04-15 12:30:00,171283,C. Chambers,Arsenal,Newcastle United,Defender,53.0,66.62,40.0,96.0
+2500054,2018-04-15 12:30:00,230020,A. Iwobi,Arsenal,Newcastle United,Midfielder,39.0,47.22,28.0,69.0
+2500054,2018-04-15 12:30:00,370224,R. Holding,Arsenal,Newcastle United,Defender,97.0,66.51,40.0,96.0
+2500054,2018-04-15 12:30:00,3523,F. Lejeune,Newcastle United,Arsenal,Defender,26.0,36.41,21.0,53.0
+2500054,2018-04-15 12:30:00,7967,J. Shelvey,Newcastle United,Arsenal,Midfielder,35.0,39.57,23.0,58.0
+2500054,2018-04-15 12:30:00,7978,P. Dummett,Newcastle United,Arsenal,Defender,20.0,29.1,17.0,43.0
+2500054,2018-04-15 12:30:00,8620,M. Diamé,Newcastle United,Arsenal,Midfielder,19.0,28.45,16.0,42.0
+2500054,2018-04-15 12:30:00,8833,J. Lascelles,Newcastle United,Arsenal,Defender,15.0,31.91,18.0,47.0
+2500054,2018-04-15 12:30:00,9227,M. Ritchie,Newcastle United,Arsenal,Midfielder,15.0,29.92,17.0,44.0
+2500054,2018-04-15 12:30:00,12536,D. Gayle,Newcastle United,Arsenal,Forward,8.0,16.21,9.0,25.0
+2500054,2018-04-15 12:30:00,230883,Ayoze Pérez,Newcastle United,Arsenal,Forward,16.0,22.01,12.0,33.0
+2500054,2018-04-15 12:30:00,252365,D. Yedlin,Newcastle United,Arsenal,Defender,19.0,30.91,18.0,46.0
+2500054,2018-04-15 12:30:00,254898,Kenedy,Newcastle United,Arsenal,Midfielder,22.0,24.29,14.0,36.0
+2500053,2018-04-15 15:00:00,3361,A. Sánchez,Manchester United,West Bromwich Albion,Forward,56.0,39.58,23.0,58.0
+2500053,2018-04-15 15:00:00,3413,Ander Herrera,Manchester United,West Bromwich Albion,Midfielder,58.0,64.56,39.0,93.0
+2500053,2018-04-15 15:00:00,7905,R. Lukaku,Manchester United,West Bromwich Albion,Forward,23.0,19.64,11.0,30.0
+2500053,2018-04-15 15:00:00,7906,Juan Mata,Manchester United,West Bromwich Albion,Midfielder,82.0,52.58,31.0,76.0
+2500053,2018-04-15 15:00:00,7922,C. Smalling,Manchester United,West Bromwich Albion,Defender,41.0,40.71,24.0,60.0
+2500053,2018-04-15 15:00:00,7936,P. Pogba,Manchester United,West Bromwich Albion,Midfielder,60.0,66.26,40.0,96.0
+2500053,2018-04-15 15:00:00,7938,A. Valencia,Manchester United,West Bromwich Albion,Defender,85.0,51.38,30.0,75.0
+2500053,2018-04-15 15:00:00,7939,A. Young,Manchester United,West Bromwich Albion,Defender,60.0,49.87,29.0,73.0
+2500053,2018-04-15 15:00:00,70122,N. Matić,Manchester United,West Bromwich Albion,Midfielder,113.0,67.8,41.0,98.0
+2500053,2018-04-15 15:00:00,71703,V. Lindelöf,Manchester United,West Bromwich Albion,Defender,67.0,48.57,29.0,71.0
+2500053,2018-04-15 15:00:00,3577,S. Rondón,West Bromwich Albion,Manchester United,Forward,28.0,24.48,14.0,37.0
+2500053,2018-04-15 15:00:00,5281,A. Nyom,West Bromwich Albion,Manchester United,Defender,17.0,33.71,19.0,50.0
+2500053,2018-04-15 15:00:00,7853,K. Gibbs,West Bromwich Albion,Manchester United,Defender,21.0,34.36,20.0,51.0
+2500053,2018-04-15 15:00:00,8285,J. Livermore,West Bromwich Albion,Manchester United,Midfielder,40.0,35.15,20.0,52.0
+2500053,2018-04-15 15:00:00,8360,C. Dawson,West Bromwich Albion,Manchester United,Defender,22.0,34.61,20.0,51.0
+2500053,2018-04-15 15:00:00,8370,C. Brunt,West Bromwich Albion,Manchester United,Midfielder,41.0,38.58,22.0,57.0
+2500053,2018-04-15 15:00:00,8530,J. McClean,West Bromwich Albion,Manchester United,Midfielder,31.0,25.0,14.0,37.0
+2500053,2018-04-15 15:00:00,8958,J. Rodriguez,West Bromwich Albion,Manchester United,Forward,27.0,22.56,12.0,34.0
+2500053,2018-04-15 15:00:00,9414,M. Phillips,West Bromwich Albion,Manchester United,Midfielder,15.0,26.56,15.0,40.0
+2500053,2018-04-15 15:00:00,119951,Ahmed Hegazy,West Bromwich Albion,Manchester United,Defender,25.0,32.44,19.0,48.0
+2500058,2018-04-16 19:00:00,8313,P. Zabaleta,West Ham United,Stoke City,Defender,35.0,44.25,26.0,65.0
+2500058,2018-04-16 19:00:00,8561,M. Noble,West Ham United,Stoke City,Midfielder,65.0,49.11,29.0,71.0
+2500058,2018-04-16 19:00:00,8582,A. Cresswell,West Ham United,Stoke City,Defender,52.0,48.81,29.0,71.0
+2500058,2018-04-16 19:00:00,14703,M. Arnautović,West Ham United,Stoke City,Forward,28.0,24.61,14.0,37.0
+2500058,2018-04-16 19:00:00,21100,A. Ogbonna,West Ham United,Stoke City,Defender,37.0,41.88,24.0,61.0
+2500058,2018-04-16 19:00:00,26499,A. Masuaku,West Ham United,Stoke City,Defender,47.0,44.74,26.0,65.0
+2500058,2018-04-16 19:00:00,37725,C. Kouyaté,West Ham United,Stoke City,Midfielder,35.0,34.71,20.0,51.0
+2500058,2018-04-16 19:00:00,70965,João Mário,West Ham United,Stoke City,Midfielder,40.0,38.46,22.0,56.0
+2500058,2018-04-16 19:00:00,265318,E. Fernandes,West Ham United,Stoke City,Midfielder,29.0,30.22,17.0,45.0
+2500058,2018-04-16 19:00:00,379209,D. Rice,West Ham United,Stoke City,Defender,41.0,43.62,26.0,64.0
+2500058,2018-04-16 19:00:00,107,E. Pieters,Stoke City,West Ham United,Defender,37.0,33.73,19.0,50.0
+2500058,2018-04-16 19:00:00,134,B. Martins Indi,Stoke City,West Ham United,Defender,19.0,26.44,15.0,39.0
+2500058,2018-04-16 19:00:00,8731,R. Shawcross,Stoke City,West Ham United,Defender,22.0,23.6,13.0,35.0
+2500058,2018-04-16 19:00:00,15054,M. Diouf,Stoke City,West Ham United,Forward,7.0,16.95,9.0,26.0
+2500058,2018-04-16 19:00:00,25854,K. Zouma,Stoke City,West Ham United,Defender,27.0,30.54,17.0,45.0
+2500058,2018-04-16 19:00:00,49872,X. Shaqiri,Stoke City,West Ham United,Midfielder,29.0,29.98,17.0,44.0
+2500058,2018-04-16 19:00:00,49971,M. Bauer,Stoke City,West Ham United,Defender,12.0,25.28,14.0,38.0
+2500058,2018-04-16 19:00:00,77548,J. Allen,Stoke City,West Ham United,Midfielder,30.0,37.06,21.0,54.0
+2500058,2018-04-16 19:00:00,207164,B. N'Diaye,Stoke City,West Ham United,Midfielder,32.0,26.11,15.0,39.0
+2500058,2018-04-16 19:00:00,332605,Ramadan Sobhi,Stoke City,West Ham United,Midfielder,13.0,29.36,17.0,43.0
+2500061,2018-04-17 18:45:00,36,T. Alderweireld,Tottenham Hotspur,Brighton & Hove Albion,Defender,80.0,60.65,36.0,88.0
+2500061,2018-04-17 18:45:00,48,J. Vertonghen,Tottenham Hotspur,Brighton & Hove Albion,Defender,72.0,58.67,35.0,85.0
+2500061,2018-04-17 18:45:00,54,C. Eriksen,Tottenham Hotspur,Brighton & Hove Albion,Midfielder,80.0,57.89,34.0,84.0
+2500061,2018-04-17 18:45:00,8717,H. Kane,Tottenham Hotspur,Brighton & Hove Albion,Forward,21.0,18.75,10.0,28.0
+2500061,2018-04-17 18:45:00,14911,Son Heung-Min,Tottenham Hotspur,Brighton & Hove Albion,Forward,25.0,30.96,18.0,46.0
+2500061,2018-04-17 18:45:00,25785,S. Aurier,Tottenham Hotspur,Brighton & Hove Albion,Defender,50.0,48.7,29.0,71.0
+2500061,2018-04-17 18:45:00,25804,M. Sissoko,Tottenham Hotspur,Brighton & Hove Albion,Midfielder,76.0,48.18,28.0,70.0
+2500061,2018-04-17 18:45:00,61967,V. Wanyama,Tottenham Hotspur,Brighton & Hove Albion,Midfielder,82.0,62.75,38.0,91.0
+2500061,2018-04-17 18:45:00,136441,B. Davies,Tottenham Hotspur,Brighton & Hove Albion,Defender,43.0,50.85,30.0,74.0
+2500061,2018-04-17 18:45:00,3278,Bruno Saltor,Brighton & Hove Albion,Tottenham Hotspur,Defender,40.0,41.34,24.0,60.0
+2500061,2018-04-17 18:45:00,8086,D. Stephens,Brighton & Hove Albion,Tottenham Hotspur,Midfielder,40.0,41.38,24.0,61.0
+2500061,2018-04-17 18:45:00,8242,S. Duffy,Brighton & Hove Albion,Tottenham Hotspur,Defender,22.0,34.04,20.0,50.0
+2500061,2018-04-17 18:45:00,8416,G. Murray,Brighton & Hove Albion,Tottenham Hotspur,Forward,16.0,17.01,9.0,26.0
+2500061,2018-04-17 18:45:00,9097,L. Dunk,Brighton & Hove Albion,Tottenham Hotspur,Defender,27.0,37.42,22.0,55.0
+2500061,2018-04-17 18:45:00,15526,P. Groß,Brighton & Hove Albion,Tottenham Hotspur,Midfielder,49.0,31.97,18.0,47.0
+2500061,2018-04-17 18:45:00,25950,A. Knockaert,Brighton & Hove Albion,Tottenham Hotspur,Midfielder,44.0,32.76,19.0,48.0
+2500061,2018-04-17 18:45:00,26495,G. Bong,Brighton & Hove Albion,Tottenham Hotspur,Defender,30.0,33.16,19.0,49.0
+2500061,2018-04-17 18:45:00,61961,B. Kayal,Brighton & Hove Albion,Tottenham Hotspur,Midfielder,29.0,23.75,13.0,36.0
+2500061,2018-04-17 18:45:00,91381,J. Izquierdo,Brighton & Hove Albion,Tottenham Hotspur,Forward,13.0,18.48,10.0,28.0
+2500059,2018-04-18 18:45:00,3413,Ander Herrera,Manchester United,AFC Bournemouth,Midfielder,72.0,59.96,36.0,87.0
+2500059,2018-04-18 18:45:00,7918,P. Jones,Manchester United,AFC Bournemouth,Defender,54.0,49.1,29.0,71.0
+2500059,2018-04-18 18:45:00,7922,C. Smalling,Manchester United,AFC Bournemouth,Defender,47.0,41.73,24.0,61.0
+2500059,2018-04-18 18:45:00,7934,J. Lingard,Manchester United,AFC Bournemouth,Midfielder,41.0,42.07,25.0,62.0
+2500059,2018-04-18 18:45:00,7936,P. Pogba,Manchester United,AFC Bournemouth,Midfielder,54.0,61.7,37.0,89.0
+2500059,2018-04-18 18:45:00,8135,L. Shaw,Manchester United,AFC Bournemouth,Defender,35.0,59.0,35.0,85.0
+2500059,2018-04-18 18:45:00,8249,M. Fellaini,Manchester United,AFC Bournemouth,Midfielder,57.0,48.45,29.0,71.0
+2500059,2018-04-18 18:45:00,134513,A. Martial,Manchester United,AFC Bournemouth,Forward,36.0,34.0,20.0,50.0
+2500059,2018-04-18 18:45:00,397178,M. Rashford,Manchester United,AFC Bournemouth,Forward,38.0,28.52,16.0,42.0
+2500059,2018-04-18 18:45:00,8351,A. Surman,AFC Bournemouth,Manchester United,Midfielder,42.0,52.3,31.0,76.0
+2500059,2018-04-18 18:45:00,9277,S. Cook,AFC Bournemouth,Manchester United,Defender,40.0,39.46,23.0,58.0
+2500059,2018-04-18 18:45:00,9279,S. Francis,AFC Bournemouth,Manchester United,Defender,45.0,45.73,27.0,67.0
+2500059,2018-04-18 18:45:00,9285,C. Daniels,AFC Bournemouth,Manchester United,Defender,38.0,42.98,25.0,63.0
+2500059,2018-04-18 18:45:00,9637,J. King,AFC Bournemouth,Manchester United,Forward,20.0,26.87,15.0,40.0
+2500059,2018-04-18 18:45:00,9739,J. Ibe,AFC Bournemouth,Manchester United,Midfielder,23.0,30.01,17.0,44.0
+2500059,2018-04-18 18:45:00,11669,C. Wilson,AFC Bournemouth,Manchester United,Forward,19.0,18.94,10.0,29.0
+2500059,2018-04-18 18:45:00,62224,R. Fraser,AFC Bournemouth,Manchester United,Midfielder,45.0,38.36,22.0,56.0
+2500059,2018-04-18 18:45:00,134102,N. Aké,AFC Bournemouth,Manchester United,Defender,50.0,41.11,24.0,60.0
+2500059,2018-04-18 18:45:00,302518,L. Cook,AFC Bournemouth,Manchester United,Midfielder,54.0,45.86,27.0,67.0
+2500020,2018-04-19 18:45:00,3324,Álvaro Morata,Chelsea,Burnley,Forward,13.0,20.91,11.0,31.0
+2500020,2018-04-19 18:45:00,3360,Pedro,Chelsea,Burnley,Forward,52.0,29.93,17.0,44.0
+2500020,2018-04-19 18:45:00,7887,G. Cahill,Chelsea,Burnley,Defender,71.0,45.1,26.0,66.0
+2500020,2018-04-19 18:45:00,8625,V. Moses,Chelsea,Burnley,Midfielder,41.0,34.01,20.0,50.0
+2500020,2018-04-19 18:45:00,14748,A. Rüdiger,Chelsea,Burnley,Defender,73.0,52.32,31.0,76.0
+2500020,2018-04-19 18:45:00,25553,Azpilicueta,Chelsea,Burnley,Defender,92.0,59.45,35.0,86.0
+2500020,2018-04-19 18:45:00,26010,O. Giroud,Chelsea,Burnley,Forward,38.0,24.43,14.0,36.0
+2500020,2018-04-19 18:45:00,28291,T. Bakayoko,Chelsea,Burnley,Midfielder,42.0,39.8,23.0,58.0
+2500020,2018-04-19 18:45:00,31528,N. Kanté,Chelsea,Burnley,Midfielder,75.0,54.78,33.0,80.0
+2500020,2018-04-19 18:45:00,93,J. Guðmunds­son,Burnley,Chelsea,Midfielder,28.0,30.91,18.0,46.0
+2500020,2018-04-19 18:45:00,8125,J. Cork,Burnley,Chelsea,Midfielder,41.0,43.34,25.0,63.0
+2500020,2018-04-19 18:45:00,8284,A. Lennon,Burnley,Chelsea,Midfielder,24.0,26.1,15.0,39.0
+2500020,2018-04-19 18:45:00,8433,S. Ward,Burnley,Chelsea,Defender,48.0,40.93,24.0,60.0
+2500020,2018-04-19 18:45:00,8643,M. Lowton,Burnley,Chelsea,Defender,54.0,39.97,23.0,59.0
+2500020,2018-04-19 18:45:00,8925,A. Westwood,Burnley,Chelsea,Midfielder,46.0,49.04,29.0,71.0
+2500020,2018-04-19 18:45:00,9123,A. Barnes,Burnley,Chelsea,Forward,11.0,19.28,10.0,29.0
+2500020,2018-04-19 18:45:00,9206,C. Wood,Burnley,Chelsea,Forward,4.0,17.99,10.0,27.0
+2500020,2018-04-19 18:45:00,9433,J. Tarkowski,Burnley,Chelsea,Defender,45.0,38.79,23.0,57.0
+2500020,2018-04-19 18:45:00,10108,K. Long,Burnley,Chelsea,Defender,45.0,34.04,20.0,50.0
+2500064,2018-04-19 18:45:00,383,D. Tadić,Southampton,Leicester City,Midfielder,26.0,29.59,17.0,44.0
+2500064,2018-04-19 18:45:00,703,M. Yoshida,Southampton,Leicester City,Defender,35.0,37.11,21.0,54.0
+2500064,2018-04-19 18:45:00,7885,R. Bertrand,Southampton,Leicester City,Defender,32.0,37.01,21.0,54.0
+2500064,2018-04-19 18:45:00,7899,Oriol Romeu,Southampton,Leicester City,Midfielder,49.0,40.77,24.0,60.0
+2500064,2018-04-19 18:45:00,8144,J. Ward-Prowse,Southampton,Leicester City,Midfielder,26.0,29.25,17.0,43.0
+2500064,2018-04-19 18:45:00,8384,S. Long,Southampton,Leicester City,Forward,20.0,16.76,9.0,26.0
+2500064,2018-04-19 18:45:00,70389,Cédric Soares,Southampton,Leicester City,Defender,37.0,36.64,21.0,54.0
+2500064,2018-04-19 18:45:00,135114,P. Højbjerg,Southampton,Leicester City,Midfielder,48.0,42.87,25.0,63.0
+2500064,2018-04-19 18:45:00,268776,W. Hoedt,Southampton,Leicester City,Defender,43.0,37.21,22.0,55.0
+2500064,2018-04-19 18:45:00,8013,M. Albrighton,Leicester City,Southampton,Midfielder,53.0,42.12,25.0,62.0
+2500064,2018-04-19 18:45:00,8653,H. Maguire,Leicester City,Southampton,Defender,42.0,43.44,25.0,63.0
+2500064,2018-04-19 18:45:00,12829,J. Vardy,Leicester City,Southampton,Forward,8.0,14.22,7.0,22.0
+2500064,2018-04-19 18:45:00,26150,R. Mahrez,Leicester City,Southampton,Midfielder,55.0,42.18,25.0,62.0
+2500064,2018-04-19 18:45:00,49859,A. Dragović,Leicester City,Southampton,Defender,36.0,37.11,21.0,54.0
+2500064,2018-04-19 18:45:00,70403,Adrien Silva,Leicester City,Southampton,Midfielder,54.0,47.65,28.0,69.0
+2500064,2018-04-19 18:45:00,265366,W. Ndidi,Leicester City,Southampton,Midfielder,53.0,52.53,31.0,76.0
+2500064,2018-04-19 18:45:00,283142,D. Gray,Leicester City,Southampton,Midfielder,34.0,33.64,19.0,50.0
+2500064,2018-04-19 18:45:00,285508,K. Iheanacho,Leicester City,Southampton,Forward,28.0,22.53,12.0,34.0
+2500064,2018-04-19 18:45:00,350976,B. Chilwell,Leicester City,Southampton,Defender,49.0,42.03,25.0,61.0
+2500068,2018-04-21 11:30:00,74,R. Klavan,Liverpool,West Bromwich Albion,Defender,82.0,67.35,40.0,97.0
+2500068,2018-04-21 11:30:00,116,G. Wijnaldum,Liverpool,West Bromwich Albion,Midfielder,40.0,50.13,30.0,73.0
+2500068,2018-04-21 11:30:00,370,V. van Dijk,Liverpool,West Bromwich Albion,Defender,78.0,63.41,38.0,92.0
+2500068,2018-04-21 11:30:00,4908,Alberto Moreno,Liverpool,West Bromwich Albion,Defender,42.0,58.56,35.0,85.0
+2500068,2018-04-21 11:30:00,7964,J. Henderson,Liverpool,West Bromwich Albion,Midfielder,64.0,77.9,47.0,112.0
+2500068,2018-04-21 11:30:00,8319,J. Milner,Liverpool,West Bromwich Albion,Midfielder,74.0,76.1,46.0,110.0
+2500068,2018-04-21 11:30:00,25747,S. Mané,Liverpool,West Bromwich Albion,Forward,28.0,33.0,19.0,49.0
+2500068,2018-04-21 11:30:00,120353,Mohamed Salah,Liverpool,West Bromwich Albion,Forward,26.0,28.36,16.0,42.0
+2500068,2018-04-21 11:30:00,257899,J. Gomez,Liverpool,West Bromwich Albion,Defender,58.0,62.69,37.0,91.0
+2500068,2018-04-21 11:30:00,3577,S. Rondón,West Bromwich Albion,Liverpool,Forward,16.0,19.68,11.0,30.0
+2500068,2018-04-21 11:30:00,5281,A. Nyom,West Bromwich Albion,Liverpool,Defender,40.0,30.61,17.0,45.0
+2500068,2018-04-21 11:30:00,7853,K. Gibbs,West Bromwich Albion,Liverpool,Defender,20.0,31.52,18.0,47.0
+2500068,2018-04-21 11:30:00,8285,J. Livermore,West Bromwich Albion,Liverpool,Midfielder,39.0,32.46,19.0,48.0
+2500068,2018-04-21 11:30:00,8360,C. Dawson,West Bromwich Albion,Liverpool,Defender,37.0,31.65,18.0,47.0
+2500068,2018-04-21 11:30:00,8370,C. Brunt,West Bromwich Albion,Liverpool,Midfielder,49.0,35.36,20.0,52.0
+2500068,2018-04-21 11:30:00,8530,J. McClean,West Bromwich Albion,Liverpool,Midfielder,20.0,23.8,13.0,36.0
+2500068,2018-04-21 11:30:00,8958,J. Rodriguez,West Bromwich Albion,Liverpool,Forward,23.0,18.2,10.0,28.0
+2500068,2018-04-21 11:30:00,9414,M. Phillips,West Bromwich Albion,Liverpool,Midfielder,34.0,23.8,13.0,36.0
+2500068,2018-04-21 11:30:00,119951,Ahmed Hegazy,West Bromwich Albion,Liverpool,Defender,25.0,29.98,17.0,44.0
+2500067,2018-04-21 14:00:00,454,P. van Aanholt,Crystal Palace,Watford,Defender,31.0,34.71,20.0,51.0
+2500067,2018-04-21 14:00:00,7988,Y. Cabaye,Crystal Palace,Watford,Midfielder,34.0,36.42,21.0,53.0
+2500067,2018-04-21 14:00:00,8221,J. Ward,Crystal Palace,Watford,Defender,28.0,38.1,22.0,56.0
+2500067,2018-04-21 14:00:00,8422,W. Zaha,Crystal Palace,Watford,Midfielder,16.0,23.96,13.0,36.0
+2500067,2018-04-21 14:00:00,8471,A. Townsend,Crystal Palace,Watford,Midfielder,21.0,28.48,16.0,42.0
+2500067,2018-04-21 14:00:00,8554,J. Tomkins,Crystal Palace,Watford,Defender,27.0,31.56,18.0,47.0
+2500067,2018-04-21 14:00:00,8623,J. McArthur,Crystal Palace,Watford,Midfielder,25.0,33.61,19.0,50.0
+2500067,2018-04-21 14:00:00,25430,M. Sakho,Crystal Palace,Watford,Defender,38.0,35.66,21.0,52.0
+2500067,2018-04-21 14:00:00,127537,L. Milivojević,Crystal Palace,Watford,Midfielder,46.0,38.65,22.0,57.0
+2500067,2018-04-21 14:00:00,235555,R. Loftus-Cheek,Crystal Palace,Watford,Midfielder,33.0,29.74,17.0,44.0
+2500067,2018-04-21 14:00:00,8889,A. Mariappa,Watford,Crystal Palace,Defender,32.0,43.47,25.0,63.0
+2500067,2018-04-21 14:00:00,8903,T. Deeney,Watford,Crystal Palace,Forward,24.0,19.61,11.0,30.0
+2500067,2018-04-21 14:00:00,8981,W. Hughes,Watford,Crystal Palace,Midfielder,30.0,39.77,23.0,58.0
+2500067,2018-04-21 14:00:00,20593,R. Pereyra,Watford,Crystal Palace,Midfielder,19.0,32.38,19.0,48.0
+2500067,2018-04-21 14:00:00,25798,E. Capoue,Watford,Crystal Palace,Midfielder,40.0,47.66,28.0,69.0
+2500067,2018-04-21 14:00:00,28292,A. Doucouré,Watford,Crystal Palace,Midfielder,53.0,59.72,36.0,86.0
+2500067,2018-04-21 14:00:00,68085,C. Kabasele,Watford,Crystal Palace,Defender,25.0,39.97,23.0,59.0
+2500067,2018-04-21 14:00:00,92899,J. Holebas,Watford,Crystal Palace,Defender,35.0,44.33,26.0,65.0
+2500060,2018-04-22 12:30:00,3560,Nacho Monreal,Arsenal,West Ham United,Defender,59.0,61.95,37.0,90.0
+2500060,2018-04-22 12:30:00,7855,L. Koscielny,Arsenal,West Ham United,Defender,56.0,64.32,39.0,93.0
+2500060,2018-04-22 12:30:00,7870,A. Ramsey,Arsenal,West Ham United,Midfielder,55.0,58.12,35.0,84.0
+2500060,2018-04-22 12:30:00,7945,D. Welbeck,Arsenal,West Ham United,Forward,31.0,25.12,14.0,37.0
+2500060,2018-04-22 12:30:00,20612,S. Mustafi,Arsenal,West Ham United,Defender,53.0,63.72,38.0,92.0
+2500060,2018-04-22 12:30:00,25413,A. Lacazette,Arsenal,West Ham United,Forward,28.0,28.12,16.0,42.0
+2500060,2018-04-22 12:30:00,49876,G. Xhaka,Arsenal,West Ham United,Midfielder,100.0,75.97,46.0,109.0
+2500060,2018-04-22 12:30:00,120339,Mohamed Elneny,Arsenal,West Ham United,Midfielder,38.0,74.12,45.0,107.0
+2500060,2018-04-22 12:30:00,167145,Bellerín,Arsenal,West Ham United,Defender,57.0,56.79,34.0,82.0
+2500060,2018-04-22 12:30:00,230020,A. Iwobi,Arsenal,West Ham United,Midfielder,45.0,47.94,28.0,70.0
+2500060,2018-04-22 12:30:00,8313,P. Zabaleta,West Ham United,Arsenal,Defender,22.0,26.47,15.0,39.0
+2500060,2018-04-22 12:30:00,8561,M. Noble,West Ham United,Arsenal,Midfielder,35.0,35.12,20.0,52.0
+2500060,2018-04-22 12:30:00,8582,A. Cresswell,West Ham United,Arsenal,Defender,40.0,29.53,17.0,44.0
+2500060,2018-04-22 12:30:00,14703,M. Arnautović,West Ham United,Arsenal,Forward,19.0,18.77,10.0,28.0
+2500060,2018-04-22 12:30:00,21100,A. Ogbonna,West Ham United,Arsenal,Defender,21.0,25.3,14.0,38.0
+2500060,2018-04-22 12:30:00,26499,A. Masuaku,West Ham United,Arsenal,Defender,25.0,27.36,15.0,41.0
+2500060,2018-04-22 12:30:00,37725,C. Kouyaté,West Ham United,Arsenal,Midfielder,26.0,24.52,14.0,37.0
+2500060,2018-04-22 12:30:00,70965,João Mário,West Ham United,Arsenal,Midfielder,18.0,27.71,16.0,41.0
+2500060,2018-04-22 12:30:00,265318,E. Fernandes,West Ham United,Arsenal,Midfielder,12.0,21.87,12.0,33.0
+2500060,2018-04-22 12:30:00,379209,D. Rice,West Ham United,Arsenal,Defender,24.0,26.53,15.0,39.0
+2500066,2018-04-22 12:30:00,107,E. Pieters,Stoke City,Burnley,Defender,33.0,35.43,20.0,52.0
+2500066,2018-04-22 12:30:00,134,B. Martins Indi,Stoke City,Burnley,Defender,25.0,27.18,15.0,40.0
+2500066,2018-04-22 12:30:00,7957,G. Johnson,Stoke City,Burnley,Defender,20.0,30.88,18.0,46.0
+2500066,2018-04-22 12:30:00,8731,R. Shawcross,Stoke City,Burnley,Defender,28.0,24.75,14.0,37.0
+2500066,2018-04-22 12:30:00,8747,P. Crouch,Stoke City,Burnley,Forward,28.0,21.76,12.0,33.0
+2500066,2018-04-22 12:30:00,15054,M. Diouf,Stoke City,Burnley,Forward,17.0,15.96,8.0,24.0
+2500066,2018-04-22 12:30:00,49872,X. Shaqiri,Stoke City,Burnley,Midfielder,33.0,30.62,17.0,45.0
+2500066,2018-04-22 12:30:00,49971,M. Bauer,Stoke City,Burnley,Defender,18.0,25.31,14.0,38.0
+2500066,2018-04-22 12:30:00,77548,J. Allen,Stoke City,Burnley,Midfielder,39.0,37.33,22.0,55.0
+2500066,2018-04-22 12:30:00,207164,B. N'Diaye,Stoke City,Burnley,Midfielder,27.0,27.48,15.0,41.0
+2500066,2018-04-22 12:30:00,93,J. Guðmunds­son,Burnley,Stoke City,Midfielder,28.0,30.03,17.0,44.0
+2500066,2018-04-22 12:30:00,8125,J. Cork,Burnley,Stoke City,Midfielder,61.0,42.03,25.0,61.0
+2500066,2018-04-22 12:30:00,8284,A. Lennon,Burnley,Stoke City,Midfielder,25.0,25.5,14.0,38.0
+2500066,2018-04-22 12:30:00,8433,S. Ward,Burnley,Stoke City,Defender,48.0,41.99,25.0,61.0
+2500066,2018-04-22 12:30:00,8643,M. Lowton,Burnley,Stoke City,Defender,46.0,41.48,24.0,61.0
+2500066,2018-04-22 12:30:00,8925,A. Westwood,Burnley,Stoke City,Midfielder,74.0,47.42,28.0,69.0
+2500066,2018-04-22 12:30:00,9123,A. Barnes,Burnley,Stoke City,Forward,14.0,18.81,10.0,29.0
+2500066,2018-04-22 12:30:00,9206,C. Wood,Burnley,Stoke City,Forward,20.0,17.1,9.0,26.0
+2500066,2018-04-22 12:30:00,9433,J. Tarkowski,Burnley,Stoke City,Defender,37.0,39.71,23.0,58.0
+2500066,2018-04-22 12:30:00,10108,K. Long,Burnley,Stoke City,Defender,40.0,36.06,21.0,53.0
+2500065,2018-04-22 15:30:00,8307,V. Kompany,Manchester City,Swansea City,Defender,135.0,89.17,54.0,128.0
+2500065,2018-04-22 15:30:00,8317,David Silva,Manchester City,Swansea City,Midfielder,126.0,94.48,57.0,136.0
+2500065,2018-04-22 15:30:00,8464,F. Delph,Manchester City,Swansea City,Midfielder,102.0,85.02,51.0,122.0
+2500065,2018-04-22 15:30:00,11066,R. Sterling,Manchester City,Swansea City,Forward,51.0,42.93,25.0,63.0
+2500065,2018-04-22 15:30:00,14808,İ. Gündoğan,Manchester City,Swansea City,Midfielder,144.0,81.76,49.0,118.0
+2500065,2018-04-22 15:30:00,38021,K. De Bruyne,Manchester City,Swansea City,Midfielder,52.0,88.33,54.0,127.0
+2500065,2018-04-22 15:30:00,70083,Danilo,Manchester City,Swansea City,Defender,82.0,80.31,49.0,116.0
+2500065,2018-04-22 15:30:00,134502,A. Laporte,Manchester City,Swansea City,Defender,127.0,90.63,55.0,130.0
+2500065,2018-04-22 15:30:00,265673,Bernardo Silva,Manchester City,Swansea City,Midfielder,54.0,61.05,36.0,88.0
+2500065,2018-04-22 15:30:00,340386,Gabriel Jesus,Manchester City,Swansea City,Forward,23.0,29.51,17.0,44.0
+2500065,2018-04-22 15:30:00,284,M. van der Hoorn,Swansea City,Manchester City,Defender,16.0,28.6,16.0,42.0
+2500065,2018-04-22 15:30:00,8192,M. Olsson,Swansea City,Manchester City,Defender,16.0,29.09,16.0,43.0
+2500065,2018-04-22 15:30:00,8336,K. Naughton,Swansea City,Manchester City,Defender,24.0,37.46,22.0,55.0
+2500065,2018-04-22 15:30:00,8498,A. King,Swansea City,Manchester City,Midfielder,15.0,27.19,15.0,40.0
+2500065,2018-04-22 15:30:00,8976,T. Carroll,Swansea City,Manchester City,Midfielder,19.0,32.68,19.0,48.0
+2500065,2018-04-22 15:30:00,21164,F. Fernández,Swansea City,Manchester City,Defender,7.0,31.98,18.0,47.0
+2500065,2018-04-22 15:30:00,25571,J. Ayew,Swansea City,Manchester City,Forward,9.0,18.06,10.0,27.0
+2500065,2018-04-22 15:30:00,25572,A. Ayew,Swansea City,Manchester City,Forward,15.0,18.64,10.0,28.0
+2500065,2018-04-22 15:30:00,61962,Sung-Yeung Ki,Swansea City,Manchester City,Midfielder,12.0,27.2,15.0,40.0
+2500065,2018-04-22 15:30:00,246866,A. Mawson,Swansea City,Manchester City,Defender,22.0,34.06,20.0,50.0
+2500063,2018-04-23 19:00:00,3523,F. Lejeune,Newcastle United,Everton,Defender,48.0,38.38,22.0,56.0
+2500063,2018-04-23 19:00:00,7967,J. Shelvey,Newcastle United,Everton,Midfielder,37.0,44.54,26.0,65.0
+2500063,2018-04-23 19:00:00,7978,P. Dummett,Newcastle United,Everton,Defender,35.0,30.55,17.0,45.0
+2500063,2018-04-23 19:00:00,8620,M. Diamé,Newcastle United,Everton,Midfielder,41.0,31.68,18.0,47.0
+2500063,2018-04-23 19:00:00,8833,J. Lascelles,Newcastle United,Everton,Defender,26.0,33.36,19.0,49.0
+2500063,2018-04-23 19:00:00,9227,M. Ritchie,Newcastle United,Everton,Midfielder,35.0,33.25,19.0,49.0
+2500063,2018-04-23 19:00:00,230883,Ayoze Pérez,Newcastle United,Everton,Forward,26.0,22.21,12.0,33.0
+2500063,2018-04-23 19:00:00,252365,D. Yedlin,Newcastle United,Everton,Defender,24.0,32.66,19.0,48.0
+2500063,2018-04-23 19:00:00,254898,Kenedy,Newcastle United,Everton,Midfielder,35.0,27.55,16.0,41.0
+2500063,2018-04-23 19:00:00,7879,T. Walcott,Everton,Newcastle United,Forward,26.0,26.28,15.0,39.0
+2500063,2018-04-23 19:00:00,7919,M. Keane,Everton,Newcastle United,Defender,64.0,45.87,27.0,67.0
+2500063,2018-04-23 19:00:00,7944,W. Rooney,Everton,Newcastle United,Forward,52.0,37.59,22.0,55.0
+2500063,2018-04-23 19:00:00,8143,M. Schneiderlin,Everton,Newcastle United,Midfielder,41.0,45.61,27.0,67.0
+2500063,2018-04-23 19:00:00,8239,L. Baines,Everton,Newcastle United,Defender,53.0,43.52,26.0,64.0
+2500063,2018-04-23 19:00:00,8240,S. Coleman,Everton,Newcastle United,Defender,36.0,39.49,23.0,58.0
+2500063,2018-04-23 19:00:00,8245,P. Jagielka,Everton,Newcastle United,Defender,59.0,49.16,29.0,72.0
+2500063,2018-04-23 19:00:00,9194,Y. Bolasie,Everton,Newcastle United,Midfielder,26.0,24.76,14.0,37.0
+2500063,2018-04-23 19:00:00,25706,I. Gueye,Everton,Newcastle United,Midfielder,49.0,48.54,29.0,71.0
+2500063,2018-04-23 19:00:00,32636,C. Tosun,Everton,Newcastle United,Forward,18.0,22.66,12.0,34.0
+2500072,2018-04-28 11:30:00,74,R. Klavan,Liverpool,Stoke City,Defender,74.0,74.95,45.0,108.0
+2500072,2018-04-28 11:30:00,116,G. Wijnaldum,Liverpool,Stoke City,Midfielder,40.0,50.57,30.0,74.0
+2500072,2018-04-28 11:30:00,370,V. van Dijk,Liverpool,Stoke City,Defender,73.0,70.21,42.0,101.0
+2500072,2018-04-28 11:30:00,4908,Alberto Moreno,Liverpool,Stoke City,Defender,58.0,62.86,38.0,91.0
+2500072,2018-04-28 11:30:00,7964,J. Henderson,Liverpool,Stoke City,Midfielder,86.0,78.19,47.0,113.0
+2500072,2018-04-28 11:30:00,15808,Roberto Firmino,Liverpool,Stoke City,Forward,49.0,35.9,21.0,53.0
+2500072,2018-04-28 11:30:00,120353,Mohamed Salah,Liverpool,Stoke City,Forward,16.0,31.03,18.0,46.0
+2500072,2018-04-28 11:30:00,257899,J. Gomez,Liverpool,Stoke City,Defender,88.0,68.39,41.0,99.0
+2500072,2018-04-28 11:30:00,346101,T. Alexander-Arnold,Liverpool,Stoke City,Defender,38.0,66.35,40.0,96.0
+2500072,2018-04-28 11:30:00,107,E. Pieters,Stoke City,Liverpool,Defender,26.0,29.0,16.0,43.0
+2500072,2018-04-28 11:30:00,134,B. Martins Indi,Stoke City,Liverpool,Defender,11.0,22.43,12.0,34.0
+2500072,2018-04-28 11:30:00,8731,R. Shawcross,Stoke City,Liverpool,Defender,16.0,20.66,11.0,31.0
+2500072,2018-04-28 11:30:00,8747,P. Crouch,Stoke City,Liverpool,Forward,15.0,17.71,9.0,27.0
+2500072,2018-04-28 11:30:00,15054,M. Diouf,Stoke City,Liverpool,Forward,10.0,12.87,6.0,20.0
+2500072,2018-04-28 11:30:00,25854,K. Zouma,Stoke City,Liverpool,Defender,15.0,26.14,15.0,39.0
+2500072,2018-04-28 11:30:00,49872,X. Shaqiri,Stoke City,Liverpool,Midfielder,23.0,25.53,14.0,38.0
+2500072,2018-04-28 11:30:00,49971,M. Bauer,Stoke City,Liverpool,Defender,23.0,20.5,11.0,31.0
+2500072,2018-04-28 11:30:00,77548,J. Allen,Stoke City,Liverpool,Midfielder,30.0,30.91,18.0,46.0
+2500072,2018-04-28 11:30:00,207164,B. N'Diaye,Stoke City,Liverpool,Midfielder,19.0,22.85,13.0,34.0
+2500069,2018-04-28 14:00:00,93,J. Guðmunds­son,Burnley,Brighton & Hove Albion,Midfielder,27.0,31.08,18.0,46.0
+2500069,2018-04-28 14:00:00,8125,J. Cork,Burnley,Brighton & Hove Albion,Midfielder,36.0,44.43,26.0,65.0
+2500069,2018-04-28 14:00:00,8284,A. Lennon,Burnley,Brighton & Hove Albion,Midfielder,15.0,26.59,15.0,40.0
+2500069,2018-04-28 14:00:00,8433,S. Ward,Burnley,Brighton & Hove Albion,Defender,26.0,38.94,23.0,57.0
+2500069,2018-04-28 14:00:00,8643,M. Lowton,Burnley,Brighton & Hove Albion,Defender,31.0,38.38,22.0,56.0
+2500069,2018-04-28 14:00:00,8925,A. Westwood,Burnley,Brighton & Hove Albion,Midfielder,37.0,51.86,31.0,75.0
+2500069,2018-04-28 14:00:00,9123,A. Barnes,Burnley,Brighton & Hove Albion,Forward,14.0,19.14,10.0,29.0
+2500069,2018-04-28 14:00:00,9206,C. Wood,Burnley,Brighton & Hove Albion,Forward,11.0,18.04,10.0,27.0
+2500069,2018-04-28 14:00:00,9433,J. Tarkowski,Burnley,Brighton & Hove Albion,Defender,35.0,36.36,21.0,53.0
+2500069,2018-04-28 14:00:00,10108,K. Long,Burnley,Brighton & Hove Albion,Defender,37.0,33.8,19.0,50.0
+2500069,2018-04-28 14:00:00,3278,Bruno Saltor,Brighton & Hove Albion,Burnley,Defender,40.0,41.2,24.0,60.0
+2500069,2018-04-28 14:00:00,8086,D. Stephens,Brighton & Hove Albion,Burnley,Midfielder,61.0,42.71,25.0,62.0
+2500069,2018-04-28 14:00:00,8242,S. Duffy,Brighton & Hove Albion,Burnley,Defender,24.0,33.7,19.0,50.0
+2500069,2018-04-28 14:00:00,9097,L. Dunk,Brighton & Hove Albion,Burnley,Defender,32.0,37.02,21.0,54.0
+2500069,2018-04-28 14:00:00,15526,P. Groß,Brighton & Hove Albion,Burnley,Midfielder,46.0,33.9,19.0,50.0
+2500069,2018-04-28 14:00:00,25950,A. Knockaert,Brighton & Hove Albion,Burnley,Midfielder,39.0,34.53,20.0,51.0
+2500069,2018-04-28 14:00:00,26495,G. Bong,Brighton & Hove Albion,Burnley,Defender,38.0,33.16,19.0,49.0
+2500069,2018-04-28 14:00:00,61961,B. Kayal,Brighton & Hove Albion,Burnley,Midfielder,36.0,25.54,14.0,38.0
+2500069,2018-04-28 14:00:00,91381,J. Izquierdo,Brighton & Hove Albion,Burnley,Forward,30.0,20.0,11.0,30.0
+2500070,2018-04-28 14:00:00,454,P. van Aanholt,Crystal Palace,Leicester City,Defender,47.0,31.53,18.0,47.0
+2500070,2018-04-28 14:00:00,7988,Y. Cabaye,Crystal Palace,Leicester City,Midfielder,42.0,34.88,20.0,51.0
+2500070,2018-04-28 14:00:00,8221,J. Ward,Crystal Palace,Leicester City,Defender,33.0,34.23,20.0,50.0
+2500070,2018-04-28 14:00:00,8422,W. Zaha,Crystal Palace,Leicester City,Midfielder,34.0,22.7,13.0,34.0
+2500070,2018-04-28 14:00:00,8471,A. Townsend,Crystal Palace,Leicester City,Midfielder,40.0,27.15,15.0,40.0
+2500070,2018-04-28 14:00:00,8554,J. Tomkins,Crystal Palace,Leicester City,Defender,19.0,28.74,16.0,43.0
+2500070,2018-04-28 14:00:00,8623,J. McArthur,Crystal Palace,Leicester City,Midfielder,30.0,31.91,18.0,47.0
+2500070,2018-04-28 14:00:00,25430,M. Sakho,Crystal Palace,Leicester City,Defender,42.0,32.8,19.0,48.0
+2500070,2018-04-28 14:00:00,127537,L. Milivojević,Crystal Palace,Leicester City,Midfielder,52.0,37.37,22.0,55.0
+2500070,2018-04-28 14:00:00,235555,R. Loftus-Cheek,Crystal Palace,Leicester City,Midfielder,38.0,28.84,16.0,43.0
+2500070,2018-04-28 14:00:00,8013,M. Albrighton,Leicester City,Crystal Palace,Midfielder,38.0,38.42,22.0,56.0
+2500070,2018-04-28 14:00:00,8488,W. Morgan,Leicester City,Crystal Palace,Defender,32.0,33.61,19.0,50.0
+2500070,2018-04-28 14:00:00,8653,H. Maguire,Leicester City,Crystal Palace,Defender,55.0,46.74,28.0,68.0
+2500070,2018-04-28 14:00:00,12829,J. Vardy,Leicester City,Crystal Palace,Forward,4.0,12.83,6.0,20.0
+2500070,2018-04-28 14:00:00,26150,R. Mahrez,Leicester City,Crystal Palace,Midfielder,35.0,38.55,22.0,57.0
+2500070,2018-04-28 14:00:00,265366,W. Ndidi,Leicester City,Crystal Palace,Midfielder,29.0,47.14,28.0,69.0
+2500070,2018-04-28 14:00:00,283142,D. Gray,Leicester City,Crystal Palace,Midfielder,27.0,30.7,17.0,45.0
+2500070,2018-04-28 14:00:00,285508,K. Iheanacho,Leicester City,Crystal Palace,Forward,12.0,21.93,12.0,33.0
+2500070,2018-04-28 14:00:00,350976,B. Chilwell,Leicester City,Crystal Palace,Defender,55.0,45.81,27.0,67.0
+2500071,2018-04-28 14:00:00,7879,T. Walcott,Everton,Huddersfield Town,Forward,26.0,22.75,13.0,34.0
+2500071,2018-04-28 14:00:00,7919,M. Keane,Everton,Huddersfield Town,Defender,33.0,34.04,20.0,50.0
+2500071,2018-04-28 14:00:00,7944,W. Rooney,Everton,Huddersfield Town,Forward,37.0,32.82,19.0,48.0
+2500071,2018-04-28 14:00:00,8143,M. Schneiderlin,Everton,Huddersfield Town,Midfielder,59.0,35.64,21.0,52.0
+2500071,2018-04-28 14:00:00,8239,L. Baines,Everton,Huddersfield Town,Defender,41.0,32.1,18.0,47.0
+2500071,2018-04-28 14:00:00,8240,S. Coleman,Everton,Huddersfield Town,Defender,41.0,28.77,16.0,43.0
+2500071,2018-04-28 14:00:00,8245,P. Jagielka,Everton,Huddersfield Town,Defender,42.0,36.12,21.0,53.0
+2500071,2018-04-28 14:00:00,25706,I. Gueye,Everton,Huddersfield Town,Midfielder,49.0,38.15,22.0,56.0
+2500071,2018-04-28 14:00:00,32636,C. Tosun,Everton,Huddersfield Town,Forward,16.0,19.27,10.0,29.0
+2500071,2018-04-28 14:00:00,284476,N. Vlašić,Everton,Huddersfield Town,Midfielder,24.0,25.46,14.0,38.0
+2500071,2018-04-28 14:00:00,132,T. Kongolo,Huddersfield Town,Everton,Defender,39.0,34.18,20.0,50.0
+2500071,2018-04-28 14:00:00,173,R. van La Parra,Huddersfield Town,Everton,Midfielder,36.0,35.3,20.0,52.0
+2500071,2018-04-28 14:00:00,8290,A. Pritchard,Huddersfield Town,Everton,Midfielder,45.0,34.43,20.0,51.0
+2500071,2018-04-28 14:00:00,8897,J. Hogg,Huddersfield Town,Everton,Midfielder,37.0,58.17,35.0,84.0
+2500071,2018-04-28 14:00:00,15215,C. Schindler,Huddersfield Town,Everton,Defender,55.0,44.02,26.0,64.0
+2500071,2018-04-28 14:00:00,16436,C. Quaner,Huddersfield Town,Everton,Forward,30.0,26.88,15.0,40.0
+2500071,2018-04-28 14:00:00,55979,M. Jørgensen,Huddersfield Town,Everton,Defender,41.0,47.83,28.0,70.0
+2500071,2018-04-28 14:00:00,62389,A. Mooy,Huddersfield Town,Everton,Midfielder,70.0,62.18,37.0,90.0
+2500071,2018-04-28 14:00:00,214654,S. Mounié,Huddersfield Town,Everton,Forward,21.0,19.16,10.0,29.0
+2500071,2018-04-28 14:00:00,282550,F. Hadergjonaj,Huddersfield Town,Everton,Defender,34.0,44.52,26.0,65.0
+2500074,2018-04-28 14:00:00,3523,F. Lejeune,Newcastle United,West Bromwich Albion,Defender,74.0,44.44,26.0,65.0
+2500074,2018-04-28 14:00:00,7967,J. Shelvey,Newcastle United,West Bromwich Albion,Midfielder,79.0,49.42,29.0,72.0
+2500074,2018-04-28 14:00:00,7978,P. Dummett,Newcastle United,West Bromwich Albion,Defender,36.0,35.33,20.0,52.0
+2500074,2018-04-28 14:00:00,8620,M. Diamé,Newcastle United,West Bromwich Albion,Midfielder,65.0,36.43,21.0,54.0
+2500074,2018-04-28 14:00:00,8833,J. Lascelles,Newcastle United,West Bromwich Albion,Defender,71.0,37.68,22.0,55.0
+2500074,2018-04-28 14:00:00,9227,M. Ritchie,Newcastle United,West Bromwich Albion,Midfielder,51.0,37.75,22.0,55.0
+2500074,2018-04-28 14:00:00,12536,D. Gayle,Newcastle United,West Bromwich Albion,Forward,8.0,17.69,9.0,27.0
+2500074,2018-04-28 14:00:00,230883,Ayoze Pérez,Newcastle United,West Bromwich Albion,Forward,30.0,24.43,14.0,36.0
+2500074,2018-04-28 14:00:00,252365,D. Yedlin,Newcastle United,West Bromwich Albion,Defender,57.0,36.92,21.0,54.0
+2500074,2018-04-28 14:00:00,254898,Kenedy,Newcastle United,West Bromwich Albion,Midfielder,48.0,32.33,19.0,48.0
+2500074,2018-04-28 14:00:00,3577,S. Rondón,West Bromwich Albion,Newcastle United,Forward,30.0,22.74,13.0,34.0
+2500074,2018-04-28 14:00:00,5281,A. Nyom,West Bromwich Albion,Newcastle United,Defender,35.0,36.72,21.0,54.0
+2500074,2018-04-28 14:00:00,7853,K. Gibbs,West Bromwich Albion,Newcastle United,Defender,42.0,36.57,21.0,54.0
+2500074,2018-04-28 14:00:00,8285,J. Livermore,West Bromwich Albion,Newcastle United,Midfielder,34.0,34.31,20.0,51.0
+2500074,2018-04-28 14:00:00,8360,C. Dawson,West Bromwich Albion,Newcastle United,Defender,28.0,37.54,22.0,55.0
+2500074,2018-04-28 14:00:00,8370,C. Brunt,West Bromwich Albion,Newcastle United,Midfielder,35.0,37.64,22.0,55.0
+2500074,2018-04-28 14:00:00,8530,J. McClean,West Bromwich Albion,Newcastle United,Midfielder,23.0,24.73,14.0,37.0
+2500074,2018-04-28 14:00:00,8958,J. Rodriguez,West Bromwich Albion,Newcastle United,Forward,25.0,21.46,12.0,32.0
+2500074,2018-04-28 14:00:00,9414,M. Phillips,West Bromwich Albion,Newcastle United,Midfielder,24.0,25.75,14.0,38.0
+2500074,2018-04-28 14:00:00,119951,Ahmed Hegazy,West Bromwich Albion,Newcastle United,Defender,30.0,35.08,20.0,52.0
+2500075,2018-04-28 14:00:00,383,D. Tadić,Southampton,AFC Bournemouth,Midfielder,28.0,38.72,23.0,57.0
+2500075,2018-04-28 14:00:00,703,M. Yoshida,Southampton,AFC Bournemouth,Defender,38.0,48.23,28.0,70.0
+2500075,2018-04-28 14:00:00,7885,R. Bertrand,Southampton,AFC Bournemouth,Defender,28.0,47.98,28.0,70.0
+2500075,2018-04-28 14:00:00,7899,Oriol Romeu,Southampton,AFC Bournemouth,Midfielder,41.0,53.97,32.0,78.0
+2500075,2018-04-28 14:00:00,8116,N. Redmond,Southampton,AFC Bournemouth,Midfielder,20.0,40.07,23.0,59.0
+2500075,2018-04-28 14:00:00,8953,C. Austin,Southampton,AFC Bournemouth,Forward,6.0,21.82,12.0,33.0
+2500075,2018-04-28 14:00:00,29640,M. Lemina,Southampton,AFC Bournemouth,Midfielder,31.0,49.78,29.0,72.0
+2500075,2018-04-28 14:00:00,70389,Cédric Soares,Southampton,AFC Bournemouth,Defender,26.0,47.76,28.0,70.0
+2500075,2018-04-28 14:00:00,268776,W. Hoedt,Southampton,AFC Bournemouth,Defender,45.0,48.74,29.0,71.0
+2500075,2018-04-28 14:00:00,7989,D. Gosling,AFC Bournemouth,Southampton,Midfielder,56.0,47.4,28.0,69.0
+2500075,2018-04-28 14:00:00,9277,S. Cook,AFC Bournemouth,Southampton,Defender,46.0,38.72,22.0,57.0
+2500075,2018-04-28 14:00:00,9279,S. Francis,AFC Bournemouth,Southampton,Defender,72.0,44.85,26.0,65.0
+2500075,2018-04-28 14:00:00,9285,C. Daniels,AFC Bournemouth,Southampton,Defender,47.0,42.0,25.0,61.0
+2500075,2018-04-28 14:00:00,9637,J. King,AFC Bournemouth,Southampton,Forward,21.0,21.82,12.0,33.0
+2500075,2018-04-28 14:00:00,11669,C. Wilson,AFC Bournemouth,Southampton,Forward,12.0,15.91,8.0,24.0
+2500075,2018-04-28 14:00:00,62224,R. Fraser,AFC Bournemouth,Southampton,Midfielder,46.0,40.64,24.0,59.0
+2500075,2018-04-28 14:00:00,134102,N. Aké,AFC Bournemouth,Southampton,Defender,53.0,40.7,24.0,60.0
+2500075,2018-04-28 14:00:00,302518,L. Cook,AFC Bournemouth,Southampton,Midfielder,61.0,48.43,29.0,71.0
+2500076,2018-04-28 16:30:00,3350,Fàbregas,Chelsea,Swansea City,Midfielder,61.0,78.96,48.0,114.0
+2500076,2018-04-28 16:30:00,7887,G. Cahill,Chelsea,Swansea City,Defender,63.0,63.61,38.0,92.0
+2500076,2018-04-28 16:30:00,8625,V. Moses,Chelsea,Swansea City,Midfielder,25.0,44.99,26.0,66.0
+2500076,2018-04-28 16:30:00,14748,A. Rüdiger,Chelsea,Swansea City,Defender,57.0,73.18,44.0,106.0
+2500076,2018-04-28 16:30:00,25553,Azpilicueta,Chelsea,Swansea City,Defender,84.0,83.18,50.0,120.0
+2500076,2018-04-28 16:30:00,25707,E. Hazard,Chelsea,Swansea City,Forward,55.0,44.25,26.0,65.0
+2500076,2018-04-28 16:30:00,26010,O. Giroud,Chelsea,Swansea City,Forward,23.0,31.34,18.0,46.0
+2500076,2018-04-28 16:30:00,28291,T. Bakayoko,Chelsea,Swansea City,Midfielder,38.0,52.1,31.0,76.0
+2500076,2018-04-28 16:30:00,31528,N. Kanté,Chelsea,Swansea City,Midfielder,72.0,72.2,43.0,104.0
+2500076,2018-04-28 16:30:00,284,M. van der Hoorn,Swansea City,Chelsea,Defender,66.0,33.05,19.0,49.0
+2500076,2018-04-28 16:30:00,8192,M. Olsson,Swansea City,Chelsea,Defender,41.0,33.83,19.0,50.0
+2500076,2018-04-28 16:30:00,8336,K. Naughton,Swansea City,Chelsea,Defender,84.0,43.6,26.0,64.0
+2500076,2018-04-28 16:30:00,8498,A. King,Swansea City,Chelsea,Midfielder,43.0,31.7,18.0,47.0
+2500076,2018-04-28 16:30:00,10252,S. Clucas,Swansea City,Chelsea,Midfielder,51.0,30.32,17.0,45.0
+2500076,2018-04-28 16:30:00,25571,J. Ayew,Swansea City,Chelsea,Forward,24.0,21.24,12.0,32.0
+2500076,2018-04-28 16:30:00,25572,A. Ayew,Swansea City,Chelsea,Forward,26.0,22.02,12.0,33.0
+2500076,2018-04-28 16:30:00,61962,Sung-Yeung Ki,Swansea City,Chelsea,Midfielder,58.0,32.04,18.0,47.0
+2500076,2018-04-28 16:30:00,246866,A. Mawson,Swansea City,Chelsea,Defender,70.0,39.72,23.0,58.0
+2500078,2018-04-29 13:15:00,8277,K. Walker,Manchester City,West Ham United,Defender,59.0,69.18,42.0,100.0
+2500078,2018-04-29 13:15:00,8464,F. Delph,Manchester City,West Ham United,Midfielder,94.0,71.46,43.0,103.0
+2500078,2018-04-29 13:15:00,11066,R. Sterling,Manchester City,West Ham United,Forward,45.0,39.18,23.0,57.0
+2500078,2018-04-29 13:15:00,14808,İ. Gündoğan,Manchester City,West Ham United,Midfielder,64.0,72.57,44.0,105.0
+2500078,2018-04-29 13:15:00,38021,K. De Bruyne,Manchester City,West Ham United,Midfielder,120.0,70.88,43.0,102.0
+2500078,2018-04-29 13:15:00,70086,N. Otamendi,Manchester City,West Ham United,Defender,88.0,82.76,50.0,119.0
+2500078,2018-04-29 13:15:00,105339,Fernandinho,Manchester City,West Ham United,Midfielder,108.0,80.7,49.0,116.0
+2500078,2018-04-29 13:15:00,134502,A. Laporte,Manchester City,West Ham United,Defender,98.0,79.42,48.0,114.0
+2500078,2018-04-29 13:15:00,245364,L. Sané,Manchester City,West Ham United,Midfielder,58.0,42.35,25.0,62.0
+2500078,2018-04-29 13:15:00,340386,Gabriel Jesus,Manchester City,West Ham United,Forward,30.0,26.37,15.0,39.0
+2500078,2018-04-29 13:15:00,8313,P. Zabaleta,West Ham United,Manchester City,Defender,23.0,28.47,16.0,42.0
+2500078,2018-04-29 13:15:00,8561,M. Noble,West Ham United,Manchester City,Midfielder,39.0,33.77,19.0,50.0
+2500078,2018-04-29 13:15:00,8582,A. Cresswell,West Ham United,Manchester City,Defender,22.0,32.24,18.0,48.0
+2500078,2018-04-29 13:15:00,14703,M. Arnautović,West Ham United,Manchester City,Forward,16.0,17.51,9.0,27.0
+2500078,2018-04-29 13:15:00,21100,A. Ogbonna,West Ham United,Manchester City,Defender,28.0,27.22,15.0,40.0
+2500078,2018-04-29 13:15:00,37725,C. Kouyaté,West Ham United,Manchester City,Midfielder,20.0,23.8,13.0,36.0
+2500078,2018-04-29 13:15:00,41174,M. Lanzini,West Ham United,Manchester City,Midfielder,27.0,36.8,21.0,54.0
+2500078,2018-04-29 13:15:00,265318,E. Fernandes,West Ham United,Manchester City,Midfielder,9.0,20.15,11.0,30.0
+2500078,2018-04-29 13:15:00,379209,D. Rice,West Ham United,Manchester City,Defender,27.0,28.22,16.0,42.0
+2500073,2018-04-29 15:30:00,14869,S. Kolašinac,Arsenal,Manchester United,Defender,35.0,49.61,29.0,72.0
+2500073,2018-04-29 15:30:00,25867,P. Aubameyang,Arsenal,Manchester United,Forward,23.0,27.39,15.0,41.0
+2500073,2018-04-29 15:30:00,49876,G. Xhaka,Arsenal,Manchester United,Midfielder,73.0,73.62,44.0,106.0
+2500073,2018-04-29 15:30:00,105338,H. Mkhitaryan,Arsenal,Manchester United,Midfielder,34.0,42.16,25.0,62.0
+2500073,2018-04-29 15:30:00,167145,Bellerín,Arsenal,Manchester United,Defender,38.0,54.85,33.0,80.0
+2500073,2018-04-29 15:30:00,171283,C. Chambers,Arsenal,Manchester United,Defender,46.0,56.53,34.0,82.0
+2500073,2018-04-29 15:30:00,230020,A. Iwobi,Arsenal,Manchester United,Midfielder,45.0,46.09,27.0,67.0
+2500073,2018-04-29 15:30:00,279717,A. Maitland-Niles,Arsenal,Manchester United,Midfielder,36.0,52.52,31.0,76.0
+2500073,2018-04-29 15:30:00,3361,A. Sánchez,Manchester United,Arsenal,Forward,49.0,35.83,21.0,53.0
+2500073,2018-04-29 15:30:00,3413,Ander Herrera,Manchester United,Arsenal,Midfielder,69.0,51.05,30.0,74.0
+2500073,2018-04-29 15:30:00,7905,R. Lukaku,Manchester United,Arsenal,Forward,11.0,17.74,9.0,27.0
+2500073,2018-04-29 15:30:00,7922,C. Smalling,Manchester United,Arsenal,Defender,52.0,33.58,19.0,49.0
+2500073,2018-04-29 15:30:00,7934,J. Lingard,Manchester United,Arsenal,Midfielder,35.0,35.4,20.0,52.0
+2500073,2018-04-29 15:30:00,7936,P. Pogba,Manchester United,Arsenal,Midfielder,60.0,51.33,30.0,75.0
+2500073,2018-04-29 15:30:00,7938,A. Valencia,Manchester United,Arsenal,Defender,73.0,42.99,25.0,63.0
+2500073,2018-04-29 15:30:00,7939,A. Young,Manchester United,Arsenal,Defender,61.0,40.75,24.0,60.0
+2500073,2018-04-29 15:30:00,70122,N. Matić,Manchester United,Arsenal,Midfielder,96.0,54.88,33.0,80.0
+2500073,2018-04-29 15:30:00,71703,V. Lindelöf,Manchester United,Arsenal,Defender,69.0,40.59,24.0,59.0
+2500077,2018-04-30 19:00:00,48,J. Vertonghen,Tottenham Hotspur,Watford,Defender,71.0,62.95,38.0,91.0
+2500077,2018-04-30 19:00:00,54,C. Eriksen,Tottenham Hotspur,Watford,Midfielder,55.0,54.21,32.0,79.0
+2500077,2018-04-30 19:00:00,8717,H. Kane,Tottenham Hotspur,Watford,Forward,15.0,17.3,9.0,26.0
+2500077,2018-04-30 19:00:00,8945,K. Trippier,Tottenham Hotspur,Watford,Defender,62.0,60.1,36.0,87.0
+2500077,2018-04-30 19:00:00,11152,M. Dembélé,Tottenham Hotspur,Watford,Midfielder,59.0,52.98,31.0,77.0
+2500077,2018-04-30 19:00:00,13484,D. Alli,Tottenham Hotspur,Watford,Midfielder,25.0,35.75,21.0,53.0
+2500077,2018-04-30 19:00:00,14911,Son Heung-Min,Tottenham Hotspur,Watford,Forward,24.0,27.76,16.0,41.0
+2500077,2018-04-30 19:00:00,136441,B. Davies,Tottenham Hotspur,Watford,Defender,44.0,53.57,32.0,78.0
+2500077,2018-04-30 19:00:00,210044,E. Dier,Tottenham Hotspur,Watford,Midfielder,76.0,59.45,35.0,86.0
+2500077,2018-04-30 19:00:00,257762,D. Sánchez,Tottenham Hotspur,Watford,Defender,65.0,60.72,36.0,88.0
+2500077,2018-04-30 19:00:00,3351,Kiko Femenía,Watford,Tottenham Hotspur,Defender,18.0,38.15,22.0,56.0
+2500077,2018-04-30 19:00:00,8889,A. Mariappa,Watford,Tottenham Hotspur,Defender,38.0,33.86,19.0,50.0
+2500077,2018-04-30 19:00:00,8981,W. Hughes,Watford,Tottenham Hotspur,Midfielder,25.0,32.54,19.0,48.0
+2500077,2018-04-30 19:00:00,10663,A. Gray,Watford,Tottenham Hotspur,Forward,11.0,13.12,7.0,20.0
+2500077,2018-04-30 19:00:00,25798,E. Capoue,Watford,Tottenham Hotspur,Midfielder,42.0,39.25,23.0,58.0
+2500077,2018-04-30 19:00:00,28292,A. Doucouré,Watford,Tottenham Hotspur,Midfielder,42.0,49.42,29.0,72.0
+2500077,2018-04-30 19:00:00,68085,C. Kabasele,Watford,Tottenham Hotspur,Defender,30.0,31.04,18.0,46.0
+2500077,2018-04-30 19:00:00,92899,J. Holebas,Watford,Tottenham Hotspur,Defender,41.0,34.61,20.0,51.0
+2500077,2018-04-30 19:00:00,377071,Richarlison,Watford,Tottenham Hotspur,Forward,24.0,17.95,10.0,27.0
+2500081,2018-05-04 19:00:00,7906,Juan Mata,Manchester United,Brighton & Hove Albion,Midfielder,71.0,53.16,32.0,77.0
+2500081,2018-05-04 19:00:00,7922,C. Smalling,Manchester United,Brighton & Hove Albion,Defender,53.0,40.77,24.0,60.0
+2500081,2018-05-04 19:00:00,7936,P. Pogba,Manchester United,Brighton & Hove Albion,Midfielder,83.0,63.56,38.0,92.0
+2500081,2018-05-04 19:00:00,7939,A. Young,Manchester United,Brighton & Hove Albion,Defender,54.0,49.13,29.0,72.0
+2500081,2018-05-04 19:00:00,8249,M. Fellaini,Manchester United,Brighton & Hove Albion,Midfielder,63.0,52.68,31.0,77.0
+2500081,2018-05-04 19:00:00,21095,M. Darmian,Manchester United,Brighton & Hove Albion,Defender,39.0,41.63,24.0,61.0
+2500081,2018-05-04 19:00:00,70122,N. Matić,Manchester United,Brighton & Hove Albion,Midfielder,104.0,69.1,42.0,100.0
+2500081,2018-05-04 19:00:00,101652,M. Rojo,Manchester United,Brighton & Hove Albion,Defender,59.0,43.1,25.0,63.0
+2500081,2018-05-04 19:00:00,134513,A. Martial,Manchester United,Brighton & Hove Albion,Forward,54.0,32.46,19.0,48.0
+2500081,2018-05-04 19:00:00,397178,M. Rashford,Manchester United,Brighton & Hove Albion,Forward,25.0,27.89,16.0,41.0
+2500081,2018-05-04 19:00:00,466,D. Pröpper,Brighton & Hove Albion,Manchester United,Midfielder,26.0,38.13,22.0,56.0
+2500081,2018-05-04 19:00:00,3278,Bruno Saltor,Brighton & Hove Albion,Manchester United,Defender,29.0,43.13,25.0,63.0
+2500081,2018-05-04 19:00:00,8086,D. Stephens,Brighton & Hove Albion,Manchester United,Midfielder,35.0,44.25,26.0,65.0
+2500081,2018-05-04 19:00:00,8242,S. Duffy,Brighton & Hove Albion,Manchester United,Defender,27.0,35.17,20.0,52.0
+2500081,2018-05-04 19:00:00,8416,G. Murray,Brighton & Hove Albion,Manchester United,Forward,25.0,22.69,13.0,34.0
+2500081,2018-05-04 19:00:00,9097,L. Dunk,Brighton & Hove Albion,Manchester United,Defender,31.0,38.74,23.0,57.0
+2500081,2018-05-04 19:00:00,15526,P. Groß,Brighton & Hove Albion,Manchester United,Midfielder,33.0,34.98,20.0,51.0
+2500081,2018-05-04 19:00:00,25950,A. Knockaert,Brighton & Hove Albion,Manchester United,Midfielder,29.0,35.34,20.0,52.0
+2500081,2018-05-04 19:00:00,26495,G. Bong,Brighton & Hove Albion,Manchester United,Defender,14.0,35.31,20.0,52.0
+2500081,2018-05-04 19:00:00,91381,J. Izquierdo,Brighton & Hove Albion,Manchester United,Forward,18.0,24.88,14.0,37.0
+2500086,2018-05-05 11:30:00,454,P. van Aanholt,Crystal Palace,Stoke City,Defender,42.0,38.89,23.0,57.0
+2500086,2018-05-05 11:30:00,7988,Y. Cabaye,Crystal Palace,Stoke City,Midfielder,32.0,43.11,25.0,63.0
+2500086,2018-05-05 11:30:00,8221,J. Ward,Crystal Palace,Stoke City,Defender,13.0,41.12,24.0,60.0
+2500086,2018-05-05 11:30:00,8422,W. Zaha,Crystal Palace,Stoke City,Midfielder,26.0,28.6,16.0,42.0
+2500086,2018-05-05 11:30:00,8471,A. Townsend,Crystal Palace,Stoke City,Midfielder,36.0,34.11,20.0,50.0
+2500086,2018-05-05 11:30:00,8554,J. Tomkins,Crystal Palace,Stoke City,Defender,25.0,34.11,20.0,50.0
+2500086,2018-05-05 11:30:00,8623,J. McArthur,Crystal Palace,Stoke City,Midfielder,39.0,39.03,23.0,57.0
+2500086,2018-05-05 11:30:00,25430,M. Sakho,Crystal Palace,Stoke City,Defender,47.0,40.17,23.0,59.0
+2500086,2018-05-05 11:30:00,127537,L. Milivojević,Crystal Palace,Stoke City,Midfielder,51.0,46.37,27.0,68.0
+2500086,2018-05-05 11:30:00,235555,R. Loftus-Cheek,Crystal Palace,Stoke City,Midfielder,34.0,36.0,21.0,53.0
+2500086,2018-05-05 11:30:00,107,E. Pieters,Stoke City,Crystal Palace,Defender,31.0,36.91,21.0,54.0
+2500086,2018-05-05 11:30:00,7957,G. Johnson,Stoke City,Crystal Palace,Defender,19.0,31.27,18.0,46.0
+2500086,2018-05-05 11:30:00,8731,R. Shawcross,Stoke City,Crystal Palace,Defender,23.0,26.23,15.0,39.0
+2500086,2018-05-05 11:30:00,8747,P. Crouch,Stoke City,Crystal Palace,Forward,24.0,18.34,10.0,28.0
+2500086,2018-05-05 11:30:00,15054,M. Diouf,Stoke City,Crystal Palace,Forward,14.0,13.53,7.0,21.0
+2500086,2018-05-05 11:30:00,25854,K. Zouma,Stoke City,Crystal Palace,Defender,28.0,32.89,19.0,48.0
+2500086,2018-05-05 11:30:00,49872,X. Shaqiri,Stoke City,Crystal Palace,Midfielder,21.0,29.62,17.0,44.0
+2500086,2018-05-05 11:30:00,49971,M. Bauer,Stoke City,Crystal Palace,Defender,13.0,26.6,15.0,40.0
+2500086,2018-05-05 11:30:00,77548,J. Allen,Stoke City,Crystal Palace,Midfielder,27.0,35.86,21.0,53.0
+2500086,2018-05-05 11:30:00,207164,B. N'Diaye,Stoke City,Crystal Palace,Midfielder,26.0,26.16,15.0,39.0
+2500079,2018-05-05 14:00:00,8351,A. Surman,AFC Bournemouth,Swansea City,Midfielder,36.0,63.45,38.0,92.0
+2500079,2018-05-05 14:00:00,9277,S. Cook,AFC Bournemouth,Swansea City,Defender,35.0,52.81,31.0,77.0
+2500079,2018-05-05 14:00:00,9279,S. Francis,AFC Bournemouth,Swansea City,Defender,44.0,62.39,37.0,90.0
+2500079,2018-05-05 14:00:00,9285,C. Daniels,AFC Bournemouth,Swansea City,Defender,37.0,57.23,34.0,83.0
+2500079,2018-05-05 14:00:00,9293,M. Pugh,AFC Bournemouth,Swansea City,Midfielder,27.0,47.29,28.0,69.0
+2500079,2018-05-05 14:00:00,9637,J. King,AFC Bournemouth,Swansea City,Forward,23.0,28.33,16.0,42.0
+2500079,2018-05-05 14:00:00,11669,C. Wilson,AFC Bournemouth,Swansea City,Forward,19.0,20.56,11.0,31.0
+2500079,2018-05-05 14:00:00,62224,R. Fraser,AFC Bournemouth,Swansea City,Midfielder,33.0,48.45,29.0,71.0
+2500079,2018-05-05 14:00:00,134102,N. Aké,AFC Bournemouth,Swansea City,Defender,41.0,55.71,33.0,81.0
+2500079,2018-05-05 14:00:00,302518,L. Cook,AFC Bournemouth,Swansea City,Midfielder,35.0,57.93,35.0,84.0
+2500079,2018-05-05 14:00:00,284,M. van der Hoorn,Swansea City,AFC Bournemouth,Defender,35.0,36.55,21.0,54.0
+2500079,2018-05-05 14:00:00,8192,M. Olsson,Swansea City,AFC Bournemouth,Defender,38.0,35.84,21.0,53.0
+2500079,2018-05-05 14:00:00,8976,T. Carroll,Swansea City,AFC Bournemouth,Midfielder,53.0,41.58,24.0,61.0
+2500079,2018-05-05 14:00:00,21164,F. Fernández,Swansea City,AFC Bournemouth,Defender,44.0,37.98,22.0,56.0
+2500079,2018-05-05 14:00:00,25571,J. Ayew,Swansea City,AFC Bournemouth,Forward,26.0,23.53,13.0,35.0
+2500079,2018-05-05 14:00:00,25572,A. Ayew,Swansea City,AFC Bournemouth,Forward,25.0,24.45,14.0,37.0
+2500079,2018-05-05 14:00:00,61962,Sung-Yeung Ki,Swansea City,AFC Bournemouth,Midfielder,43.0,36.15,21.0,53.0
+2500079,2018-05-05 14:00:00,77552,N. Dyer,Swansea City,AFC Bournemouth,Midfielder,20.0,30.2,17.0,45.0
+2500079,2018-05-05 14:00:00,246866,A. Mawson,Swansea City,AFC Bournemouth,Defender,55.0,42.89,25.0,63.0
+2500084,2018-05-05 14:00:00,3928,Vicente Iborra,Leicester City,West Ham United,Midfielder,30.0,56.06,33.0,81.0
+2500084,2018-05-05 14:00:00,8488,W. Morgan,Leicester City,West Ham United,Defender,29.0,36.58,21.0,54.0
+2500084,2018-05-05 14:00:00,8653,H. Maguire,Leicester City,West Ham United,Defender,47.0,51.17,30.0,74.0
+2500084,2018-05-05 14:00:00,12829,J. Vardy,Leicester City,West Ham United,Forward,10.0,15.53,8.0,24.0
+2500084,2018-05-05 14:00:00,14853,C. Fuchs,Leicester City,West Ham United,Defender,64.0,47.91,28.0,70.0
+2500084,2018-05-05 14:00:00,26150,R. Mahrez,Leicester City,West Ham United,Midfielder,30.0,45.75,27.0,67.0
+2500084,2018-05-05 14:00:00,70403,Adrien Silva,Leicester City,West Ham United,Midfielder,42.0,52.82,31.0,77.0
+2500084,2018-05-05 14:00:00,277002,F. Diabaté,Leicester City,West Ham United,Forward,26.0,29.24,17.0,43.0
+2500084,2018-05-05 14:00:00,8313,P. Zabaleta,West Ham United,Leicester City,Defender,24.0,28.05,16.0,42.0
+2500084,2018-05-05 14:00:00,8561,M. Noble,West Ham United,Leicester City,Midfielder,41.0,34.69,20.0,51.0
+2500084,2018-05-05 14:00:00,8582,A. Cresswell,West Ham United,Leicester City,Defender,40.0,31.45,18.0,46.0
+2500084,2018-05-05 14:00:00,14703,M. Arnautović,West Ham United,Leicester City,Forward,32.0,19.92,11.0,30.0
+2500084,2018-05-05 14:00:00,21100,A. Ogbonna,West Ham United,Leicester City,Defender,26.0,27.11,15.0,40.0
+2500084,2018-05-05 14:00:00,26499,A. Masuaku,West Ham United,Leicester City,Defender,39.0,29.27,17.0,43.0
+2500084,2018-05-05 14:00:00,37725,C. Kouyaté,West Ham United,Leicester City,Midfielder,23.0,24.26,13.0,36.0
+2500084,2018-05-05 14:00:00,41174,M. Lanzini,West Ham United,Leicester City,Midfielder,38.0,37.08,21.0,54.0
+2500084,2018-05-05 14:00:00,70965,João Mário,West Ham United,Leicester City,Midfielder,37.0,26.69,15.0,40.0
+2500084,2018-05-05 14:00:00,379209,D. Rice,West Ham United,Leicester City,Defender,30.0,27.74,16.0,41.0
+2500087,2018-05-05 14:00:00,3436,Javi Manquillo,Newcastle United,Watford,Defender,34.0,26.84,15.0,40.0
+2500087,2018-05-05 14:00:00,3523,F. Lejeune,Newcastle United,Watford,Defender,70.0,39.54,23.0,58.0
+2500087,2018-05-05 14:00:00,7967,J. Shelvey,Newcastle United,Watford,Midfielder,90.0,39.73,23.0,58.0
+2500087,2018-05-05 14:00:00,7978,P. Dummett,Newcastle United,Watford,Defender,59.0,30.37,17.0,45.0
+2500087,2018-05-05 14:00:00,8620,M. Diamé,Newcastle United,Watford,Midfielder,47.0,29.87,17.0,44.0
+2500087,2018-05-05 14:00:00,8833,J. Lascelles,Newcastle United,Watford,Defender,74.0,33.89,19.0,50.0
+2500087,2018-05-05 14:00:00,12536,D. Gayle,Newcastle United,Watford,Forward,12.0,14.53,7.0,22.0
+2500087,2018-05-05 14:00:00,230883,Ayoze Pérez,Newcastle United,Watford,Forward,25.0,20.91,11.0,31.0
+2500087,2018-05-05 14:00:00,254898,Kenedy,Newcastle United,Watford,Midfielder,47.0,26.8,15.0,40.0
+2500087,2018-05-05 14:00:00,293686,J. Murphy,Newcastle United,Watford,Midfielder,22.0,19.74,11.0,30.0
+2500087,2018-05-05 14:00:00,160,D. Janmaat,Watford,Newcastle United,Defender,44.0,43.75,26.0,64.0
+2500087,2018-05-05 14:00:00,8903,T. Deeney,Watford,Newcastle United,Forward,20.0,22.54,12.0,34.0
+2500087,2018-05-05 14:00:00,8981,W. Hughes,Watford,Newcastle United,Midfielder,33.0,34.18,20.0,50.0
+2500087,2018-05-05 14:00:00,9403,C. Cathcart,Watford,Newcastle United,Defender,38.0,35.34,20.0,52.0
+2500087,2018-05-05 14:00:00,10663,A. Gray,Watford,Newcastle United,Forward,16.0,18.42,10.0,28.0
+2500087,2018-05-05 14:00:00,20593,R. Pereyra,Watford,Newcastle United,Midfielder,24.0,28.34,16.0,42.0
+2500087,2018-05-05 14:00:00,25798,E. Capoue,Watford,Newcastle United,Midfielder,54.0,42.19,25.0,62.0
+2500087,2018-05-05 14:00:00,28292,A. Doucouré,Watford,Newcastle United,Midfielder,54.0,52.68,31.0,77.0
+2500087,2018-05-05 14:00:00,68085,C. Kabasele,Watford,Newcastle United,Defender,32.0,37.71,22.0,55.0
+2500087,2018-05-05 14:00:00,92899,J. Holebas,Watford,Newcastle United,Defender,37.0,42.26,25.0,62.0
+2500088,2018-05-05 14:00:00,36,T. Alderweireld,Tottenham Hotspur,West Bromwich Albion,Defender,73.0,69.57,42.0,100.0
+2500088,2018-05-05 14:00:00,48,J. Vertonghen,Tottenham Hotspur,West Bromwich Albion,Defender,73.0,66.91,40.0,97.0
+2500088,2018-05-05 14:00:00,54,C. Eriksen,Tottenham Hotspur,West Bromwich Albion,Midfielder,84.0,64.73,39.0,94.0
+2500088,2018-05-05 14:00:00,8292,D. Rose,Tottenham Hotspur,West Bromwich Albion,Defender,49.0,48.87,29.0,71.0
+2500088,2018-05-05 14:00:00,8717,H. Kane,Tottenham Hotspur,West Bromwich Albion,Forward,27.0,19.7,11.0,30.0
+2500088,2018-05-05 14:00:00,8945,K. Trippier,Tottenham Hotspur,West Bromwich Albion,Defender,79.0,63.64,38.0,92.0
+2500088,2018-05-05 14:00:00,13484,D. Alli,Tottenham Hotspur,West Bromwich Albion,Midfielder,37.0,42.35,25.0,62.0
+2500088,2018-05-05 14:00:00,20441,E. Lamela,Tottenham Hotspur,West Bromwich Albion,Midfielder,34.0,43.42,25.0,63.0
+2500088,2018-05-05 14:00:00,61967,V. Wanyama,Tottenham Hotspur,West Bromwich Albion,Midfielder,60.0,72.36,44.0,104.0
+2500088,2018-05-05 14:00:00,257762,D. Sánchez,Tottenham Hotspur,West Bromwich Albion,Defender,59.0,64.31,39.0,93.0
+2500088,2018-05-05 14:00:00,3577,S. Rondón,West Bromwich Albion,Tottenham Hotspur,Forward,13.0,20.01,11.0,30.0
+2500088,2018-05-05 14:00:00,5281,A. Nyom,West Bromwich Albion,Tottenham Hotspur,Defender,24.0,33.71,19.0,50.0
+2500088,2018-05-05 14:00:00,7853,K. Gibbs,West Bromwich Albion,Tottenham Hotspur,Defender,16.0,34.04,20.0,50.0
+2500088,2018-05-05 14:00:00,8285,J. Livermore,West Bromwich Albion,Tottenham Hotspur,Midfielder,20.0,35.76,21.0,53.0
+2500088,2018-05-05 14:00:00,8360,C. Dawson,West Bromwich Albion,Tottenham Hotspur,Defender,20.0,33.96,20.0,50.0
+2500088,2018-05-05 14:00:00,8370,C. Brunt,West Bromwich Albion,Tottenham Hotspur,Midfielder,28.0,38.96,23.0,57.0
+2500088,2018-05-05 14:00:00,8530,J. McClean,West Bromwich Albion,Tottenham Hotspur,Midfielder,12.0,25.87,14.0,39.0
+2500088,2018-05-05 14:00:00,8958,J. Rodriguez,West Bromwich Albion,Tottenham Hotspur,Forward,10.0,18.72,10.0,28.0
+2500088,2018-05-05 14:00:00,9414,M. Phillips,West Bromwich Albion,Tottenham Hotspur,Midfielder,11.0,26.9,15.0,40.0
+2500088,2018-05-05 14:00:00,119951,Ahmed Hegazy,West Bromwich Albion,Tottenham Hotspur,Defender,20.0,32.03,18.0,47.0
+2500083,2018-05-05 16:30:00,383,D. Tadić,Southampton,Everton,Midfielder,25.0,39.21,23.0,57.0
+2500083,2018-05-05 16:30:00,703,M. Yoshida,Southampton,Everton,Defender,24.0,45.97,27.0,67.0
+2500083,2018-05-05 16:30:00,7885,R. Bertrand,Southampton,Everton,Defender,30.0,45.23,27.0,66.0
+2500083,2018-05-05 16:30:00,7899,Oriol Romeu,Southampton,Everton,Midfielder,34.0,54.57,32.0,79.0
+2500083,2018-05-05 16:30:00,8953,C. Austin,Southampton,Everton,Forward,11.0,18.21,10.0,28.0
+2500083,2018-05-05 16:30:00,29640,M. Lemina,Southampton,Everton,Midfielder,15.0,49.74,29.0,72.0
+2500083,2018-05-05 16:30:00,70389,Cédric Soares,Southampton,Everton,Defender,37.0,44.85,26.0,65.0
+2500083,2018-05-05 16:30:00,135114,P. Højbjerg,Southampton,Everton,Midfielder,51.0,57.25,34.0,83.0
+2500083,2018-05-05 16:30:00,240032,J. Bednarek,Southampton,Everton,Defender,38.0,36.96,21.0,54.0
+2500083,2018-05-05 16:30:00,268776,W. Hoedt,Southampton,Everton,Defender,38.0,46.7,27.0,68.0
+2500083,2018-05-05 16:30:00,7919,M. Keane,Everton,Southampton,Defender,34.0,41.87,24.0,61.0
+2500083,2018-05-05 16:30:00,8143,M. Schneiderlin,Everton,Southampton,Midfielder,43.0,50.91,30.0,74.0
+2500083,2018-05-05 16:30:00,8239,L. Baines,Everton,Southampton,Defender,38.0,40.13,23.0,59.0
+2500083,2018-05-05 16:30:00,8240,S. Coleman,Everton,Southampton,Defender,41.0,36.8,21.0,54.0
+2500083,2018-05-05 16:30:00,8245,P. Jagielka,Everton,Southampton,Defender,41.0,44.83,26.0,65.0
+2500083,2018-05-05 16:30:00,9194,Y. Bolasie,Everton,Southampton,Midfielder,6.0,28.03,16.0,42.0
+2500083,2018-05-05 16:30:00,25706,I. Gueye,Everton,Southampton,Midfielder,48.0,53.48,32.0,78.0
+2500083,2018-05-05 16:30:00,32636,C. Tosun,Everton,Southampton,Forward,13.0,20.41,11.0,31.0
+2500083,2018-05-05 16:30:00,284476,N. Vlašić,Everton,Southampton,Midfielder,11.0,34.97,20.0,51.0
+2500083,2018-05-05 16:30:00,353236,T. Davies,Everton,Southampton,Midfielder,39.0,31.53,18.0,47.0
+2500085,2018-05-06 12:30:00,8277,K. Walker,Manchester City,Huddersfield Town,Defender,80.0,72.68,44.0,105.0
+2500085,2018-05-06 12:30:00,8317,David Silva,Manchester City,Huddersfield Town,Midfielder,93.0,81.14,49.0,117.0
+2500085,2018-05-06 12:30:00,8464,F. Delph,Manchester City,Huddersfield Town,Midfielder,68.0,74.38,45.0,107.0
+2500085,2018-05-06 12:30:00,9380,J. Stones,Manchester City,Huddersfield Town,Defender,71.0,75.19,45.0,108.0
+2500085,2018-05-06 12:30:00,11066,R. Sterling,Manchester City,Huddersfield Town,Forward,29.0,44.94,26.0,66.0
+2500085,2018-05-06 12:30:00,38021,K. De Bruyne,Manchester City,Huddersfield Town,Midfielder,68.0,74.64,45.0,108.0
+2500085,2018-05-06 12:30:00,70086,N. Otamendi,Manchester City,Huddersfield Town,Defender,72.0,87.38,53.0,126.0
+2500085,2018-05-06 12:30:00,105339,Fernandinho,Manchester City,Huddersfield Town,Midfielder,80.0,83.39,50.0,120.0
+2500085,2018-05-06 12:30:00,245364,L. Sané,Manchester City,Huddersfield Town,Midfielder,37.0,44.67,26.0,65.0
+2500085,2018-05-06 12:30:00,340386,Gabriel Jesus,Manchester City,Huddersfield Town,Forward,29.0,30.57,17.0,45.0
+2500085,2018-05-06 12:30:00,132,T. Kongolo,Huddersfield Town,Manchester City,Defender,4.0,24.58,14.0,37.0
+2500085,2018-05-06 12:30:00,8290,A. Pritchard,Huddersfield Town,Manchester City,Midfielder,19.0,22.7,13.0,34.0
+2500085,2018-05-06 12:30:00,8897,J. Hogg,Huddersfield Town,Manchester City,Midfielder,14.0,35.17,20.0,52.0
+2500085,2018-05-06 12:30:00,11078,T. Smith,Huddersfield Town,Manchester City,Defender,23.0,31.66,18.0,47.0
+2500085,2018-05-06 12:30:00,14796,C. Löwe,Huddersfield Town,Manchester City,Defender,8.0,27.96,16.0,42.0
+2500085,2018-05-06 12:30:00,15215,C. Schindler,Huddersfield Town,Manchester City,Defender,10.0,30.79,18.0,46.0
+2500085,2018-05-06 12:30:00,55979,M. Jørgensen,Huddersfield Town,Manchester City,Defender,7.0,32.73,19.0,48.0
+2500085,2018-05-06 12:30:00,62389,A. Mooy,Huddersfield Town,Manchester City,Midfielder,23.0,38.69,22.0,57.0
+2500085,2018-05-06 12:30:00,214654,S. Mounié,Huddersfield Town,Manchester City,Forward,13.0,12.63,6.0,20.0
+2500085,2018-05-06 12:30:00,282550,F. Hadergjonaj,Huddersfield Town,Manchester City,Defender,14.0,30.24,17.0,45.0
+2500080,2018-05-06 15:30:00,7873,J. Wilshere,Arsenal,Burnley,Midfielder,55.0,60.46,36.0,88.0
+2500080,2018-05-06 15:30:00,14869,S. Kolašinac,Arsenal,Burnley,Defender,62.0,52.89,31.0,77.0
+2500080,2018-05-06 15:30:00,25413,A. Lacazette,Arsenal,Burnley,Forward,24.0,27.29,15.0,41.0
+2500080,2018-05-06 15:30:00,25867,P. Aubameyang,Arsenal,Burnley,Forward,46.0,25.87,14.0,39.0
+2500080,2018-05-06 15:30:00,49876,G. Xhaka,Arsenal,Burnley,Midfielder,85.0,79.57,48.0,115.0
+2500080,2018-05-06 15:30:00,105338,H. Mkhitaryan,Arsenal,Burnley,Midfielder,65.0,45.46,27.0,66.0
+2500080,2018-05-06 15:30:00,167145,Bellerín,Arsenal,Burnley,Defender,65.0,58.47,35.0,85.0
+2500080,2018-05-06 15:30:00,171283,C. Chambers,Arsenal,Burnley,Defender,55.0,59.92,36.0,87.0
+2500080,2018-05-06 15:30:00,230020,A. Iwobi,Arsenal,Burnley,Midfielder,90.0,50.21,30.0,73.0
+2500080,2018-05-06 15:30:00,93,J. Guðmunds­son,Burnley,Arsenal,Midfielder,30.0,23.85,13.0,36.0
+2500080,2018-05-06 15:30:00,8125,J. Cork,Burnley,Arsenal,Midfielder,51.0,33.8,19.0,50.0
+2500080,2018-05-06 15:30:00,8284,A. Lennon,Burnley,Arsenal,Midfielder,12.0,19.99,11.0,30.0
+2500080,2018-05-06 15:30:00,8433,S. Ward,Burnley,Arsenal,Defender,27.0,30.65,17.0,45.0
+2500080,2018-05-06 15:30:00,8643,M. Lowton,Burnley,Arsenal,Defender,41.0,30.41,17.0,45.0
+2500080,2018-05-06 15:30:00,8925,A. Westwood,Burnley,Arsenal,Midfielder,45.0,38.72,23.0,57.0
+2500080,2018-05-06 15:30:00,8980,J. Hendrick,Burnley,Arsenal,Midfielder,37.0,23.6,13.0,35.0
+2500080,2018-05-06 15:30:00,9123,A. Barnes,Burnley,Arsenal,Forward,4.0,14.93,8.0,23.0
+2500080,2018-05-06 15:30:00,9433,J. Tarkowski,Burnley,Arsenal,Defender,36.0,29.11,17.0,43.0
+2500080,2018-05-06 15:30:00,10108,K. Long,Burnley,Arsenal,Defender,41.0,27.45,15.0,41.0
+2500082,2018-05-06 15:30:00,3350,Fàbregas,Chelsea,Liverpool,Midfielder,50.0,56.58,34.0,82.0
+2500082,2018-05-06 15:30:00,7887,G. Cahill,Chelsea,Liverpool,Defender,27.0,45.97,27.0,67.0
+2500082,2018-05-06 15:30:00,8032,Marcos Alonso,Chelsea,Liverpool,Defender,33.0,38.52,22.0,56.0
+2500082,2018-05-06 15:30:00,8625,V. Moses,Chelsea,Liverpool,Midfielder,37.0,32.03,18.0,47.0
+2500082,2018-05-06 15:30:00,14748,A. Rüdiger,Chelsea,Liverpool,Defender,24.0,52.19,31.0,76.0
+2500082,2018-05-06 15:30:00,25553,Azpilicueta,Chelsea,Liverpool,Defender,28.0,59.92,36.0,87.0
+2500082,2018-05-06 15:30:00,25707,E. Hazard,Chelsea,Liverpool,Forward,36.0,37.0,21.0,54.0
+2500082,2018-05-06 15:30:00,26010,O. Giroud,Chelsea,Liverpool,Forward,16.0,25.12,14.0,37.0
+2500082,2018-05-06 15:30:00,28291,T. Bakayoko,Chelsea,Liverpool,Midfielder,36.0,37.52,22.0,55.0
+2500082,2018-05-06 15:30:00,31528,N. Kanté,Chelsea,Liverpool,Midfielder,29.0,52.48,31.0,76.0
+2500082,2018-05-06 15:30:00,116,G. Wijnaldum,Liverpool,Chelsea,Midfielder,59.0,42.89,25.0,63.0
+2500082,2018-05-06 15:30:00,370,V. van Dijk,Liverpool,Chelsea,Defender,108.0,63.48,38.0,92.0
+2500082,2018-05-06 15:30:00,8319,J. Milner,Liverpool,Chelsea,Midfielder,96.0,65.7,39.0,95.0
+2500082,2018-05-06 15:30:00,15808,Roberto Firmino,Liverpool,Chelsea,Forward,27.0,32.81,19.0,48.0
+2500082,2018-05-06 15:30:00,25393,D. Lovren,Liverpool,Chelsea,Defender,101.0,66.63,40.0,96.0
+2500082,2018-05-06 15:30:00,25747,S. Mané,Liverpool,Chelsea,Forward,47.0,32.07,18.0,47.0
+2500082,2018-05-06 15:30:00,120353,Mohamed Salah,Liverpool,Chelsea,Forward,23.0,27.2,15.0,40.0
+2500082,2018-05-06 15:30:00,222220,A. Robertson,Liverpool,Chelsea,Defender,84.0,65.1,39.0,94.0
+2500082,2018-05-06 15:30:00,346101,T. Alexander-Arnold,Liverpool,Chelsea,Defender,83.0,58.17,35.0,84.0
+2500026,2018-05-08 18:45:00,383,D. Tadić,Southampton,Swansea City,Midfielder,25.0,36.05,21.0,53.0
+2500026,2018-05-08 18:45:00,7885,R. Bertrand,Southampton,Swansea City,Defender,17.0,48.27,28.0,70.0
+2500026,2018-05-08 18:45:00,7899,Oriol Romeu,Southampton,Swansea City,Midfielder,44.0,49.99,30.0,73.0
+2500026,2018-05-08 18:45:00,8116,N. Redmond,Southampton,Swansea City,Midfielder,20.0,36.98,21.0,54.0
+2500026,2018-05-08 18:45:00,8136,J. Stephens,Southampton,Swansea City,Defender,41.0,46.63,27.0,68.0
+2500026,2018-05-08 18:45:00,8953,C. Austin,Southampton,Swansea City,Forward,14.0,18.23,10.0,28.0
+2500026,2018-05-08 18:45:00,70389,Cédric Soares,Southampton,Swansea City,Defender,28.0,48.23,28.0,70.0
+2500026,2018-05-08 18:45:00,135114,P. Højbjerg,Southampton,Swansea City,Midfielder,51.0,52.96,31.0,77.0
+2500026,2018-05-08 18:45:00,240032,J. Bednarek,Southampton,Swansea City,Defender,28.0,40.98,24.0,60.0
+2500026,2018-05-08 18:45:00,268776,W. Hoedt,Southampton,Swansea City,Defender,36.0,50.02,30.0,73.0
+2500026,2018-05-08 18:45:00,8192,M. Olsson,Swansea City,Southampton,Defender,24.0,39.69,23.0,58.0
+2500026,2018-05-08 18:45:00,8336,K. Naughton,Swansea City,Southampton,Defender,46.0,51.9,31.0,75.0
+2500026,2018-05-08 18:45:00,8498,A. King,Swansea City,Southampton,Midfielder,35.0,41.39,24.0,61.0
+2500026,2018-05-08 18:45:00,10252,S. Clucas,Swansea City,Southampton,Midfielder,24.0,40.18,23.0,59.0
+2500026,2018-05-08 18:45:00,21164,F. Fernández,Swansea City,Southampton,Defender,43.0,42.48,25.0,62.0
+2500026,2018-05-08 18:45:00,25571,J. Ayew,Swansea City,Southampton,Forward,19.0,24.1,13.0,36.0
+2500026,2018-05-08 18:45:00,25572,A. Ayew,Swansea City,Southampton,Forward,16.0,24.9,14.0,37.0
+2500026,2018-05-08 18:45:00,61962,Sung-Yeung Ki,Swansea City,Southampton,Midfielder,36.0,43.67,26.0,64.0
+2500026,2018-05-08 18:45:00,246866,A. Mawson,Swansea City,Southampton,Defender,54.0,47.67,28.0,69.0
+2500022,2018-05-09 18:45:00,7870,A. Ramsey,Arsenal,Leicester City,Midfielder,51.0,48.1,28.0,70.0
+2500022,2018-05-09 18:45:00,7945,D. Welbeck,Arsenal,Leicester City,Forward,11.0,23.76,13.0,36.0
+2500022,2018-05-09 18:45:00,14869,S. Kolašinac,Arsenal,Leicester City,Defender,41.0,42.12,25.0,62.0
+2500022,2018-05-09 18:45:00,25867,P. Aubameyang,Arsenal,Leicester City,Forward,16.0,26.58,15.0,40.0
+2500022,2018-05-09 18:45:00,49876,G. Xhaka,Arsenal,Leicester City,Midfielder,68.0,63.29,38.0,92.0
+2500022,2018-05-09 18:45:00,105338,H. Mkhitaryan,Arsenal,Leicester City,Midfielder,59.0,37.65,22.0,55.0
+2500022,2018-05-09 18:45:00,230020,A. Iwobi,Arsenal,Leicester City,Midfielder,49.0,42.29,25.0,62.0
+2500022,2018-05-09 18:45:00,279717,A. Maitland-Niles,Arsenal,Leicester City,Midfielder,40.0,43.64,26.0,64.0
+2500022,2018-05-09 18:45:00,370224,R. Holding,Arsenal,Leicester City,Defender,46.0,52.25,31.0,76.0
+2500022,2018-05-09 18:45:00,8488,W. Morgan,Leicester City,Arsenal,Defender,26.0,30.75,18.0,45.0
+2500022,2018-05-09 18:45:00,8653,H. Maguire,Leicester City,Arsenal,Defender,34.0,43.12,25.0,63.0
+2500022,2018-05-09 18:45:00,12829,J. Vardy,Leicester City,Arsenal,Forward,8.0,11.85,6.0,19.0
+2500022,2018-05-09 18:45:00,14853,C. Fuchs,Leicester City,Arsenal,Defender,51.0,41.72,24.0,61.0
+2500022,2018-05-09 18:45:00,26150,R. Mahrez,Leicester City,Arsenal,Midfielder,32.0,37.3,22.0,55.0
+2500022,2018-05-09 18:45:00,70403,Adrien Silva,Leicester City,Arsenal,Midfielder,41.0,43.19,25.0,63.0
+2500022,2018-05-09 18:45:00,149019,D. Simpson,Leicester City,Arsenal,Defender,19.0,35.0,20.0,51.0
+2500022,2018-05-09 18:45:00,277002,F. Diabaté,Leicester City,Arsenal,Forward,27.0,22.51,12.0,34.0
+2500022,2018-05-09 18:45:00,285508,K. Iheanacho,Leicester City,Arsenal,Forward,20.0,19.27,10.0,29.0
+2500022,2018-05-09 18:45:00,419784,H. Choudhury,Leicester City,Arsenal,Midfielder,29.0,33.0,19.0,49.0
+2500062,2018-05-09 18:45:00,3324,Álvaro Morata,Chelsea,Huddersfield Town,Forward,18.0,24.26,13.0,36.0
+2500062,2018-05-09 18:45:00,3350,Fàbregas,Chelsea,Huddersfield Town,Midfielder,150.0,69.33,42.0,100.0
+2500062,2018-05-09 18:45:00,3360,Pedro,Chelsea,Huddersfield Town,Forward,29.0,36.87,21.0,54.0
+2500062,2018-05-09 18:45:00,8032,Marcos Alonso,Chelsea,Huddersfield Town,Defender,43.0,48.28,28.0,70.0
+2500062,2018-05-09 18:45:00,14748,A. Rüdiger,Chelsea,Huddersfield Town,Defender,116.0,63.76,38.0,92.0
+2500062,2018-05-09 18:45:00,22889,D. Zappacosta,Chelsea,Huddersfield Town,Defender,34.0,43.91,26.0,64.0
+2500062,2018-05-09 18:45:00,25553,Azpilicueta,Chelsea,Huddersfield Town,Defender,113.0,73.47,44.0,106.0
+2500062,2018-05-09 18:45:00,31528,N. Kanté,Chelsea,Huddersfield Town,Midfielder,57.0,63.56,38.0,92.0
+2500062,2018-05-09 18:45:00,105333,Willian,Chelsea,Huddersfield Town,Midfielder,64.0,43.74,26.0,64.0
+2500062,2018-05-09 18:45:00,135103,A. Christensen,Chelsea,Huddersfield Town,Defender,122.0,55.04,33.0,80.0
+2500062,2018-05-09 18:45:00,132,T. Kongolo,Huddersfield Town,Chelsea,Defender,13.0,29.63,17.0,44.0
+2500062,2018-05-09 18:45:00,173,R. van La Parra,Huddersfield Town,Chelsea,Midfielder,12.0,28.69,16.0,43.0
+2500062,2018-05-09 18:45:00,8897,J. Hogg,Huddersfield Town,Chelsea,Midfielder,25.0,43.97,26.0,64.0
+2500062,2018-05-09 18:45:00,11078,T. Smith,Huddersfield Town,Chelsea,Defender,21.0,40.87,24.0,60.0
+2500062,2018-05-09 18:45:00,14796,C. Löwe,Huddersfield Town,Chelsea,Defender,15.0,35.14,20.0,52.0
+2500062,2018-05-09 18:45:00,15215,C. Schindler,Huddersfield Town,Chelsea,Defender,11.0,39.3,23.0,58.0
+2500062,2018-05-09 18:45:00,38377,L. Depoitre,Huddersfield Town,Chelsea,Forward,8.0,17.03,9.0,26.0
+2500062,2018-05-09 18:45:00,55979,M. Jørgensen,Huddersfield Town,Chelsea,Defender,19.0,41.62,24.0,61.0
+2500062,2018-05-09 18:45:00,62389,A. Mooy,Huddersfield Town,Chelsea,Midfielder,22.0,48.82,29.0,71.0
+2500062,2018-05-09 18:45:00,303357,P. Billing,Huddersfield Town,Chelsea,Midfielder,23.0,32.29,18.0,48.0
+2500024,2018-05-09 19:00:00,8307,V. Kompany,Manchester City,Brighton & Hove Albion,Defender,122.0,82.99,50.0,119.0
+2500024,2018-05-09 19:00:00,14808,İ. Gündoğan,Manchester City,Brighton & Hove Albion,Midfielder,91.0,84.22,51.0,121.0
+2500024,2018-05-09 19:00:00,70083,Danilo,Manchester City,Brighton & Hove Albion,Defender,64.0,72.65,44.0,105.0
+2500024,2018-05-09 19:00:00,105339,Fernandinho,Manchester City,Brighton & Hove Albion,Midfielder,92.0,95.42,58.0,137.0
+2500024,2018-05-09 19:00:00,134502,A. Laporte,Manchester City,Brighton & Hove Albion,Defender,91.0,88.67,54.0,127.0
+2500024,2018-05-09 19:00:00,241564,O. Zinchenko,Manchester City,Brighton & Hove Albion,Midfielder,96.0,111.81,68.0,160.0
+2500024,2018-05-09 19:00:00,245364,L. Sané,Manchester City,Brighton & Hove Albion,Midfielder,52.0,51.26,30.0,75.0
+2500024,2018-05-09 19:00:00,265673,Bernardo Silva,Manchester City,Brighton & Hove Albion,Midfielder,50.0,59.47,35.0,86.0
+2500024,2018-05-09 19:00:00,340386,Gabriel Jesus,Manchester City,Brighton & Hove Albion,Forward,28.0,28.78,16.0,43.0
+2500024,2018-05-09 19:00:00,466,D. Pröpper,Brighton & Hove Albion,Manchester City,Midfielder,22.0,28.98,16.0,43.0
+2500024,2018-05-09 19:00:00,3278,Bruno Saltor,Brighton & Hove Albion,Manchester City,Defender,39.0,30.93,18.0,46.0
+2500024,2018-05-09 19:00:00,8086,D. Stephens,Brighton & Hove Albion,Manchester City,Midfielder,38.0,33.78,19.0,50.0
+2500024,2018-05-09 19:00:00,8242,S. Duffy,Brighton & Hove Albion,Manchester City,Defender,31.0,25.63,14.0,38.0
+2500024,2018-05-09 19:00:00,9097,L. Dunk,Brighton & Hove Albion,Manchester City,Defender,23.0,28.14,16.0,42.0
+2500024,2018-05-09 19:00:00,15526,P. Groß,Brighton & Hove Albion,Manchester City,Midfielder,33.0,26.88,15.0,40.0
+2500024,2018-05-09 19:00:00,25950,A. Knockaert,Brighton & Hove Albion,Manchester City,Midfielder,34.0,27.01,15.0,40.0
+2500024,2018-05-09 19:00:00,26495,G. Bong,Brighton & Hove Albion,Manchester City,Defender,19.0,24.99,14.0,37.0
+2500024,2018-05-09 19:00:00,91381,J. Izquierdo,Brighton & Hove Albion,Manchester City,Forward,5.0,16.24,9.0,25.0
+2500027,2018-05-09 19:00:00,3523,F. Lejeune,Newcastle United,Tottenham Hotspur,Defender,30.0,36.92,21.0,54.0
+2500027,2018-05-09 19:00:00,7967,J. Shelvey,Newcastle United,Tottenham Hotspur,Midfielder,51.0,40.48,24.0,59.0
+2500027,2018-05-09 19:00:00,7978,P. Dummett,Newcastle United,Tottenham Hotspur,Defender,32.0,29.09,16.0,43.0
+2500027,2018-05-09 19:00:00,8620,M. Diamé,Newcastle United,Tottenham Hotspur,Midfielder,22.0,29.67,17.0,44.0
+2500027,2018-05-09 19:00:00,8833,J. Lascelles,Newcastle United,Tottenham Hotspur,Defender,32.0,32.14,18.0,47.0
+2500027,2018-05-09 19:00:00,9227,M. Ritchie,Newcastle United,Tottenham Hotspur,Midfielder,23.0,29.16,17.0,43.0
+2500027,2018-05-09 19:00:00,12536,D. Gayle,Newcastle United,Tottenham Hotspur,Forward,6.0,12.47,6.0,19.0
+2500027,2018-05-09 19:00:00,230883,Ayoze Pérez,Newcastle United,Tottenham Hotspur,Forward,23.0,18.12,10.0,28.0
+2500027,2018-05-09 19:00:00,252365,D. Yedlin,Newcastle United,Tottenham Hotspur,Defender,25.0,29.62,17.0,44.0
+2500027,2018-05-09 19:00:00,254898,Kenedy,Newcastle United,Tottenham Hotspur,Midfielder,18.0,27.47,15.0,41.0
+2500027,2018-05-09 19:00:00,48,J. Vertonghen,Tottenham Hotspur,Newcastle United,Defender,88.0,71.17,43.0,103.0
+2500027,2018-05-09 19:00:00,54,C. Eriksen,Tottenham Hotspur,Newcastle United,Midfielder,59.0,61.58,37.0,89.0
+2500027,2018-05-09 19:00:00,8717,H. Kane,Tottenham Hotspur,Newcastle United,Forward,13.0,23.41,13.0,35.0
+2500027,2018-05-09 19:00:00,8945,K. Trippier,Tottenham Hotspur,Newcastle United,Defender,57.0,68.49,41.0,99.0
+2500027,2018-05-09 19:00:00,13484,D. Alli,Tottenham Hotspur,Newcastle United,Midfielder,35.0,39.84,23.0,58.0
+2500027,2018-05-09 19:00:00,14911,Son Heung-Min,Tottenham Hotspur,Newcastle United,Forward,33.0,36.1,21.0,53.0
+2500027,2018-05-09 19:00:00,25804,M. Sissoko,Tottenham Hotspur,Newcastle United,Midfielder,50.0,52.21,31.0,76.0
+2500027,2018-05-09 19:00:00,61967,V. Wanyama,Tottenham Hotspur,Newcastle United,Midfielder,48.0,66.42,40.0,96.0
+2500027,2018-05-09 19:00:00,136441,B. Davies,Tottenham Hotspur,Newcastle United,Defender,45.0,59.38,35.0,86.0
+2500027,2018-05-09 19:00:00,257762,D. Sánchez,Tottenham Hotspur,Newcastle United,Defender,87.0,67.78,41.0,98.0
+2500028,2018-05-10 18:45:00,3361,A. Sánchez,Manchester United,West Ham United,Forward,58.0,47.3,28.0,69.0
+2500028,2018-05-10 18:45:00,3413,Ander Herrera,Manchester United,West Ham United,Midfielder,110.0,66.33,40.0,96.0
+2500028,2018-05-10 18:45:00,7918,P. Jones,Manchester United,West Ham United,Defender,41.0,51.22,30.0,74.0
+2500028,2018-05-10 18:45:00,7922,C. Smalling,Manchester United,West Ham United,Defender,21.0,45.35,27.0,66.0
+2500028,2018-05-10 18:45:00,7934,J. Lingard,Manchester United,West Ham United,Midfielder,37.0,45.33,27.0,66.0
+2500028,2018-05-10 18:45:00,7936,P. Pogba,Manchester United,West Ham United,Midfielder,75.0,67.22,40.0,97.0
+2500028,2018-05-10 18:45:00,7938,A. Valencia,Manchester United,West Ham United,Defender,60.0,57.05,34.0,83.0
+2500028,2018-05-10 18:45:00,8135,L. Shaw,Manchester United,West Ham United,Defender,52.0,57.88,34.0,84.0
+2500028,2018-05-10 18:45:00,71703,V. Lindelöf,Manchester United,West Ham United,Defender,47.0,54.56,32.0,79.0
+2500028,2018-05-10 18:45:00,397174,S. McTominay,Manchester United,West Ham United,Midfielder,48.0,51.12,30.0,74.0
+2500028,2018-05-10 18:45:00,8313,P. Zabaleta,West Ham United,Manchester United,Defender,26.0,32.78,19.0,48.0
+2500028,2018-05-10 18:45:00,8561,M. Noble,West Ham United,Manchester United,Midfielder,66.0,41.11,24.0,60.0
+2500028,2018-05-10 18:45:00,8582,A. Cresswell,West Ham United,Manchester United,Defender,60.0,37.2,22.0,55.0
+2500028,2018-05-10 18:45:00,14703,M. Arnautović,West Ham United,Manchester United,Forward,30.0,24.29,14.0,36.0
+2500028,2018-05-10 18:45:00,21100,A. Ogbonna,West Ham United,Manchester United,Defender,38.0,31.82,18.0,47.0
+2500028,2018-05-10 18:45:00,26499,A. Masuaku,West Ham United,Manchester United,Defender,25.0,34.86,20.0,51.0
+2500028,2018-05-10 18:45:00,37725,C. Kouyaté,West Ham United,Manchester United,Midfielder,35.0,28.65,16.0,42.0
+2500028,2018-05-10 18:45:00,41174,M. Lanzini,West Ham United,Manchester United,Midfielder,58.0,43.7,26.0,64.0
+2500028,2018-05-10 18:45:00,70965,João Mário,West Ham United,Manchester United,Midfielder,45.0,32.43,19.0,48.0
+2500028,2018-05-10 18:45:00,379209,D. Rice,West Ham United,Manchester United,Defender,43.0,32.56,19.0,48.0
+2500089,2018-05-13 14:00:00,93,J. Guðmunds­son,Burnley,AFC Bournemouth,Midfielder,27.0,30.07,17.0,44.0
+2500089,2018-05-13 14:00:00,8125,J. Cork,Burnley,AFC Bournemouth,Midfielder,45.0,42.77,25.0,62.0
+2500089,2018-05-13 14:00:00,8284,A. Lennon,Burnley,AFC Bournemouth,Midfielder,29.0,24.41,14.0,36.0
+2500089,2018-05-13 14:00:00,8433,S. Ward,Burnley,AFC Bournemouth,Defender,47.0,39.67,23.0,58.0
+2500089,2018-05-13 14:00:00,8643,M. Lowton,Burnley,AFC Bournemouth,Defender,38.0,40.13,23.0,59.0
+2500089,2018-05-13 14:00:00,8925,A. Westwood,Burnley,AFC Bournemouth,Midfielder,57.0,48.17,28.0,70.0
+2500089,2018-05-13 14:00:00,8980,J. Hendrick,Burnley,AFC Bournemouth,Midfielder,41.0,30.23,17.0,45.0
+2500089,2018-05-13 14:00:00,9206,C. Wood,Burnley,AFC Bournemouth,Forward,13.0,18.56,10.0,28.0
+2500089,2018-05-13 14:00:00,9433,J. Tarkowski,Burnley,AFC Bournemouth,Defender,39.0,38.25,22.0,56.0
+2500089,2018-05-13 14:00:00,10108,K. Long,Burnley,AFC Bournemouth,Defender,45.0,36.76,21.0,54.0
+2500089,2018-05-13 14:00:00,8351,A. Surman,AFC Bournemouth,Burnley,Midfielder,55.0,51.42,30.0,75.0
+2500089,2018-05-13 14:00:00,9277,S. Cook,AFC Bournemouth,Burnley,Defender,40.0,40.47,24.0,59.0
+2500089,2018-05-13 14:00:00,9285,C. Daniels,AFC Bournemouth,Burnley,Defender,51.0,43.9,26.0,64.0
+2500089,2018-05-13 14:00:00,9637,J. King,AFC Bournemouth,Burnley,Forward,14.0,23.31,13.0,35.0
+2500089,2018-05-13 14:00:00,9739,J. Ibe,AFC Bournemouth,Burnley,Midfielder,29.0,30.32,17.0,45.0
+2500089,2018-05-13 14:00:00,62224,R. Fraser,AFC Bournemouth,Burnley,Midfielder,30.0,39.7,23.0,58.0
+2500089,2018-05-13 14:00:00,134102,N. Aké,AFC Bournemouth,Burnley,Defender,30.0,42.85,25.0,63.0
+2500089,2018-05-13 14:00:00,245813,L. Mousset,AFC Bournemouth,Burnley,Forward,23.0,18.64,10.0,28.0
+2500090,2018-05-13 14:00:00,3577,S. Rondón,West Bromwich Albion,Crystal Palace,Forward,16.0,16.27,9.0,25.0
+2500090,2018-05-13 14:00:00,5281,A. Nyom,West Bromwich Albion,Crystal Palace,Defender,27.0,30.25,17.0,45.0
+2500090,2018-05-13 14:00:00,7853,K. Gibbs,West Bromwich Albion,Crystal Palace,Defender,36.0,30.25,17.0,45.0
+2500090,2018-05-13 14:00:00,8285,J. Livermore,West Bromwich Albion,Crystal Palace,Midfielder,62.0,29.32,17.0,43.0
+2500090,2018-05-13 14:00:00,8360,C. Dawson,West Bromwich Albion,Crystal Palace,Defender,36.0,30.28,17.0,45.0
+2500090,2018-05-13 14:00:00,8370,C. Brunt,West Bromwich Albion,Crystal Palace,Midfielder,53.0,32.08,18.0,47.0
+2500090,2018-05-13 14:00:00,8530,J. McClean,West Bromwich Albion,Crystal Palace,Midfielder,40.0,20.89,11.0,31.0
+2500090,2018-05-13 14:00:00,8958,J. Rodriguez,West Bromwich Albion,Crystal Palace,Forward,13.0,15.12,8.0,23.0
+2500090,2018-05-13 14:00:00,25537,G. Krychowiak,West Bromwich Albion,Crystal Palace,Midfielder,27.0,31.97,18.0,47.0
+2500090,2018-05-13 14:00:00,119951,Ahmed Hegazy,West Bromwich Albion,Crystal Palace,Defender,28.0,28.71,16.0,43.0
+2500090,2018-05-13 14:00:00,454,P. van Aanholt,Crystal Palace,West Bromwich Albion,Defender,49.0,44.27,26.0,65.0
+2500090,2018-05-13 14:00:00,7988,Y. Cabaye,Crystal Palace,West Bromwich Albion,Midfielder,71.0,48.03,28.0,70.0
+2500090,2018-05-13 14:00:00,8422,W. Zaha,Crystal Palace,West Bromwich Albion,Midfielder,42.0,32.27,18.0,48.0
+2500090,2018-05-13 14:00:00,8471,A. Townsend,Crystal Palace,West Bromwich Albion,Midfielder,47.0,38.79,23.0,57.0
+2500090,2018-05-13 14:00:00,8554,J. Tomkins,Crystal Palace,West Bromwich Albion,Defender,43.0,38.28,22.0,56.0
+2500090,2018-05-13 14:00:00,8623,J. McArthur,Crystal Palace,West Bromwich Albion,Midfielder,32.0,44.26,26.0,65.0
+2500090,2018-05-13 14:00:00,25430,M. Sakho,Crystal Palace,West Bromwich Albion,Defender,61.0,46.16,27.0,67.0
+2500090,2018-05-13 14:00:00,127537,L. Milivojević,Crystal Palace,West Bromwich Albion,Midfielder,61.0,52.47,31.0,76.0
+2500090,2018-05-13 14:00:00,235555,R. Loftus-Cheek,Crystal Palace,West Bromwich Albion,Midfielder,41.0,40.67,24.0,60.0
+2500090,2018-05-13 14:00:00,486252,A. Wan-Bissaka,Crystal Palace,West Bromwich Albion,Defender,58.0,37.17,22.0,55.0
+2500091,2018-05-13 14:00:00,7870,A. Ramsey,Arsenal,Huddersfield Town,Midfielder,48.0,61.56,37.0,89.0
+2500091,2018-05-13 14:00:00,14869,S. Kolašinac,Arsenal,Huddersfield Town,Defender,32.0,53.34,32.0,77.0
+2500091,2018-05-13 14:00:00,20612,S. Mustafi,Arsenal,Huddersfield Town,Defender,51.0,65.93,40.0,95.0
+2500091,2018-05-13 14:00:00,25413,A. Lacazette,Arsenal,Huddersfield Town,Forward,33.0,26.55,15.0,40.0
+2500091,2018-05-13 14:00:00,25867,P. Aubameyang,Arsenal,Huddersfield Town,Forward,31.0,26.68,15.0,40.0
+2500091,2018-05-13 14:00:00,49876,G. Xhaka,Arsenal,Huddersfield Town,Midfielder,50.0,80.85,49.0,116.0
+2500091,2018-05-13 14:00:00,105338,H. Mkhitaryan,Arsenal,Huddersfield Town,Midfielder,46.0,49.7,29.0,72.0
+2500091,2018-05-13 14:00:00,167145,Bellerín,Arsenal,Huddersfield Town,Defender,34.0,59.01,35.0,85.0
+2500091,2018-05-13 14:00:00,230020,A. Iwobi,Arsenal,Huddersfield Town,Midfielder,51.0,54.43,32.0,79.0
+2500091,2018-05-13 14:00:00,370224,R. Holding,Arsenal,Huddersfield Town,Defender,58.0,64.51,39.0,93.0
+2500091,2018-05-13 14:00:00,132,T. Kongolo,Huddersfield Town,Arsenal,Defender,36.0,25.04,14.0,37.0
+2500091,2018-05-13 14:00:00,8290,A. Pritchard,Huddersfield Town,Arsenal,Midfielder,42.0,27.04,15.0,40.0
+2500091,2018-05-13 14:00:00,8897,J. Hogg,Huddersfield Town,Arsenal,Midfielder,47.0,40.51,24.0,59.0
+2500091,2018-05-13 14:00:00,9419,T. Ince,Huddersfield Town,Arsenal,Midfielder,19.0,24.21,13.0,36.0
+2500091,2018-05-13 14:00:00,14796,C. Löwe,Huddersfield Town,Arsenal,Defender,41.0,30.13,17.0,45.0
+2500091,2018-05-13 14:00:00,15215,C. Schindler,Huddersfield Town,Arsenal,Defender,32.0,33.66,19.0,50.0
+2500091,2018-05-13 14:00:00,55979,M. Jørgensen,Huddersfield Town,Arsenal,Defender,37.0,36.02,21.0,53.0
+2500091,2018-05-13 14:00:00,62389,A. Mooy,Huddersfield Town,Arsenal,Midfielder,48.0,44.74,26.0,65.0
+2500091,2018-05-13 14:00:00,214654,S. Mounié,Huddersfield Town,Arsenal,Forward,19.0,15.27,8.0,23.0
+2500091,2018-05-13 14:00:00,282550,F. Hadergjonaj,Huddersfield Town,Arsenal,Defender,35.0,34.0,20.0,50.0
+2500092,2018-05-13 14:00:00,116,G. Wijnaldum,Liverpool,Brighton & Hove Albion,Midfielder,84.0,57.89,34.0,84.0
+2500092,2018-05-13 14:00:00,370,V. van Dijk,Liverpool,Brighton & Hove Albion,Defender,87.0,75.37,45.0,109.0
+2500092,2018-05-13 14:00:00,7964,J. Henderson,Liverpool,Brighton & Hove Albion,Midfielder,124.0,88.75,54.0,128.0
+2500092,2018-05-13 14:00:00,15808,Roberto Firmino,Liverpool,Brighton & Hove Albion,Forward,39.0,37.74,22.0,55.0
+2500092,2018-05-13 14:00:00,25393,D. Lovren,Liverpool,Brighton & Hove Albion,Defender,105.0,78.44,47.0,113.0
+2500092,2018-05-13 14:00:00,25747,S. Mané,Liverpool,Brighton & Hove Albion,Forward,25.0,38.2,22.0,56.0
+2500092,2018-05-13 14:00:00,120353,Mohamed Salah,Liverpool,Brighton & Hove Albion,Forward,13.0,31.54,18.0,47.0
+2500092,2018-05-13 14:00:00,222220,A. Robertson,Liverpool,Brighton & Hove Albion,Defender,73.0,76.06,46.0,110.0
+2500092,2018-05-13 14:00:00,286831,D. Solanke,Liverpool,Brighton & Hove Albion,Forward,25.0,26.38,15.0,39.0
+2500092,2018-05-13 14:00:00,346101,T. Alexander-Arnold,Liverpool,Brighton & Hove Albion,Defender,79.0,68.8,41.0,99.0
+2500092,2018-05-13 14:00:00,466,D. Pröpper,Brighton & Hove Albion,Liverpool,Midfielder,22.0,30.59,17.0,45.0
+2500092,2018-05-13 14:00:00,8086,D. Stephens,Brighton & Hove Albion,Liverpool,Midfielder,34.0,36.1,21.0,53.0
+2500092,2018-05-13 14:00:00,8242,S. Duffy,Brighton & Hove Albion,Liverpool,Defender,16.0,27.85,16.0,41.0
+2500092,2018-05-13 14:00:00,9097,L. Dunk,Brighton & Hove Albion,Liverpool,Defender,17.0,29.99,17.0,44.0
+2500092,2018-05-13 14:00:00,20855,E. Schelotto,Brighton & Hove Albion,Liverpool,Defender,29.0,25.27,14.0,38.0
+2500092,2018-05-13 14:00:00,25950,A. Knockaert,Brighton & Hove Albion,Liverpool,Midfielder,33.0,29.04,16.0,43.0
+2500092,2018-05-13 14:00:00,26495,G. Bong,Brighton & Hove Albion,Liverpool,Defender,20.0,26.53,15.0,39.0
+2500092,2018-05-13 14:00:00,61961,B. Kayal,Brighton & Hove Albion,Liverpool,Midfielder,7.0,22.92,13.0,34.0
+2500092,2018-05-13 14:00:00,247248,S. March,Brighton & Hove Albion,Liverpool,Midfielder,23.0,26.09,15.0,39.0
+2500093,2018-05-13 14:00:00,38,D. Blind,Manchester United,Watford,Defender,48.0,60.78,36.0,88.0
+2500093,2018-05-13 14:00:00,3361,A. Sánchez,Manchester United,Watford,Forward,42.0,40.51,24.0,59.0
+2500093,2018-05-13 14:00:00,7906,Juan Mata,Manchester United,Watford,Midfielder,48.0,53.73,32.0,78.0
+2500093,2018-05-13 14:00:00,7939,A. Young,Manchester United,Watford,Defender,32.0,54.57,32.0,79.0
+2500093,2018-05-13 14:00:00,21095,M. Darmian,Manchester United,Watford,Defender,38.0,45.87,27.0,67.0
+2500093,2018-05-13 14:00:00,101652,M. Rojo,Manchester United,Watford,Defender,28.0,50.03,30.0,73.0
+2500093,2018-05-13 14:00:00,256998,E. Bailly,Manchester United,Watford,Defender,35.0,43.33,25.0,63.0
+2500093,2018-05-13 14:00:00,397174,S. McTominay,Manchester United,Watford,Midfielder,36.0,49.29,29.0,72.0
+2500093,2018-05-13 14:00:00,397178,M. Rashford,Manchester United,Watford,Forward,34.0,26.05,15.0,39.0
+2500093,2018-05-13 14:00:00,160,D. Janmaat,Watford,Manchester United,Defender,44.0,33.6,19.0,50.0
+2500093,2018-05-13 14:00:00,3348,Deulofeu,Watford,Manchester United,Forward,27.0,27.32,15.0,41.0
+2500093,2018-05-13 14:00:00,8981,W. Hughes,Watford,Manchester United,Midfielder,40.0,31.44,18.0,46.0
+2500093,2018-05-13 14:00:00,9403,C. Cathcart,Watford,Manchester United,Defender,44.0,28.62,16.0,42.0
+2500093,2018-05-13 14:00:00,10663,A. Gray,Watford,Manchester United,Forward,16.0,16.13,8.0,25.0
+2500093,2018-05-13 14:00:00,20593,R. Pereyra,Watford,Manchester United,Midfielder,45.0,25.87,14.0,39.0
+2500093,2018-05-13 14:00:00,28292,A. Doucouré,Watford,Manchester United,Midfielder,74.0,48.36,29.0,70.0
+2500093,2018-05-13 14:00:00,68085,C. Kabasele,Watford,Manchester United,Defender,5.0,28.89,16.0,43.0
+2500093,2018-05-13 14:00:00,92899,J. Holebas,Watford,Manchester United,Defender,36.0,32.23,18.0,48.0
+2500093,2018-05-13 14:00:00,377071,Richarlison,Watford,Manchester United,Forward,15.0,22.38,12.0,34.0
+2500094,2018-05-13 14:00:00,7887,G. Cahill,Chelsea,Newcastle United,Defender,67.0,55.37,33.0,80.0
+2500094,2018-05-13 14:00:00,8625,V. Moses,Chelsea,Newcastle United,Midfielder,57.0,36.76,21.0,54.0
+2500094,2018-05-13 14:00:00,25553,Azpilicueta,Chelsea,Newcastle United,Defender,84.0,74.19,45.0,107.0
+2500094,2018-05-13 14:00:00,25707,E. Hazard,Chelsea,Newcastle United,Forward,36.0,45.1,26.0,66.0
+2500094,2018-05-13 14:00:00,26010,O. Giroud,Chelsea,Newcastle United,Forward,17.0,29.18,17.0,43.0
+2500094,2018-05-13 14:00:00,28291,T. Bakayoko,Chelsea,Newcastle United,Midfielder,45.0,42.53,25.0,62.0
+2500094,2018-05-13 14:00:00,31528,N. Kanté,Chelsea,Newcastle United,Midfielder,58.0,58.07,35.0,84.0
+2500094,2018-05-13 14:00:00,135103,A. Christensen,Chelsea,Newcastle United,Defender,60.0,58.58,35.0,85.0
+2500094,2018-05-13 14:00:00,3523,F. Lejeune,Newcastle United,Chelsea,Defender,40.0,47.41,28.0,69.0
+2500094,2018-05-13 14:00:00,7967,J. Shelvey,Newcastle United,Chelsea,Midfielder,68.0,49.39,29.0,72.0
+2500094,2018-05-13 14:00:00,7978,P. Dummett,Newcastle United,Chelsea,Defender,39.0,37.99,22.0,56.0
+2500094,2018-05-13 14:00:00,8620,M. Diamé,Newcastle United,Chelsea,Midfielder,44.0,35.45,20.0,52.0
+2500094,2018-05-13 14:00:00,8833,J. Lascelles,Newcastle United,Chelsea,Defender,25.0,41.67,24.0,61.0
+2500094,2018-05-13 14:00:00,9227,M. Ritchie,Newcastle United,Chelsea,Midfielder,32.0,35.13,20.0,52.0
+2500094,2018-05-13 14:00:00,12536,D. Gayle,Newcastle United,Chelsea,Forward,8.0,15.28,8.0,23.0
+2500094,2018-05-13 14:00:00,230883,Ayoze Pérez,Newcastle United,Chelsea,Forward,28.0,22.86,13.0,34.0
+2500094,2018-05-13 14:00:00,252365,D. Yedlin,Newcastle United,Chelsea,Defender,44.0,38.36,22.0,56.0
+2500094,2018-05-13 14:00:00,293686,J. Murphy,Newcastle United,Chelsea,Midfielder,21.0,23.87,13.0,36.0
+2500095,2018-05-13 14:00:00,383,D. Tadić,Southampton,Manchester City,Midfielder,26.0,27.13,15.0,40.0
+2500095,2018-05-13 14:00:00,703,M. Yoshida,Southampton,Manchester City,Defender,24.0,34.3,20.0,50.0
+2500095,2018-05-13 14:00:00,7885,R. Bertrand,Southampton,Manchester City,Defender,17.0,33.25,19.0,49.0
+2500095,2018-05-13 14:00:00,7899,Oriol Romeu,Southampton,Manchester City,Midfielder,27.0,37.88,22.0,56.0
+2500095,2018-05-13 14:00:00,8116,N. Redmond,Southampton,Manchester City,Midfielder,11.0,27.45,15.0,41.0
+2500095,2018-05-13 14:00:00,8136,J. Stephens,Southampton,Manchester City,Defender,19.0,33.02,19.0,49.0
+2500095,2018-05-13 14:00:00,8953,C. Austin,Southampton,Manchester City,Forward,9.0,12.78,6.0,20.0
+2500095,2018-05-13 14:00:00,70389,Cédric Soares,Southampton,Manchester City,Defender,20.0,33.63,19.0,50.0
+2500095,2018-05-13 14:00:00,135114,P. Højbjerg,Southampton,Manchester City,Midfielder,38.0,40.07,23.0,59.0
+2500095,2018-05-13 14:00:00,268776,W. Hoedt,Southampton,Manchester City,Defender,24.0,35.07,20.0,52.0
+2500095,2018-05-13 14:00:00,8464,F. Delph,Manchester City,Southampton,Midfielder,67.0,73.71,44.0,106.0
+2500095,2018-05-13 14:00:00,9380,J. Stones,Manchester City,Southampton,Defender,73.0,72.54,44.0,105.0
+2500095,2018-05-13 14:00:00,11066,R. Sterling,Manchester City,Southampton,Forward,17.0,36.33,21.0,53.0
+2500095,2018-05-13 14:00:00,14808,İ. Gündoğan,Manchester City,Southampton,Midfielder,33.0,74.01,45.0,107.0
+2500095,2018-05-13 14:00:00,38021,K. De Bruyne,Manchester City,Southampton,Midfielder,62.0,73.93,45.0,107.0
+2500095,2018-05-13 14:00:00,70083,Danilo,Manchester City,Southampton,Defender,76.0,67.45,40.0,97.0
+2500095,2018-05-13 14:00:00,105339,Fernandinho,Manchester City,Southampton,Midfielder,81.0,82.76,50.0,119.0
+2500095,2018-05-13 14:00:00,134502,A. Laporte,Manchester City,Southampton,Defender,77.0,82.89,50.0,119.0
+2500095,2018-05-13 14:00:00,245364,L. Sané,Manchester City,Southampton,Midfielder,37.0,45.17,27.0,66.0
+2500095,2018-05-13 14:00:00,265673,Bernardo Silva,Manchester City,Southampton,Midfielder,22.0,51.83,31.0,75.0
+2500096,2018-05-13 14:00:00,107,E. Pieters,Stoke City,Swansea City,Defender,48.0,35.98,21.0,53.0
+2500096,2018-05-13 14:00:00,8731,R. Shawcross,Stoke City,Swansea City,Defender,33.0,25.76,14.0,38.0
+2500096,2018-05-13 14:00:00,8747,P. Crouch,Stoke City,Swansea City,Forward,19.0,22.35,12.0,34.0
+2500096,2018-05-13 14:00:00,15054,M. Diouf,Stoke City,Swansea City,Forward,20.0,16.4,9.0,25.0
+2500096,2018-05-13 14:00:00,25854,K. Zouma,Stoke City,Swansea City,Defender,32.0,32.25,18.0,48.0
+2500096,2018-05-13 14:00:00,49872,X. Shaqiri,Stoke City,Swansea City,Midfielder,41.0,29.93,17.0,44.0
+2500096,2018-05-13 14:00:00,49971,M. Bauer,Stoke City,Swansea City,Defender,19.0,25.25,14.0,38.0
+2500096,2018-05-13 14:00:00,77548,J. Allen,Stoke City,Swansea City,Midfielder,2.0,36.21,21.0,53.0
+2500096,2018-05-13 14:00:00,207164,B. N'Diaye,Stoke City,Swansea City,Midfielder,39.0,26.87,15.0,40.0
+2500096,2018-05-13 14:00:00,284,M. van der Hoorn,Swansea City,Stoke City,Defender,47.0,39.29,23.0,58.0
+2500096,2018-05-13 14:00:00,8192,M. Olsson,Swansea City,Stoke City,Defender,43.0,38.44,22.0,56.0
+2500096,2018-05-13 14:00:00,8498,A. King,Swansea City,Stoke City,Midfielder,42.0,38.99,23.0,57.0
+2500096,2018-05-13 14:00:00,8976,T. Carroll,Swansea City,Stoke City,Midfielder,94.0,47.22,28.0,69.0
+2500096,2018-05-13 14:00:00,25571,J. Ayew,Swansea City,Stoke City,Forward,32.0,24.0,13.0,36.0
+2500096,2018-05-13 14:00:00,25572,A. Ayew,Swansea City,Stoke City,Forward,25.0,24.47,14.0,37.0
+2500096,2018-05-13 14:00:00,77552,N. Dyer,Swansea City,Stoke City,Midfielder,32.0,33.16,19.0,49.0
+2500096,2018-05-13 14:00:00,77557,W. Routledge,Swansea City,Stoke City,Midfielder,26.0,31.12,18.0,46.0
+2500096,2018-05-13 14:00:00,246866,A. Mawson,Swansea City,Stoke City,Defender,52.0,47.21,28.0,69.0
+2500097,2018-05-13 14:00:00,36,T. Alderweireld,Tottenham Hotspur,Leicester City,Defender,66.0,59.6,36.0,86.0
+2500097,2018-05-13 14:00:00,54,C. Eriksen,Tottenham Hotspur,Leicester City,Midfielder,55.0,57.81,34.0,84.0
+2500097,2018-05-13 14:00:00,8292,D. Rose,Tottenham Hotspur,Leicester City,Defender,38.0,42.29,25.0,62.0
+2500097,2018-05-13 14:00:00,8717,H. Kane,Tottenham Hotspur,Leicester City,Forward,12.0,19.97,11.0,30.0
+2500097,2018-05-13 14:00:00,20441,E. Lamela,Tottenham Hotspur,Leicester City,Midfielder,25.0,38.13,22.0,56.0
+2500097,2018-05-13 14:00:00,25804,M. Sissoko,Tottenham Hotspur,Leicester City,Midfielder,38.0,49.15,29.0,72.0
+2500097,2018-05-13 14:00:00,61967,V. Wanyama,Tottenham Hotspur,Leicester City,Midfielder,42.0,60.33,36.0,87.0
+2500097,2018-05-13 14:00:00,210044,E. Dier,Tottenham Hotspur,Leicester City,Midfielder,52.0,63.17,38.0,91.0
+2500097,2018-05-13 14:00:00,3928,Vicente Iborra,Leicester City,Tottenham Hotspur,Midfielder,33.0,39.35,23.0,58.0
+2500097,2018-05-13 14:00:00,8488,W. Morgan,Leicester City,Tottenham Hotspur,Defender,13.0,27.33,15.0,41.0
+2500097,2018-05-13 14:00:00,8653,H. Maguire,Leicester City,Tottenham Hotspur,Defender,29.0,38.11,22.0,56.0
+2500097,2018-05-13 14:00:00,12829,J. Vardy,Leicester City,Tottenham Hotspur,Forward,13.0,10.39,5.0,16.0
+2500097,2018-05-13 14:00:00,14853,C. Fuchs,Leicester City,Tottenham Hotspur,Defender,36.0,37.7,22.0,55.0
+2500097,2018-05-13 14:00:00,26150,R. Mahrez,Leicester City,Tottenham Hotspur,Midfielder,21.0,32.3,18.0,48.0
+2500097,2018-05-13 14:00:00,70403,Adrien Silva,Leicester City,Tottenham Hotspur,Midfielder,29.0,37.35,22.0,55.0
+2500097,2018-05-13 14:00:00,149019,D. Simpson,Leicester City,Tottenham Hotspur,Defender,15.0,30.61,17.0,45.0
+2500097,2018-05-13 14:00:00,283142,D. Gray,Leicester City,Tottenham Hotspur,Midfielder,15.0,26.39,15.0,39.0
+2500097,2018-05-13 14:00:00,285508,K. Iheanacho,Leicester City,Tottenham Hotspur,Forward,10.0,17.0,9.0,26.0
+2500098,2018-05-13 14:00:00,7919,M. Keane,Everton,West Ham United,Defender,35.0,39.98,23.0,59.0
+2500098,2018-05-13 14:00:00,8143,M. Schneiderlin,Everton,West Ham United,Midfielder,42.0,47.09,28.0,69.0
+2500098,2018-05-13 14:00:00,8239,L. Baines,Everton,West Ham United,Defender,29.0,38.62,22.0,57.0
+2500098,2018-05-13 14:00:00,8240,S. Coleman,Everton,West Ham United,Defender,24.0,36.18,21.0,53.0
+2500098,2018-05-13 14:00:00,8245,P. Jagielka,Everton,West Ham United,Defender,24.0,43.01,25.0,63.0
+2500098,2018-05-13 14:00:00,25706,I. Gueye,Everton,West Ham United,Midfielder,56.0,49.64,29.0,72.0
+2500098,2018-05-13 14:00:00,32636,C. Tosun,Everton,West Ham United,Forward,11.0,21.95,12.0,33.0
+2500098,2018-05-13 14:00:00,145692,O. Niasse,Everton,West Ham United,Forward,29.0,17.94,10.0,27.0
+2500098,2018-05-13 14:00:00,353236,T. Davies,Everton,West Ham United,Midfielder,40.0,30.47,17.0,45.0
+2500098,2018-05-13 14:00:00,8313,P. Zabaleta,West Ham United,Everton,Defender,32.0,34.29,20.0,50.0
+2500098,2018-05-13 14:00:00,8561,M. Noble,West Ham United,Everton,Midfielder,53.0,44.91,26.0,66.0
+2500098,2018-05-13 14:00:00,8582,A. Cresswell,West Ham United,Everton,Defender,51.0,40.15,23.0,59.0
+2500098,2018-05-13 14:00:00,14703,M. Arnautović,West Ham United,Everton,Forward,43.0,24.33,14.0,36.0
+2500098,2018-05-13 14:00:00,21100,A. Ogbonna,West Ham United,Everton,Defender,25.0,33.97,20.0,50.0
+2500098,2018-05-13 14:00:00,26499,A. Masuaku,West Ham United,Everton,Defender,14.0,36.05,21.0,53.0
+2500098,2018-05-13 14:00:00,37725,C. Kouyaté,West Ham United,Everton,Midfielder,31.0,30.97,18.0,46.0
+2500098,2018-05-13 14:00:00,41174,M. Lanzini,West Ham United,Everton,Midfielder,55.0,47.32,28.0,69.0
+2500098,2018-05-13 14:00:00,70965,João Mário,West Ham United,Everton,Midfielder,53.0,35.86,21.0,53.0
+2500098,2018-05-13 14:00:00,379209,D. Rice,West Ham United,Everton,Defender,35.0,35.13,20.0,52.0
