@@ -57,7 +57,7 @@ PitchWise/
 │   └── pitchwise_analysis.ipynb   full study: data audit, features, roles, all models, calibration, bootstrap, 16 figures, five-league replication
 ├── results/                   metrics.json (every reported number) and the CSV tables behind each figure
 ├── figures/                   fig01-fig16 charts used in the presentation (1920x1080 PNG)
-└── docs/                      presentation (pptx, pdf), speaking script (docx), report, run report
+└── docs/                      presentation (pptx), speaking script (docx), report, run report
 ```
 
 ## Predict
