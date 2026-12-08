@@ -1,14 +1,15 @@
 # HANDOFF PACKET H2 : Documenter -> Reviewer     Round 2     Date 2026-12-07 (PT)
 
 ## 1. Status (one line)
-Round 2 deck (9 timed + 9 backup slides, 4:35 / 594 words), speaking script, report, provenance and documented notebook updated with the Runner's G1–G5 results; review fixes F1-01, F1-03, F1-04, F1-05, F1-06, F1-08 closed on the Documenter side.
+Round 2 deck (9 timed + 9 backup slides, 4:39 / 607 words, Varun narrates slides 3–6), speaking script, report, provenance and documented notebook updated with the Runner's G1–G5 results; review fixes F1-01, F1-03, F1-04, F1-05, F1-06, F1-08 closed on the Documenter side.
 
 ## 2. Decisions Log (cumulative; D-01..D-27 as in Runner HANDOFF_H1 round 2)
 | ID | Question | Answer | Date | Affects |
 |---|---|---|---|---|
 | D-18..D-22 | Documenter defaults (slides, split, theme, pace, report structure) | Confirmed: "yes keep all" (D-23) | 2026-12-07 | R-16 |
 | D-28 | Round 2 slide plan | Coordinator relay of the user's direction: one new timed slide from the league comparison chart, talk 4:15–4:45. Applied: new slide 6 (fig15 + walk-forward + ablation), slide 7 now Poisson vs NB (fig11); old calibration slide (fig07) to backup 14 | 2026-12-07 | R-16, R-19..R-23 |
-| D-29 | Speaker split, round 2 | Documenter choice to keep balance with 9 slides: Krupen 1–3 (1:12), Rohil 4–5 (1:09), Viren 6–7 (1:07), Varun 8–9 (1:07). Not yet confirmed by the user; flagged in the thread | 2026-12-07 | R-16 |
+| D-29 | Speaker split, round 2 (superseded) | Krupen 1–3, Rohil 4–5, Viren 6–7, Varun 8–9 | 2026-12-07 | R-16 |
+| D-30 | Who narrates the design and findings | Varun: "make sure the actual design and important notes from the presenttation , keep it on me I can narrate that"; time: "the presentation can take +-1 minute". Applied: Krupen 1–2 (0:54), Varun 3–6 (2:04), Rohil 7 (0:33), Viren 8–9 (1:08); total 4:39, 607 words; KEY POINTS on slides 3–6 in speaker notes and SCRIPT.docx. Kept inside the instructor's 4:00–5:00 window | 2026-12-08 | R-16 |
 
 ## 3. Requirements Checklist (Documenter-relevant rows)
 | Req | Status | Evidence |
@@ -18,7 +19,7 @@ Round 2 deck (9 timed + 9 backup slides, 4:35 / 594 words), speaking script, rep
 | R-11 | Done | D5, D6, REPORT §4.3, §4.6 |
 | R-13, R-14 | Done | fig01, 04, 05, 10, 11, 15 timed; fig03, 06, 07, 08, 09, 12, 13, 14 backup; B11 demo table |
 | R-15 | Done | D3 strip, B18 table, REPORT §3 (two round 2 rows added) |
-| R-16 | Done | 594 words, 4:35 (window 4:15–4:45 per relay; 4:00–5:00 hard) |
+| R-16 | Done with deviation | 607 words, 4:39 (instructor window 4:00–5:00). Speaker times deliberately unequal at the user's request (D-30), so the brief's 'equal time within 10%' rule is not met |
 | R-17 | Done | D1, D9 footer, REPORT §2 and References |
 | R-19 G1 | Done | D6, B15, REPORT §4.6 |
 | R-20 G2 | Done | D7, REPORT §4.6 |
@@ -36,11 +37,11 @@ Notebook integrity (SHA-256 over code-cell sources + outputs):
 - Result: identical. 12 markdown cells added, none changed.
 
 ## 5. Deviations
-- Speaker split changed from D-19 to D-29 to keep four balanced parts with 9 slides.
-- Round 2 per-presenter times: 1:12 / 1:09 / 1:07 / 1:07 (Krupen 7% above the lowest; within 10%).
+- Speaker split changed to D-30 at the user's request: Varun narrates the design and key findings, so presenter times are unequal (0:54 / 2:04 / 0:33 / 1:08). This departs from the ROLE_DOCUMENTER equal-split rule by the user's choice.
+- The user allowed "+-1 minute"; the script stays at 4:39 because the instructor stops at 5:00 and deducts under 4:00.
 
 ## 6. Open questions for the user
-- Confirm the round 2 speaker split (D-29).
+- None blocking. Rohil's part (slide 7, 0:33) is short; the team may want to move slide 8 to Rohil.
 
 ## 7. Change Requests
 None outstanding. Round 1 CR-1..CR-3 (RUN_REPORT §8 wording, F1-03 sentence, fig04 legend) were done by the Runner in round 2.
